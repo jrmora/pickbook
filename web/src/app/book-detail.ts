@@ -37,7 +37,7 @@ import { PrefsService } from './prefs.service';
             }
           </p>
           @let read = prefs.isRead(b.id);
-          <button type="button" class="read-btn" [class.on]="read" [attr.aria-pressed]="read" (click)="prefs.toggleRead(b.id)">
+          <button type="button" class="read-btn" [class.on]="read" [attr.aria-pressed]="read" [disabled]="!prefs.readReady()" (click)="prefs.toggleRead(b.id)">
             {{ read ? '✓ Leído' : 'Marcar como leído' }}
           </button>
           @if (b.originalTitle) {

@@ -3,6 +3,7 @@ import { RouterLink, RouterOutlet } from '@angular/router';
 import { CatalogService } from './catalog.service';
 import { FullscreenService } from './fullscreen.service';
 import { PrefsService } from './prefs.service';
+import { ReadSyncService } from './read-sync.service';
 
 @Component({
   imports: [RouterOutlet, RouterLink],
@@ -12,6 +13,18 @@ import { PrefsService } from './prefs.service';
       <a routerLink="/" class="brand">📚 PickBook</a>
       <span class="tagline">Libros en español · Bibliothèque de Québec</span>
       <span class="tools">
+        @if (sync.user(); as user) {
+          <button type="button" class="account-btn" (click)="sync.logout()" [disabled]="sync.pending()">
+            {{ user.displayName || user.email }} · Salir
+          </button>
+        } @else {
+          <button type="button" class="icon-btn" aria-label="Entrar con Google" title="Entrar con Google" (click)="sync.login()">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21a8 8 0 0 1 16 0" />
+            </svg>
+          </button>
+        }
         @let dark = prefs.theme() === 'dark';
         <button
           type="button"
@@ -44,9 +57,12 @@ import { PrefsService } from './prefs.service';
         }
       </span>
     </header>
-    @for (w of [prefs.warning(), fullscreen.error()]; track $index) {
+    @for (w of [prefs.warning(), fullscreen.error(), sync.error()]; track $index) {
       @if (w) {
         <p class="banner" role="status">{{ w }}</p>
+      }
+      @if (sync.pending()) {
+        <p class="banner" role="status">Sincronizando cambios; mantén esta página abierta.</p>
       }
     }
     <main><router-outlet /></main>
@@ -55,7 +71,12 @@ import { PrefsService } from './prefs.service';
       @if (catalog.meta(); as m) {
         Actualizado el {{ m.generatedAt }}.
       }
-      La disponibilidad en tiempo real está en el catálogo. Las marcas « leído » se guardan en este navegador.
+      La disponibilidad en tiempo real está en el catálogo.
+      @if (sync.user()) {
+        Las marcas « leído » se sincronizan con tu cuenta de Google.
+      } @else {
+        Las marcas « leído » se guardan en este navegador. Entra con Google para sincronizarlas.
+      }
     </footer>
   `,
 })
@@ -63,4 +84,5 @@ export class App {
   protected readonly catalog = inject(CatalogService);
   protected readonly prefs = inject(PrefsService);
   protected readonly fullscreen = inject(FullscreenService);
+  protected readonly sync = inject(ReadSyncService);
 }

@@ -32,6 +32,7 @@ const PALETTE = ['#7b4b94', '#2f6f73', '#a4553a', '#3d5a80', '#6b705c', '#9c4f6b
         class="read-toggle"
         [class.on]="read"
         [attr.aria-pressed]="read"
+        [disabled]="!prefs.readReady()"
         [attr.aria-label]="(read ? 'Marcar como no leído: ' : 'Marcar como leído: ') + b.title"
         [title]="read ? 'Leído · marcar como no leído' : 'Marcar como leído'"
         (click)="prefs.toggleRead(b.id)"

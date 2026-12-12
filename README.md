@@ -32,6 +32,11 @@ Todos los pasos se pueden reanudar (caché en `http_cache`).
 
 ## App
 
+Para sincronizar « leído », inicia sesión con la misma cuenta de Google en cada dispositivo. Las
+marcas locales se importan al iniciar sesión y se conserva una copia en el navegador. Los cambios
+pendientes necesitan conexión: mantén la página abierta hasta que termine la sincronización.
+Al cerrar sesión se vuelve a usar la lista local del navegador.
+
 ```bash
 cd web
 npm start            # http://localhost:4200

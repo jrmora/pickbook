@@ -58,6 +58,11 @@ main { max-width: 1280px; margin: 0 auto; padding: 1rem; min-height: 70vh; }
   font-size: 1.1rem; cursor: pointer;
   &:hover { background: rgb(255 255 255 / .1); }
 }
+.account-btn {
+  border: 1px solid rgb(255 255 255 / .35); border-radius: 8px; padding: .4rem .6rem;
+  background: transparent; color: #f5efe6; cursor: pointer; font: inherit; font-size: .8rem;
+  &:disabled { opacity: .5; cursor: wait; }
+}
 .banner { max-width: 1280px; margin: .75rem auto 0; padding: 0 1rem; color: var(--warn); }
 .foot { text-align: center; color: var(--muted); font-size: .8rem; padding: 2rem 1rem; }
 
