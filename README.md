@@ -22,7 +22,11 @@ bibliotecas donde está cada libro, categorías, subgéneros de novela, orden de
 4. `python3 scripts/enrich_openlibrary.py` → portadas, descripciones, valoraciones.
 5. `python3 scripts/authors.py` → biografía y foto (Wikidata/Wikipedia) y libros del autor en francés/inglés.
 6. `python3 scripts/ai_classify.py prepare`, revisión IA según `data/ai/INSTRUCTIONS.md`, luego `... import`.
-7. `python3 scripts/build_json.py` → `web/public/data/`.
+7. Sinopsis que no están en español: tras un `build_json.py`, `python3 scripts/import_translations.py prepare`
+   genera lotes en `data/translate/in_*.json`, la IA escribe `out_*.json` con la traducción y
+   `python3 scripts/import_translations.py import` las guarda en `synopsis_es`
+   (la app muestra la traducción y permite leer el original).
+8. `python3 scripts/build_json.py` → `web/public/data/`.
 
 Todos los pasos se pueden reanudar (caché en `http_cache`).
 

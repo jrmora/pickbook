@@ -1,4 +1,4 @@
-import { Component, computed, inject, input } from '@angular/core';
+import { Component, computed, inject, input, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { BackLink } from './back-link';
 import { CatalogService } from './catalog.service';
@@ -88,9 +88,21 @@ import { PrefsService } from './prefs.service';
           @if (b.synopsis) {
             <section>
               <h2>Sinopsis</h2>
-              <p class="synopsis">{{ b.synopsis }}</p>
-              @if (b.synopsisLang && b.synopsisLang !== 'es') {
-                <p class="muted">Sinopsis en {{ b.synopsisLang === 'fr' ? 'francés' : 'inglés' }} (fuente original).</p>
+              @let lang = b.synopsisLang === 'fr' ? 'francés' : 'inglés';
+              @if (b.synopsisOriginal) {
+                @let original = originalFor() === b.id;
+                <p class="synopsis" [attr.lang]="original ? b.synopsisLang : 'es'">{{ original ? b.synopsisOriginal : b.synopsis }}</p>
+                <p class="muted">
+                  {{ original ? 'Texto original en ' + lang + '.' : 'Traducción automática del ' + lang + '.' }}
+                  <button type="button" class="link-btn" (click)="originalFor.set(original ? null : b.id)">
+                    {{ original ? 'Ver en español' : 'Leer el original' }}
+                  </button>
+                </p>
+              } @else {
+                <p class="synopsis">{{ b.synopsis }}</p>
+                @if (b.synopsisLang && b.synopsisLang !== 'es') {
+                  <p class="muted">Sinopsis en {{ lang }} (fuente original).</p>
+                }
               }
             </section>
           }
@@ -145,6 +157,7 @@ export class BookDetail {
   protected readonly prefs = inject(PrefsService);
   readonly id = input.required<string>();
 
+  protected readonly originalFor = signal<string | null>(null);
   protected readonly book = computed(() => this.catalog.bookById().get(this.id()));
   protected readonly before = computed(() =>
     (this.book()?.series?.readAfter ?? []).map((id) => this.catalog.bookById().get(id)).filter((b) => !!b),

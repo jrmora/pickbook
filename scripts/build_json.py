@@ -1,4 +1,5 @@
 """Export the static JSON consumed by the Angular app (web/public/data)."""
+import hashlib
 import json
 import re
 import unicodedata
@@ -230,6 +231,14 @@ def main():
         books.append(book)
 
     books = merge_editions(books)
+    if has("synopsis_es"):
+        translated = {r["src_hash"]: r["es"] for r in con.execute("select src_hash, es from synopsis_es")}
+        for book in books:
+            if book.get("synopsis") and book.get("synopsisLang") != "es":
+                es = translated.get(hashlib.sha1(book["synopsis"].strip().encode()).hexdigest())
+                if es:
+                    book["synopsisOriginal"] = book["synopsis"]
+                    book["synopsis"] = es
 
     # Bayesian average: shrink each rating toward the global mean so few votes weigh less.
     rated = [b["rating"] for b in books if "rating" in b]

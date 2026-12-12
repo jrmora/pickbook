@@ -32,7 +32,10 @@ export interface Book {
   isbn?: string;
   cover?: string;
   synopsis?: string;
+  /** Language of the source synopsis; when it is not Spanish, `synopsis` holds an AI translation. */
   synopsisLang?: 'es' | 'fr' | 'en';
+  /** Source text when `synopsis` is a translation. */
+  synopsisOriginal?: string;
   category: string;
   subgenres: string[];
   audience: 'adult' | 'teen' | 'child';

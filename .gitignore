@@ -5,3 +5,4 @@ data/raw/
 .firebase/
 __pycache__/
 .DS_Store
+data/translate/
