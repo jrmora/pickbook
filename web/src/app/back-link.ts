@@ -4,7 +4,7 @@ import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-back-link',
-  template: `<button type="button" class="back" (click)="back()">← Volver</button>`,
+  template: `<button type="button" class="back" aria-label="Volver" title="Volver" (click)="back()">←</button>`,
 })
 export class BackLink {
   private readonly router = inject(Router);

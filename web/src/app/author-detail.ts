@@ -8,15 +8,17 @@ import { CatalogService } from './catalog.service';
   selector: 'app-author-detail',
   imports: [BackLink, RouterLink, BookCard],
   template: `
-    <app-back-link />
     @if (author(); as a) {
       <article class="author-page">
         <header class="author-head">
           @if (a.photo) {
             <img class="portrait" [src]="a.photo" [alt]="a.displayName" />
           }
-          <div>
-            <h1>{{ a.displayName }}</h1>
+          <div class="author-body">
+            <div class="detail-title">
+              <h1>{{ a.displayName }}</h1>
+              <app-back-link />
+            </div>
             @if (a.lifespan || a.description) {
               <p class="muted">{{ a.lifespan }}{{ a.lifespan && a.description ? ' · ' : '' }}{{ a.description }}</p>
             }
@@ -49,8 +51,10 @@ import { CatalogService } from './catalog.service';
         }
       </article>
     } @else if (catalog.loaded()) {
+      <app-back-link />
       <p class="empty">Autor no encontrado. <a routerLink="/">Volver</a></p>
     } @else {
+      <app-back-link />
       <p class="empty">Cargando…</p>
     }
   `,

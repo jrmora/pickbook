@@ -11,11 +11,17 @@ import { ReadSyncService } from './read-sync.service';
   template: `
     <header class="topbar">
       <a routerLink="/" class="brand">📚 PickBook</a>
-      <span class="tagline">Libros en español · Bibliothèque de Québec</span>
       <span class="tools">
         @if (sync.user(); as user) {
-          <button type="button" class="account-btn" (click)="sync.logout()" [disabled]="sync.pending()">
-            {{ user.displayName || user.email }} · Salir
+          @let accountName = user.displayName || user.email || 'Google';
+          <button type="button" class="account-btn" (click)="sync.logout()" [disabled]="sync.pending()"
+            [attr.aria-label]="'Cerrar sesión de ' + accountName"
+            [title]="'Cerrar sesión de ' + accountName">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21a8 8 0 0 1 16 0" />
+            </svg>
+            <span class="account-label">{{ accountName }} · Salir</span>
           </button>
         } @else {
           <button type="button" class="icon-btn" aria-label="Entrar con Google" title="Entrar con Google" (click)="sync.login()">
@@ -73,9 +79,9 @@ import { ReadSyncService } from './read-sync.service';
       }
       La disponibilidad en tiempo real está en el catálogo.
       @if (sync.user()) {
-        Las marcas « leído » se sincronizan con tu cuenta de Google.
+        Las listas « leído » y « quiero leer » se sincronizan con tu cuenta de Google.
       } @else {
-        Las marcas « leído » se guardan en este navegador. Entra con Google para sincronizarlas.
+        Las listas « leído » y « quiero leer » se guardan en este navegador. Entra con Google para sincronizarlas.
       }
     </footer>
   `,

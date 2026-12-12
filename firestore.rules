@@ -8,5 +8,12 @@ service cloud.firestore {
         && request.resource.data.read is bool;
       allow delete: if false;
     }
+    match /users/{userId}/wantedBooks/{bookId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow create, update: if request.auth != null && request.auth.uid == userId
+        && request.resource.data.keys().hasOnly(['wanted'])
+        && request.resource.data.wanted is bool;
+      allow delete: if false;
+    }
   }
 }

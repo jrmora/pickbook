@@ -37,6 +37,17 @@ const PALETTE = ['#7b4b94', '#2f6f73', '#a4553a', '#3d5a80', '#6b705c', '#9c4f6b
         [title]="read ? 'Leído · marcar como no leído' : 'Marcar como leído'"
         (click)="prefs.toggleRead(b.id)"
       >✓</button>
+      @let wanted = prefs.isWanted(b.id);
+      <button
+        type="button"
+        class="want-toggle"
+        [class.on]="wanted"
+        [attr.aria-pressed]="wanted"
+        [disabled]="!prefs.wantReady()"
+        [attr.aria-label]="(wanted ? 'Quitar de Quiero leer: ' : 'Añadir a Quiero leer: ') + b.title"
+        [title]="wanted ? 'Quitar de Quiero leer' : 'Añadir a Quiero leer'"
+        (click)="prefs.toggleWant(b.id)"
+      >{{ wanted ? '♥' : '♡' }}</button>
       <div class="body">
         <a class="title" [routerLink]="['/libro', b.id]">{{ b.title }}</a>
         @if (b.authorId) {

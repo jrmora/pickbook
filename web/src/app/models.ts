@@ -1,3 +1,9 @@
+export interface SeriesWork {
+  position: number;
+  title: string;
+  bookId?: string;
+}
+
 export interface SeriesInfo {
   name: string;
   position?: number;
@@ -7,6 +13,8 @@ export interface SeriesInfo {
   /** Titles that should be read before but are not available in Spanish here. */
   readAfterMissing?: string[];
   note?: string;
+  works?: SeriesWork[];
+  source?: string;
 }
 
 export interface Edition {
@@ -31,13 +39,19 @@ export interface Book {
   pages?: number;
   isbn?: string;
   cover?: string;
+  coverSource?: string;
+  coverAlternative?: boolean;
   synopsis?: string;
   /** Language of the source synopsis; when it is not Spanish, `synopsis` holds an AI translation. */
   synopsisLang?: 'es' | 'fr' | 'en';
   /** Source text when `synopsis` is a translation. */
   synopsisOriginal?: string;
+  longerCatalogSynopsisUrl?: string;
+  lgbtiSource?: { name: string; url: string };
+  films?: { id: string; title: string; year?: number; work: string }[];
   category: string;
   subgenres: string[];
+  browseFilters?: string[];
   audience: 'adult' | 'teen' | 'child';
   libraries: string[];
   copies: number;
@@ -89,5 +103,6 @@ export interface Library {
 export interface Meta {
   generatedAt: string;
   categories: Category[];
+  browseFilters?: Category[];
   libraries: Library[];
 }

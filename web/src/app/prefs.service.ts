@@ -5,6 +5,7 @@ export type Theme = 'light' | 'dark';
 
 const THEME_KEY = 'pickbook-theme';
 const READ_KEY = 'pickbook-read';
+const WANT_KEY = 'pickbook-want';
 
 function load(key: string): string | null {
   try {
@@ -22,7 +23,10 @@ export class PrefsService {
   readonly theme = signal<Theme>(this.initialTheme());
   readonly read = signal<ReadonlySet<string>>(new Set(JSON.parse(load(READ_KEY) ?? '[]') as string[]));
   readonly readReady = signal(true);
+  readonly want = signal<ReadonlySet<string>>(new Set(JSON.parse(load(WANT_KEY) ?? '[]') as string[]));
+  readonly wantReady = signal(true);
   private readHandler: ((id: string, value: boolean) => void) | null = null;
+  private wantHandler: ((id: string, value: boolean) => void) | null = null;
   private bookIds: ReadonlyMap<string, { id: string }> = new Map();
 
   constructor() {
@@ -53,9 +57,31 @@ export class PrefsService {
     this.save(READ_KEY, JSON.stringify([...next]), 'No se pudo guardar « leído » en este navegador.');
   }
 
-  /** Moves « leído » marks saved under an edition ID to the ID of the merged book. */
+  isWanted(id: string): boolean {
+    return this.want().has(id);
+  }
+
+  toggleWant(id: string) {
+    if (!this.wantReady()) return;
+    if (this.wantHandler) {
+      this.wantHandler(id, !this.isWanted(id));
+      return;
+    }
+    const next = new Set(this.want());
+    if (!next.delete(id)) next.add(id);
+    this.want.set(next);
+    this.save(WANT_KEY, JSON.stringify([...next]), 'No se pudo guardar « quiero leer » en este navegador.');
+  }
+
+  /** Moves marks saved under an edition ID to the ID of the merged book. */
   remapRead(byId: ReadonlyMap<string, { id: string }>) {
     this.bookIds = byId;
+    const wanted = this.want();
+    const normalizedWant = this.normalize(wanted);
+    if (normalizedWant.size !== wanted.size || [...normalizedWant].some((id) => !wanted.has(id))) {
+      this.want.set(normalizedWant);
+      if (!this.wantHandler) this.save(WANT_KEY, JSON.stringify([...normalizedWant]), 'No se pudo guardar « quiero leer » en este navegador.');
+    }
     const current = this.read();
     const next = this.normalize(current);
     if (next.size === current.size && [...next].every((id) => current.has(id))) return;
@@ -85,6 +111,19 @@ export class PrefsService {
   useLocalReads() {
     this.readHandler = null;
     this.read.set(this.normalize(JSON.parse(load(READ_KEY) ?? '[]') as string[]));
+  }
+
+  setCloudWants(ids: Iterable<string>) {
+    this.want.set(this.normalize(ids));
+  }
+
+  useCloudWants(handler: (id: string, value: boolean) => void) {
+    this.wantHandler = handler;
+  }
+
+  useLocalWants() {
+    this.wantHandler = null;
+    this.want.set(this.normalize(JSON.parse(load(WANT_KEY) ?? '[]') as string[]));
   }
 
   private normalize(ids: Iterable<string>): Set<string> {

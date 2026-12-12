@@ -29,6 +29,28 @@ CATEGORIES = [
     ("idiomas", "Idiomas", "🗣️"),
     ("referencia", "Referencia", "📖"),
 ]
+BROWSE_FILTERS = [
+    ("contemporanea", "Novela contemporánea", "📖"),
+    ("infantil", "Infantil", "🧸"),
+    ("novela-historica", "Novela histórica", "🏰"),
+    ("misterio-thriller", "Misterio y thriller", "🔍"),
+    ("romance", "Romance", "💗"),
+    ("fantasia-ciencia-ficcion", "Fantasía y ciencia ficción", "🚀"),
+    ("desarrollo-personal", "Desarrollo personal y bienestar", "🌿"),
+    ("biografia", "Biografías y memorias", "👤"),
+    ("psicologia-filosofia", "Psicología y filosofía", "🧠"),
+    ("historia-divulgacion", "Historia y divulgación", "🏛️"),
+    ("religion", "Espiritualidad y religión", "🕊️"),
+    ("novela", "Todas las novelas y relatos", "🌙"),
+    ("juvenil", "Juvenil", "🎒"),
+    ("comic", "Cómic y novela gráfica", "💬"),
+    ("poesia", "Poesía y teatro", "🪶"),
+    ("ensayo", "Ensayo y crítica", "🧐"),
+    ("practica", "Cocina, viajes y aficiones", "🍳"),
+    ("arte", "Arte y música", "🎨"),
+    ("idiomas", "Idiomas", "🗣️"),
+    ("referencia", "Referencia", "📖"),
+]
 SUBGENRES = {
     "novela": [
         ("policiaca", "Policíaca y crimen"),
@@ -103,6 +125,43 @@ def kids_subgenres(b):
     if fiction and not {"bebes", "album", "primeras-novelas", "rimas"} & set(found) and b["pages"]:
         found.append("album" if b["pages"] <= 48 else "primeras-novelas")
     return found
+
+
+def has_psychology_or_philosophy(b):
+    dewey = b["dewey"]
+    subjects = json.loads(b["subjects"] or "[]")
+    return (
+        dewey is not None and 100 <= dewey < 200 and not 130 <= dewey < 140
+        or any(re.search(r"psycholog|psicolog|philosoph|filosof", subject, re.I) for subject in subjects)
+    )
+
+
+def browse_filters(book):
+    category = book["category"]
+    genres = set(book["subgenres"])
+    result = {category}
+    if category == "novela":
+        for filter_id, subgenres in (
+            ("contemporanea", {"literaria"}),
+            ("novela-historica", {"historica"}),
+            ("misterio-thriller", {"policiaca", "thriller"}),
+            ("romance", {"romantica"}),
+            ("fantasia-ciencia-ficcion", {"fantasia", "ciencia-ficcion"}),
+        ):
+            if genres & subgenres:
+                result.add(filter_id)
+    if category == "bienestar":
+        result.add("desarrollo-personal")
+    if category in {"historia", "ciencia"}:
+        result.add("historia-divulgacion")
+    if category in {"bienestar", "ensayo", "historia", "ciencia", "referencia"} and book.get("_psychology"):
+        result.add("psicologia-filosofia")
+    ordered = [filter_id for filter_id, _, _ in BROWSE_FILTERS if filter_id in result]
+    if category not in ordered:
+        ordered.append(category)
+    return ordered
+
+
 STOP = {
     "es": " el la los las que una por para con del como pero sus este esta ",
     "fr": " le la les une des du est pour avec dans sur qui son ses aux ",
@@ -139,6 +198,77 @@ def edition_rank(b):
     return ("series" in b, "synopsis" in b, "cover" in b, len(b["libraries"]), b["year"] or 0)
 
 
+def cached_cover_index(con, saved_docs=(), excluded=()):
+    index = {}
+    def add_docs(docs):
+        for doc in docs:
+            title, work, cover = doc.get("title"), doc.get("key"), doc.get("cover_i")
+            if not title or not re.fullmatch(r"/works/OL\d+W", work or ""):
+                continue
+            for author in doc.get("author_name", []):
+                key = (norm(title), norm(author))
+                works = index.setdefault(key, {})
+                if isinstance(cover, int) and not isinstance(cover, bool) and cover > 0 and cover not in excluded:
+                    works[work] = cover
+                else:
+                    works.setdefault(work, None)
+
+    add_docs(saved_docs)
+    if con:
+        for (body,) in con.execute(
+            "select body from http_cache where status=200 and url like '%openlibrary.org/search.json%' and body is not null"
+        ):
+            result = json.loads(body)
+            docs = result.get("docs", [])
+            if isinstance(result.get("numFound"), int) and result["numFound"] <= len(docs):
+                add_docs(docs)
+    return index
+
+
+def apply_cached_cover(book, subtitle, series_pos, index):
+    title, author = norm(book["title"]), norm(book["authorName"])
+    if book.get("cover") or len(title) < 8 or not author or series_pos:
+        return
+    if norm(subtitle) and norm(subtitle) not in GENERIC_SUBTITLES:
+        return
+    matches = index.get((title, author), {})
+    if len(matches) != 1:
+        return
+    work, cover = next(iter(matches.items()))
+    if cover is None:
+        return
+    book["cover"] = f"https://covers.openlibrary.org/b/id/{cover}-M.jpg"
+    book["coverSource"] = f"https://openlibrary.org{work}"
+    book["coverAlternative"] = True
+
+
+def apply_curated_book(book, curated):
+    entry = curated.get(book["id"])
+    if not entry:
+        return
+    if book["authorId"] != entry["authorId"] or book["isbn"] != entry["isbn"]:
+        raise ValueError(f"Incorrect identity for curated book: {book['id']}")
+    if entry.get("synopsis"):
+        book["synopsis"] = entry["synopsis"]
+        book["synopsisLang"] = "es"
+    if book.get("category") == "infantil" and entry.get("lgbtiSource"):
+        book["lgbtiSource"] = entry["lgbtiSource"]
+    if not book.get("cover") and entry.get("cover"):
+        cover = entry["cover"]
+        book["cover"] = f"https://covers.openlibrary.org/b/id/{cover['id']}-M.jpg"
+        book["coverSource"] = f"https://openlibrary.org/books/{cover['edition']}"
+        book["coverAlternative"] = True
+
+
+def apply_films(book, film_data):
+    entry = film_data.get(book["id"])
+    if not entry:
+        return
+    if book["authorId"] != entry["authorId"] or book["isbn"] != entry["isbn"]:
+        raise ValueError(f"Incorrect identity for film data: {book['id']}")
+    book["films"] = entry["films"]
+
+
 def merge_editions(books):
     """The catalogue has one record per edition; show one card per work (same author, title and subtitle)."""
     groups = {}
@@ -158,7 +288,22 @@ def merge_editions(books):
             main = cluster[0]
             if len(cluster) > 1:
                 for other in cluster[1:]:
-                    for field in ("cover", "synopsis", "synopsisLang", "originalTitle", "subtitle", "pages"):
+                    main["_psychology"] = main.get("_psychology", False) or other.get("_psychology", False)
+                    if not main.get("cover") and other.get("cover"):
+                        for field in ("cover", "coverSource", "coverAlternative"):
+                            if field in other:
+                                main[field] = other[field]
+                    if not main.get("synopsis") and other.get("synopsis"):
+                        for field in ("synopsis", "synopsisLang", "longerCatalogSynopsisUrl"):
+                            if field in other:
+                                main[field] = other[field]
+                    if main.get("category") == "infantil" and not main.get("lgbtiSource") and other.get("lgbtiSource"):
+                        main["lgbtiSource"] = other["lgbtiSource"]
+                    if other.get("films"):
+                        films = {film["id"]: film for film in main.get("films", [])}
+                        films.update({film["id"]: film for film in other["films"]})
+                        main["films"] = sorted(films.values(), key=lambda f: (f.get("year", 9999), f["title"], f["id"]))
+                    for field in ("originalTitle", "subtitle", "pages"):
                         if not main.get(field) and other.get(field):
                             main[field] = other[field]
                 ratings = [m["rating"] for m in cluster if "rating" in m]
@@ -179,6 +324,37 @@ def merge_editions(books):
     return merged
 
 
+def apply_curated_series(books, curated):
+    by_id = {}
+    for book in books:
+        by_id[book["id"]] = book
+        for edition in book.get("editions", []):
+            by_id[edition["id"]] = book
+
+    for series in curated:
+        works = []
+        matched = []
+        for position, work in enumerate(series["works"], 1):
+            candidates = [by_id[book_id] for book_id in work.get("bookIds", []) if book_id in by_id]
+            if any(book.get("authorId") != series["authorId"] for book in candidates):
+                raise ValueError(f"Incorrect author in curated series: {series['name']} #{position}")
+            if len({book["id"] for book in candidates}) > 1:
+                raise ValueError(f"Multiple books in curated series: {series['name']} #{position}")
+            book = candidates[0] if candidates else None
+            entry = {"title": work["title"], "position": position}
+            if book:
+                entry["bookId"] = book["id"]
+                matched.append((book, position))
+            works.append(entry)
+
+        for book, position in matched:
+            book["series"] = {
+                "name": series["name"], "position": position, "total": len(works),
+                "works": works, "source": series["source"],
+            }
+            book["_before"] = [work["title"] for work in works[:position - 1]]
+
+
 def main():
     con = sqlite3.connect(DB)
     con.row_factory = sqlite3.Row
@@ -191,6 +367,11 @@ def main():
         for r in con.execute("select * from author_other order by year desc"):
             other.setdefault(r["author_key"], []).append(r)
 
+    curated_books = json.loads((ROOT / "data" / "ai" / "books-curated.json").read_text())
+    film_data = json.loads((ROOT / "data" / "ai" / "film-adaptations.json").read_text())
+    saved_covers = json.loads((ROOT / "data" / "ai" / "cover-search.json").read_text())
+    excluded_covers = set(json.loads((ROOT / "data" / "ai" / "cover-search-excluded.json").read_text()))
+    cover_index = cached_cover_index(con if has("http_cache") else None, saved_covers, excluded_covers)
     rows = con.execute("select * from book").fetchall()
     books = []
     for b in rows:
@@ -215,6 +396,7 @@ def main():
             "copies": b["copies"],
             "catalogUrl": b["url"],
             "_subtitle_raw": b["subtitle"],
+            "_psychology": has_psychology_or_philosophy(b),
         }
         if o and o["cover_id"]:
             book["cover"] = f"https://covers.openlibrary.org/b/id/{o['cover_id']}-M.jpg"
@@ -225,12 +407,22 @@ def main():
             synopsis = clean_synopsis(synopsis)
             book["synopsis"] = synopsis
             book["synopsisLang"] = "es" if a and synopsis == a["synopsis"] else lang_of(synopsis)
+        if a and a["synopsis"] and b["abstract"] and len(clean_synopsis(b["abstract"])) > len(a["synopsis"]):
+            book["longerCatalogSynopsisUrl"] = b["url"]
+        apply_curated_book(book, curated_books)
+        apply_films(book, film_data)
+        apply_cached_cover(book, b["subtitle"], b["series_pos"], cover_index)
         if a and a["saga_name"]:
             book["series"] = {"name": a["saga_name"], "position": a["saga_pos"], "total": a["saga_total"], "note": a["note"]}
             book["_before"] = json.loads(a["read_after"] or "[]")
         books.append(book)
 
     books = merge_editions(books)
+    for book in books:
+        book["browseFilters"] = browse_filters(book)
+        book.pop("_psychology", None)
+    curated = json.loads((ROOT / "data" / "ai" / "series-curated.json").read_text())
+    apply_curated_series(books, curated)
     if has("synopsis_es"):
         translated = {r["src_hash"]: r["es"] for r in con.execute("select src_hash, es from synopsis_es")}
         for book in books:
@@ -293,16 +485,21 @@ def main():
         })
 
     cat_count = Counter(b["category"] for b in books)
-    sub_count = Counter(s for b in books for s in b["subgenres"])
+    sub_count = Counter((b["category"], s) for b in books for s in b["subgenres"])
+    browse_count = Counter(f for b in books for f in b["browseFilters"])
     lib_count = Counter(l for b in books for l in b["libraries"])
     meta = {
         "generatedAt": date.today().isoformat(),
         "categories": [
             {
                 "id": cid, "label": label, "icon": icon, "count": cat_count[cid],
-                **({"subgenres": [{"id": s, "label": l, "count": sub_count[s]} for s, l in SUBGENRES[cid] if sub_count[s]]} if cid in SUBGENRES else {}),
+                **({"subgenres": [{"id": s, "label": l, "count": sub_count[(cid, s)]} for s, l in SUBGENRES[cid] if sub_count[(cid, s)]]} if cid in SUBGENRES else {}),
             }
             for cid, label, icon in CATEGORIES if cat_count[cid]
+        ],
+        "browseFilters": [
+            {"id": fid, "label": label, "icon": icon, "count": browse_count[fid]}
+            for fid, label, icon in BROWSE_FILTERS if browse_count[fid]
         ],
         "libraries": [{"name": n, "count": c} for n, c in sorted(lib_count.items(), key=lambda x: -x[1])],
     }

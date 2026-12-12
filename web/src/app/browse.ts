@@ -4,10 +4,42 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { map } from 'rxjs';
 import { BookCard } from './book-card';
 import { CatalogService } from './catalog.service';
-import { Book } from './models';
+import { Book, Category, Subgenre } from './models';
 import { PrefsService } from './prefs.service';
 
 const PAGE = 48;
+const ADULT_READING = 'lecturas-adultos';
+const OTHER_TOPICS = 'otros-temas';
+const READING_GENRES = [
+  ['contemporanea', 'Novela contemporánea'],
+  ['novela-historica', 'Novela histórica'],
+  ['misterio-thriller', 'Misterio y thriller'],
+  ['romance', 'Romance'],
+  ['fantasia-ciencia-ficcion', 'Fantasía y ciencia ficción'],
+  ['desarrollo-personal', 'Desarrollo personal'],
+  ['biografia', 'Biografías y memorias'],
+  ['psicologia-filosofia', 'Psicología y filosofía'],
+  ['historia-divulgacion', 'Historia y divulgación'],
+  ['religion', 'Espiritualidad y religión'],
+] as const;
+const NOVEL_GENRES = READING_GENRES.slice(0, 5).map(([id]) => id);
+const OTHER_CATEGORIES = new Set([
+  'juvenil', 'comic', 'poesia', 'biografia', 'ensayo', 'historia', 'ciencia', 'bienestar',
+  'practica', 'arte', 'religion', 'idiomas', 'referencia',
+]);
+
+function isAdultReading(book: Book): boolean {
+  return book.audience === 'adult' && (book.category === 'novela'
+    || READING_GENRES.some(([id]) => book.browseFilters?.includes(id)));
+}
+
+function matchesReadingGenre(book: Book, genre: string): boolean {
+  if (!isAdultReading(book)) return false;
+  if (genre === 'otras-novelas') {
+    return book.category === 'novela' && !NOVEL_GENRES.some((id) => book.browseFilters?.includes(id));
+  }
+  return !!book.browseFilters?.includes(genre);
+}
 // Remembers how many cards were shown per filter so going back restores the scroll position.
 const shownByQuery = new Map<string, number>();
 
@@ -32,15 +64,18 @@ const norm = (s: string) =>
 
       <div class="chip-row" role="group" aria-label="Categorías">
         <button class="pill" [class.active]="!params().cat" (click)="setCategory(null)">Todo</button>
-        @for (c of catalog.meta()?.categories; track c.id) {
+        @for (c of filters(); track c.id) {
           <button class="pill" [class.active]="params().cat === c.id" (click)="setCategory(c.id)">
             {{ c.icon }} {{ c.label }} <small>{{ c.count }}</small>
           </button>
         }
+        @if (legacyCategory(); as c) {
+          <button class="pill active" (click)="setCategory(c.id)">{{ c.icon }} {{ c.label }} <small>{{ c.count }}</small></button>
+        }
       </div>
 
       @if (subgenres().length) {
-        <div class="chip-row sub" role="group" aria-label="Subgéneros">
+        <div class="chip-row sub" [class.expanded]="params().cat === 'lecturas-adultos'" role="group" aria-label="Subgéneros">
           <button class="pill" [class.active]="!params().sub" (click)="setParam('sub', null)">Todos los géneros</button>
           @for (s of subgenres(); track s.id) {
             <button class="pill" [class.active]="params().sub === s.id" (click)="setParam('sub', s.id)">
@@ -57,16 +92,14 @@ const norm = (s: string) =>
             <option [value]="l.name">{{ l.name }} ({{ l.count }})</option>
           }
         </select>
-        <select [value]="params().saga" (change)="setParam('saga', $any($event.target).value)" aria-label="Sagas">
-          <option value="">Sagas: todo</option>
-          <option value="start">Sin spoilers: independientes o 1.º de saga</option>
-          <option value="only">Solo libros de saga</option>
-        </select>
-        <select [value]="params().read" (change)="setParam('read', $any($event.target).value)" aria-label="Leídos">
-          <option value="">Leídos: todos</option>
-          <option value="hide">Ocultar leídos ({{ prefs.read().size }})</option>
-          <option value="only">Solo leídos</option>
-        </select>
+        <div class="read-filters" role="group" aria-label="Leídos">
+          <button type="button" class="pill" [class.active]="!params().read" [attr.aria-pressed]="!params().read" (click)="setParam('read', null)">Todos</button>
+          <button type="button" class="pill" [class.active]="params().read === 'hide'" [attr.aria-pressed]="params().read === 'hide'" (click)="setParam('read', 'hide')">Ocultar leídos ({{ prefs.read().size }})</button>
+          <button type="button" class="pill" [class.active]="params().read === 'only'" [attr.aria-pressed]="params().read === 'only'" (click)="setParam('read', 'only')">Solo leídos</button>
+        </div>
+        <button type="button" class="pill" aria-label="Quiero leer" title="Quiero leer" [class.active]="params().wanted === '1'"
+          [attr.aria-pressed]="params().wanted === '1'"
+          (click)="setParam('wanted', params().wanted === '1' ? null : '1')">♡</button>
         <select [value]="params().sort" (change)="setParam('sort', $any($event.target).value)" aria-label="Orden">
           <option value="">Mejor valorados</option>
           <option value="recent">Más recientes</option>
@@ -111,30 +144,67 @@ export class Browse {
         cat: p.get('cat') ?? '',
         sub: p.get('sub') ?? '',
         lib: p.get('lib') ?? '',
-        saga: p.get('saga') ?? '',
         sort: p.get('sort') ?? '',
         read: p.get('read') ?? '',
+        wanted: p.get('wanted') ?? '',
       })),
     ),
     { requireSync: true },
   );
 
-  protected readonly subgenres = computed(
-    () => this.catalog.meta()?.categories.find((c) => c.id === this.params().cat)?.subgenres ?? [],
-  );
+  protected readonly subgenres = computed((): Subgenre[] => {
+    const cat = this.params().cat;
+    const books = this.catalog.books();
+    if (cat === ADULT_READING) {
+      return [...READING_GENRES, ['otras-novelas', 'Otras novelas y relatos'] as const]
+        .map(([id, label]) => ({ id, label, count: books.filter((book) => matchesReadingGenre(book, id)).length }));
+    }
+    if (cat === OTHER_TOPICS) {
+      return (this.catalog.meta()?.categories ?? [])
+        .filter((category) => OTHER_CATEGORIES.has(category.id))
+        .map(({ id, label, count }) => ({ id, label, count }));
+    }
+    return this.catalog.meta()?.categories.find((c) => c.id === cat)?.subgenres ?? [];
+  });
+
+  protected readonly filters = computed((): Category[] => {
+    const meta = this.catalog.meta();
+    if (!meta) return [];
+    const books = this.catalog.books();
+    const categories = meta.categories.filter((c) => c.id === 'infantil').map((c) => ({ ...c, label: 'Niños' }));
+    return [
+      { id: ADULT_READING, label: 'Adultos', icon: '📚', count: books.filter(isAdultReading).length },
+      ...categories,
+      { id: OTHER_TOPICS, label: 'Otros temas', icon: '🗂️',
+        count: books.filter((book) => OTHER_CATEGORIES.has(book.category)).length },
+    ];
+  });
+  protected readonly legacyCategory = computed(() => {
+    const id = this.params().cat;
+    return id && !this.filters().some((filter) => filter.id === id)
+      ? this.catalog.meta()?.browseFilters?.find((category) => category.id === id)
+        ?? this.catalog.meta()?.categories.find((category) => category.id === id)
+      : undefined;
+  });
 
   protected readonly results = computed(() => {
-    const { q, cat, sub, lib, saga, sort, read } = this.params();
+    const { q, cat, sub, lib, sort, read, wanted } = this.params();
     const done = this.prefs.read();
+    const wantedBooks = this.prefs.want();
     const terms = norm(q).split(/\s+/).filter(Boolean);
     const list = this.catalog.books().filter((b) => {
-      if (cat && b.category !== cat) return false;
-      if (sub && !b.subgenres.includes(sub)) return false;
+      if (cat === ADULT_READING) {
+        if (!isAdultReading(b) || (sub && !matchesReadingGenre(b, sub))) return false;
+      } else if (cat === OTHER_TOPICS) {
+        if (!OTHER_CATEGORIES.has(b.category) || (sub && b.category !== sub)) return false;
+      } else {
+        if (cat && b.category !== cat && !b.browseFilters?.includes(cat)) return false;
+        if (sub && !b.subgenres.includes(sub)) return false;
+      }
       if (lib && !b.libraries.includes(lib)) return false;
       if (read === 'hide' && done.has(b.id)) return false;
       if (read === 'only' && !done.has(b.id)) return false;
-      if (saga === 'only' && !b.series) return false;
-      if (saga === 'start' && b.series && (b.series.readAfter?.length || b.series.readAfterMissing?.length)) return false;
+      if (wanted === '1' && !wantedBooks.has(b.id)) return false;
       if (terms.length) {
         const hay = norm(`${b.title} ${b.authorName ?? ''} ${b.series?.name ?? ''} ${b.originalTitle ?? ''}`);
         return terms.every((t) => hay.includes(t));
@@ -175,6 +245,6 @@ export class Browse {
 
   private navigate(queryParams: Record<string, string | null>) {
     this.limit.set(PAGE);
-    this.router.navigate([], { queryParams, queryParamsHandling: 'merge', replaceUrl: true });
+    this.router.navigate([], { queryParams: { ...queryParams, saga: null }, queryParamsHandling: 'merge', replaceUrl: true });
   }
 }

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Inspector Armand Gamache",
+    "authorId": "penny-louise",
+    "source": "https://louisepenny.com/faqs/",
+    "works": [
+      {"title": "Naturaleza muerta"},
+      {"title": "Muerte blanca"},
+      {"title": "El mes más cruel"},
+      {"title": "Una regla contra el asesinato"},
+      {"title": "Una revelación brutal"},
+      {"title": "Enterrad a los muertos", "bookIds": ["953182"]},
+      {"title": "El juego de la luz", "bookIds": ["986383"]},
+      {"title": "Un bello misterio", "bookIds": ["1009655"]},
+      {"title": "Un destello de luz"},
+      {"title": "El largo camino a casa"},
+      {"title": "La naturaleza de la bestia"},
+      {"title": "Una ofensa mortal", "bookIds": ["1119056"]},
+      {"title": "Casas de cristal"},
+      {"title": "El reino de los ciegos"},
+      {"title": "Un hombre mejor"},
+      {"title": "Aquí están todos los diablos"},
+      {"title": "La locura de las multitudes"},
+      {"title": "Un mundo de curiosidades"},
+      {"title": "El lobo gris"},
+      {"title": "The Black Wolf"},
+      {"title": "Miss Wolcott’s Ghost"}
+    ]
+  }
+]

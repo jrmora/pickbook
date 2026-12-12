@@ -1,0 +1,4274 @@
+{
+  "1204050": {
+    "authorId": "morante-elsa",
+    "isbn": "9788426425904",
+    "films": [
+      {
+        "id": "Q3821217",
+        "title": "La historia",
+        "work": "Q2279483",
+        "year": 1986
+      }
+    ]
+  },
+  "238723": {
+    "authorId": "bioy-casares-adolfo",
+    "isbn": "9788420614663",
+    "films": [
+      {
+        "id": "Q6463000",
+        "title": "La guerra del cerdo",
+        "work": "Q15714733",
+        "year": 1975
+      }
+    ]
+  },
+  "240922": {
+    "authorId": "garcia-marquez-gabriel",
+    "isbn": "9788423919000",
+    "films": [
+      {
+        "id": "Q5435060",
+        "title": "Goodbye Ark",
+        "work": "Q178869",
+        "year": 1984
+      }
+    ]
+  },
+  "271298": {
+    "authorId": "cabrera-infante-guillermo",
+    "isbn": "9788432207440",
+    "films": [
+      {
+        "id": "Q5262922",
+        "title": "Tres tristes tigres",
+        "work": "Q3540053",
+        "year": 1968
+      }
+    ]
+  },
+  "275956": {
+    "authorId": "benedetti-mario",
+    "isbn": "9789681904883",
+    "films": [
+      {
+        "id": "Q1634612",
+        "title": "La tregua",
+        "work": "Q5968310",
+        "year": 1974
+      },
+      {
+        "id": "Q5968312",
+        "title": "La tregua",
+        "work": "Q5968310",
+        "year": 2003
+      }
+    ]
+  },
+  "292039": {
+    "authorId": "goscinny-rene",
+    "isbn": "9788434567245",
+    "films": [
+      {
+        "id": "Q737904",
+        "title": "Astérix y Obélix: Misión Cleopatra",
+        "work": "Q742624",
+        "year": 2002
+      }
+    ]
+  },
+  "534756": {
+    "authorId": "grisham-john",
+    "isbn": "9788408039341",
+    "films": [
+      {
+        "id": "Q1213747",
+        "title": "Cámara sellada",
+        "work": "Q357606",
+        "year": 1996
+      }
+    ]
+  },
+  "535034": {
+    "authorId": "allende-isabel",
+    "isbn": "9780060951306",
+    "films": [
+      {
+        "id": "Q312394",
+        "title": "La casa de los espíritus",
+        "work": "Q1168267",
+        "year": 1993
+      }
+    ]
+  },
+  "538721": {
+    "authorId": "christie-agatha",
+    "isbn": "9788427201323",
+    "films": [
+      {
+        "id": "Q339029",
+        "title": "Después del funeral",
+        "work": "Q426600",
+        "year": 1963
+      }
+    ]
+  },
+  "539920": {
+    "authorId": "fielding-helen",
+    "isbn": "9788401461170",
+    "films": [
+      {
+        "id": "Q752313",
+        "title": "El diario de Bridget Jones",
+        "work": "Q2387225",
+        "year": 2001
+      }
+    ]
+  },
+  "539930": {
+    "authorId": "grisham-john",
+    "isbn": "9788495501066",
+    "films": [
+      {
+        "id": "Q151870",
+        "title": "Runaway Jury",
+        "work": "Q268078",
+        "year": 2003
+      }
+    ]
+  },
+  "539951": {
+    "authorId": "king-stephen",
+    "isbn": "9788401491023",
+    "films": [
+      {
+        "id": "Q25136484",
+        "title": "It",
+        "work": "Q602288",
+        "year": 2017
+      },
+      {
+        "id": "Q42726338",
+        "title": "It: Chapter Two",
+        "work": "Q602288",
+        "year": 2019
+      }
+    ]
+  },
+  "541690": {
+    "authorId": "vargas-llosa-mario",
+    "isbn": "9788420441696",
+    "films": [
+      {
+        "id": "Q129574",
+        "title": "La fiesta del Chivo",
+        "work": "Q650314",
+        "year": 2005
+      }
+    ]
+  },
+  "549662": {
+    "authorId": "king-stephen",
+    "isbn": "9780451153555",
+    "films": [
+      {
+        "id": "Q725552",
+        "title": "Misery",
+        "work": "Q596874",
+        "year": 1990
+      },
+      {
+        "id": "Q6308185",
+        "title": "Julie Ganapathi",
+        "work": "Q596874",
+        "year": 2003
+      }
+    ]
+  },
+  "549707": {
+    "authorId": "king-stephen",
+    "isbn": "9789700500720",
+    "films": [
+      {
+        "id": "Q940066",
+        "title": "The Dark Half",
+        "work": "Q845944",
+        "year": 1993
+      }
+    ]
+  },
+  "559246": {
+    "authorId": "vargas-llosa-mario",
+    "isbn": "9788466302296",
+    "films": [
+      {
+        "id": "Q1425127",
+        "title": "Realidad y ficción",
+        "work": "Q2296752",
+        "year": 1990
+      }
+    ]
+  },
+  "560692": {
+    "authorId": "mccullough-colleen",
+    "isbn": "9788401360251",
+    "films": [
+      {
+        "id": "Q4750061",
+        "title": "An Indecent Obsession",
+        "work": "Q16569753",
+        "year": 1985
+      }
+    ]
+  },
+  "589165": {
+    "authorId": "hemingway-ernest",
+    "isbn": "9789681502058",
+    "films": [
+      {
+        "id": "Q515572",
+        "title": "Por quién doblan las campanas",
+        "work": "Q200920",
+        "year": 1942
+      }
+    ]
+  },
+  "589196": {
+    "authorId": "kafka-franz",
+    "isbn": "9789681500511",
+    "films": [
+      {
+        "id": "Q18290054",
+        "title": "Metamorphosis",
+        "work": "Q184222",
+        "year": 1976
+      },
+      {
+        "id": "Q4376532",
+        "title": "Metamorphosis",
+        "work": "Q184222",
+        "year": 2002
+      }
+    ]
+  },
+  "715527": {
+    "authorId": "stevenson-robert-louis",
+    "isbn": "9788497645553",
+    "films": [
+      {
+        "id": "Q7836694",
+        "title": "Treasure Island",
+        "work": "Q185118",
+        "year": 1918
+      },
+      {
+        "id": "Q6430414",
+        "title": "La isla del tesoro (película de 1920)",
+        "work": "Q185118",
+        "year": 1920
+      },
+      {
+        "id": "Q2634066",
+        "title": "La isla del tesoro",
+        "work": "Q185118",
+        "year": 1934
+      },
+      {
+        "id": "Q7763157",
+        "title": "The Secret of Treasure Island",
+        "work": "Q185118",
+        "year": 1938
+      },
+      {
+        "id": "Q4338883",
+        "title": "Treasure Island",
+        "work": "Q185118",
+        "year": 1938
+      },
+      {
+        "id": "Q383854",
+        "title": "La isla del tesoro",
+        "work": "Q185118",
+        "year": 1950
+      },
+      {
+        "id": "Q2464759",
+        "title": "La isla del tesoro",
+        "work": "Q185118",
+        "year": 1972
+      },
+      {
+        "id": "Q4338885",
+        "title": "La isla del tesoro",
+        "work": "Q185118",
+        "year": 1972
+      },
+      {
+        "id": "Q3205677",
+        "title": "Treasure Island",
+        "work": "Q185118",
+        "year": 1973
+      },
+      {
+        "id": "Q2273883",
+        "title": "La isla del tesoro",
+        "work": "Q185118",
+        "year": 1985
+      },
+      {
+        "id": "Q655133",
+        "title": "La isla del tesoro",
+        "work": "Q185118",
+        "year": 1989
+      },
+      {
+        "id": "Q935421",
+        "title": "La isla del tesoro",
+        "work": "Q185118",
+        "year": 1990
+      },
+      {
+        "id": "Q1788520",
+        "title": "Muppet Treasure Island",
+        "work": "Q185118",
+        "year": 1996
+      },
+      {
+        "id": "Q2249557",
+        "title": "La isla del tesoro",
+        "work": "Q185118",
+        "year": 1999
+      },
+      {
+        "id": "Q3905599",
+        "title": "Pirates of Treasure Island",
+        "work": "Q185118",
+        "year": 2006
+      },
+      {
+        "id": "Q3205690",
+        "title": "Treasure Island",
+        "work": "Q185118",
+        "year": 2007
+      }
+    ]
+  },
+  "719123": {
+    "authorId": "grisham-john",
+    "isbn": "9788408041689",
+    "films": [
+      {
+        "id": "Q255376",
+        "title": "El cliente",
+        "work": "Q354058",
+        "year": 1994
+      }
+    ]
+  },
+  "720666": {
+    "authorId": "perez-reverte-arturo",
+    "isbn": "9788495501554",
+    "films": [
+      {
+        "id": "Q745544",
+        "title": "El maestro de esgrima",
+        "work": "Q2666171",
+        "year": 1992
+      }
+    ]
+  },
+  "721981": {
+    "authorId": "austen-jane",
+    "isbn": "9788497648813",
+    "films": [
+      {
+        "id": "Q940014",
+        "title": "Más fuerte que el orgullo",
+        "work": "Q170583",
+        "year": 1940
+      },
+      {
+        "id": "Q2088470",
+        "title": "Pride & Prejudice: A Latter-Day Comedy",
+        "work": "Q170583",
+        "year": 2003
+      },
+      {
+        "id": "Q1354148",
+        "title": "Bodas y prejuicios",
+        "work": "Q170583",
+        "year": 2004
+      },
+      {
+        "id": "Q270385",
+        "title": "Orgullo y prejuicio",
+        "work": "Q170583",
+        "year": 2005
+      },
+      {
+        "id": "Q108101957",
+        "title": "Fire Island (película)",
+        "work": "Q170583",
+        "year": 2022
+      }
+    ]
+  },
+  "722005": {
+    "authorId": "twain-mark",
+    "isbn": "9788497862776",
+    "films": [
+      {
+        "id": "Q5928051",
+        "title": "Huck and Tom",
+        "work": "Q215410",
+        "year": 1918
+      },
+      {
+        "id": "Q3787401",
+        "title": "Huckleberry Finn",
+        "work": "Q215410",
+        "year": 1920
+      },
+      {
+        "id": "Q3278801",
+        "title": "Huckleberry Finn",
+        "work": "Q215410",
+        "year": 1931
+      },
+      {
+        "id": "Q2472318",
+        "title": "Huckleberry Finn",
+        "work": "Q215410",
+        "year": 1939
+      },
+      {
+        "id": "Q319115",
+        "title": "Las aventuras de Huckleberry Finn",
+        "work": "Q215410",
+        "year": 1960
+      },
+      {
+        "id": "Q4426635",
+        "title": "The Adventures of Huckleberry Finn",
+        "work": "Q215410",
+        "year": 1973
+      },
+      {
+        "id": "Q965149",
+        "title": "Aventuras en el Mississipi",
+        "work": "Q215410",
+        "year": 1974
+      },
+      {
+        "id": "Q5928100",
+        "title": "Las aventuras del Mississippi",
+        "work": "Q215410",
+        "year": 1975
+      },
+      {
+        "id": "Q1210882",
+        "title": "Las aventuras de Huckleberry Finn",
+        "work": "Q215410",
+        "year": 1993
+      },
+      {
+        "id": "Q3266461",
+        "title": "Mud",
+        "work": "Q215410",
+        "year": 2012
+      },
+      {
+        "id": "Q23763028",
+        "title": "Band of Robbers",
+        "work": "Q215410",
+        "year": 2015
+      }
+    ]
+  },
+  "722011": {
+    "authorId": "alcott-louisa-may",
+    "isbn": "9788497862684",
+    "films": [
+      {
+        "id": "Q6652563",
+        "title": "Mujercitas",
+        "work": "Q523076",
+        "year": 1917
+      },
+      {
+        "id": "Q194766",
+        "title": "Mujercitas (película de 1918)",
+        "work": "Q523076",
+        "year": 1918
+      },
+      {
+        "id": "Q195274",
+        "title": "Little Women",
+        "work": "Q523076",
+        "year": 1933
+      },
+      {
+        "id": "Q1466426",
+        "title": "Little Women",
+        "work": "Q523076",
+        "year": 1949
+      },
+      {
+        "id": "Q850522",
+        "title": "Mujercitas",
+        "work": "Q523076",
+        "year": 1994
+      },
+      {
+        "id": "Q56241200",
+        "title": "Little Women",
+        "work": "Q523076",
+        "year": 2018
+      },
+      {
+        "id": "Q56881140",
+        "title": "Little Women",
+        "work": "Q523076",
+        "year": 2019
+      }
+    ]
+  },
+  "722016": {
+    "authorId": "stowe-harriet-beecher",
+    "isbn": "9788497862745",
+    "films": [
+      {
+        "id": "Q60840578",
+        "title": "Uncle Tom's Cabin",
+        "work": "Q2222",
+        "year": 1903
+      },
+      {
+        "id": "Q3549217",
+        "title": "Uncle Tom's Cabin",
+        "work": "Q2222",
+        "year": 1914
+      },
+      {
+        "id": "Q4004531",
+        "title": "Uncle Tom's Cabin",
+        "work": "Q2222",
+        "year": 1918
+      },
+      {
+        "id": "Q3549227",
+        "title": "La Cabaña del Tío Tom",
+        "work": "Q2222",
+        "year": 1927
+      },
+      {
+        "id": "Q18210045",
+        "title": "Topsy y Eva o La fildelidad de una esclava",
+        "work": "Q2222",
+        "year": 1927
+      }
+    ]
+  },
+  "762099": {
+    "authorId": "martin-santos-luis",
+    "isbn": "9788432207716",
+    "films": [
+      {
+        "id": "Q7801018",
+        "title": "Tiempo de silencio",
+        "work": "Q3311083",
+        "year": 1986
+      }
+    ]
+  },
+  "762122": {
+    "authorId": "kundera-milan",
+    "isbn": "9788472236820",
+    "films": [
+      {
+        "id": "Q1122571",
+        "title": "La insoportable levedad del ser",
+        "work": "Q917055",
+        "year": 1988
+      }
+    ]
+  },
+  "762124": {
+    "authorId": "kafka-franz",
+    "isbn": "9788420633510",
+    "films": [
+      {
+        "id": "Q18290054",
+        "title": "Metamorphosis",
+        "work": "Q184222",
+        "year": 1976
+      },
+      {
+        "id": "Q4376532",
+        "title": "Metamorphosis",
+        "work": "Q184222",
+        "year": 2002
+      }
+    ]
+  },
+  "762130": {
+    "authorId": "allende-isabel",
+    "isbn": "9789871138869",
+    "films": [
+      {
+        "id": "Q3415210",
+        "title": "De amor y de sombra",
+        "work": "Q3700163",
+        "year": 1994
+      }
+    ]
+  },
+  "762241": {
+    "authorId": "flaubert-gustave",
+    "isbn": "9788495311894",
+    "films": [
+      {
+        "id": "Q7884595",
+        "title": "Unholy Love",
+        "work": "Q193417",
+        "year": 1932
+      },
+      {
+        "id": "Q1747540",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 1934
+      },
+      {
+        "id": "Q3842236",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 1937
+      },
+      {
+        "id": "Q9026668",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 1947
+      },
+      {
+        "id": "Q742219",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 1949
+      },
+      {
+        "id": "Q4777868",
+        "title": "Anuradha",
+        "work": "Q193417",
+        "year": 1960
+      },
+      {
+        "id": "Q3791112",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 1969
+      },
+      {
+        "id": "Q1423795",
+        "title": "La hija de Ryan",
+        "work": "Q193417",
+        "year": 1970
+      },
+      {
+        "id": "Q1813438",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 1991
+      },
+      {
+        "id": "Q1700308",
+        "title": "Maya Memsaab",
+        "work": "Q193417",
+        "year": 1993
+      },
+      {
+        "id": "Q6726277",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 2000
+      },
+      {
+        "id": "Q17478107",
+        "title": "Las razones del corazón",
+        "work": "Q193417",
+        "year": 2011
+      },
+      {
+        "id": "Q15154960",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 2014
+      }
+    ]
+  },
+  "762597": {
+    "authorId": "funke-cornelia",
+    "isbn": "9780545079143",
+    "films": [
+      {
+        "id": "Q310734",
+        "title": "Corazón de tinta",
+        "work": "Q1458903",
+        "year": 2008
+      }
+    ]
+  },
+  "762600": {
+    "authorId": "vargas-llosa-mario",
+    "isbn": "9788466318709",
+    "films": [
+      {
+        "id": "Q129574",
+        "title": "La fiesta del Chivo",
+        "work": "Q650314",
+        "year": 2005
+      }
+    ]
+  },
+  "762803": {
+    "authorId": "rulfo-juan",
+    "isbn": "9788437604183",
+    "films": [
+      {
+        "id": "Q7159883",
+        "title": "Pedro Páramo",
+        "work": "Q1427966",
+        "year": 1967
+      },
+      {
+        "id": "Q127850160",
+        "title": "Pedro Páramo",
+        "work": "Q1427966",
+        "year": 2024
+      }
+    ]
+  },
+  "762876": {
+    "authorId": "kafka-franz",
+    "isbn": "9788497643641",
+    "films": [
+      {
+        "id": "Q822426",
+        "title": "El proceso",
+        "work": "Q36097",
+        "year": 1962
+      }
+    ]
+  },
+  "762877": {
+    "authorId": "shelley-mary-wollstonecraft",
+    "isbn": "9788497646888",
+    "films": [
+      {
+        "id": "Q1609358",
+        "title": "Life Without Soul",
+        "work": "Q150827",
+        "year": 1915
+      },
+      {
+        "id": "Q1609592",
+        "title": "Il mostro di Frankenstein",
+        "work": "Q150827",
+        "year": 1920
+      },
+      {
+        "id": "Q546829",
+        "title": "Frankenstein",
+        "work": "Q150827",
+        "year": 1931
+      },
+      {
+        "id": "Q1077374",
+        "title": "Son of Frankenstein",
+        "work": "Q150827",
+        "year": 1939
+      },
+      {
+        "id": "Q1444756",
+        "title": "La maldición de Frankenstein",
+        "work": "Q150827",
+        "year": 1957
+      },
+      {
+        "id": "Q1444725",
+        "title": "Frankenstein vs. Baragon",
+        "work": "Q150827",
+        "year": 1965
+      },
+      {
+        "id": "Q964239",
+        "title": "El cerebro de Frankenstein",
+        "work": "Q150827",
+        "year": 1969
+      },
+      {
+        "id": "Q527958",
+        "title": "Flesh for Frankenstein",
+        "work": "Q150827",
+        "year": 1973
+      },
+      {
+        "id": "Q651923",
+        "title": "Young Frankenstein",
+        "work": "Q150827",
+        "year": 1974
+      },
+      {
+        "id": "Q10715021",
+        "title": "Victor Frankenstein",
+        "work": "Q150827",
+        "year": 1977
+      },
+      {
+        "id": "Q11969941",
+        "title": "Frankenstein",
+        "work": "Q150827",
+        "year": 1984
+      },
+      {
+        "id": "Q1760713",
+        "title": "Frankenstein 90",
+        "work": "Q150827",
+        "year": 1984
+      },
+      {
+        "id": "Q118985",
+        "title": "The Bride",
+        "work": "Q150827",
+        "year": 1985
+      },
+      {
+        "id": "Q70080431",
+        "title": "Frankenstein",
+        "work": "Q150827",
+        "year": 1987
+      },
+      {
+        "id": "Q3082883",
+        "title": "Frankenstein Hospital General",
+        "work": "Q150827",
+        "year": 1988
+      },
+      {
+        "id": "Q833180",
+        "title": "Frankenstein de Mary Shelley",
+        "work": "Q150827",
+        "year": 1994
+      },
+      {
+        "id": "Q3751978",
+        "title": "Frankenstein",
+        "work": "Q150827",
+        "year": 2004
+      },
+      {
+        "id": "Q947600",
+        "title": "Posesión demencial",
+        "work": "Q150827",
+        "year": 2007
+      },
+      {
+        "id": "Q7735161",
+        "title": "The Frankenstein Syndrome",
+        "work": "Q150827",
+        "year": 2010
+      },
+      {
+        "id": "Q5490677",
+        "title": "Frankenstein: Day of the Beast",
+        "work": "Q150827",
+        "year": 2011
+      },
+      {
+        "id": "Q18786493",
+        "title": "Army of Frankensteins",
+        "work": "Q150827",
+        "year": 2014
+      },
+      {
+        "id": "Q19878298",
+        "title": "Frankenstein",
+        "work": "Q150827",
+        "year": 2015
+      },
+      {
+        "id": "Q16637004",
+        "title": "Victor Frankenstein",
+        "work": "Q150827",
+        "year": 2015
+      },
+      {
+        "id": "Q124393045",
+        "title": "Frankenstein",
+        "work": "Q150827",
+        "year": 2025
+      }
+    ]
+  },
+  "763503": {
+    "authorId": "hugo-victor",
+    "isbn": "9788497649049",
+    "films": [
+      {
+        "id": "Q3233876",
+        "title": "Les Misérables",
+        "work": "Q180736",
+        "year": 1913
+      },
+      {
+        "id": "Q3655152",
+        "title": "Les Misérables",
+        "work": "Q180736",
+        "year": 1917
+      },
+      {
+        "id": "Q3233877",
+        "title": "Les Misérables",
+        "work": "Q180736",
+        "year": 1926
+      },
+      {
+        "id": "Q1217117",
+        "title": "Los miserables",
+        "work": "Q180736",
+        "year": 1933
+      },
+      {
+        "id": "Q259574",
+        "title": "Los miserables",
+        "work": "Q180736",
+        "year": 1935
+      },
+      {
+        "id": "Q4131330",
+        "title": "Gavroche",
+        "work": "Q180736",
+        "year": 1937
+      },
+      {
+        "id": "Q5350825",
+        "title": "Les Misérables",
+        "work": "Q180736",
+        "year": 1944
+      },
+      {
+        "id": "Q3233878",
+        "title": "Les Misérables",
+        "work": "Q180736",
+        "year": 1948
+      },
+      {
+        "id": "Q20459162",
+        "title": "Bakti",
+        "work": "Q180736",
+        "year": 1950
+      },
+      {
+        "id": "Q956955",
+        "title": "El inspector de hierro",
+        "work": "Q180736",
+        "year": 1952
+      },
+      {
+        "id": "Q10959077",
+        "title": "Kundan",
+        "work": "Q180736",
+        "year": 1955
+      },
+      {
+        "id": "Q2394581",
+        "title": "Los miserables",
+        "work": "Q180736",
+        "year": 1958
+      },
+      {
+        "id": "Q1114422",
+        "title": "Los miserables",
+        "work": "Q180736",
+        "year": 1982
+      },
+      {
+        "id": "Q1780602",
+        "title": "Testigo de excepción",
+        "work": "Q180736",
+        "year": 1995
+      },
+      {
+        "id": "Q1193096",
+        "title": "Los miserables",
+        "work": "Q180736",
+        "year": 1998
+      },
+      {
+        "id": "Q28234",
+        "title": "Les Misérables",
+        "work": "Q180736",
+        "year": 2012
+      }
+    ]
+  },
+  "766844": {
+    "authorId": "meyer-stephenie",
+    "isbn": "9786071100337",
+    "films": [
+      {
+        "id": "Q60506",
+        "title": "The Twilight Saga: Breaking Dawn – Part 1",
+        "work": "Q53945",
+        "year": 2011
+      },
+      {
+        "id": "Q60487",
+        "title": "The Twilight Saga: Breaking Dawn – Part 2",
+        "work": "Q53945",
+        "year": 2012
+      }
+    ]
+  },
+  "766845": {
+    "authorId": "meyer-stephenie",
+    "isbn": "9789707709942",
+    "films": [
+      {
+        "id": "Q160071",
+        "title": "Crepúsculo",
+        "work": "Q189378",
+        "year": 2008
+      }
+    ]
+  },
+  "766846": {
+    "authorId": "meyer-stephenie",
+    "isbn": "9789705800238",
+    "films": [
+      {
+        "id": "Q116928",
+        "title": "The Twilight Saga: New Moon",
+        "work": "Q191540",
+        "year": 2009
+      }
+    ]
+  },
+  "769749": {
+    "authorId": "stoker-bram",
+    "isbn": "9788497645515",
+    "films": [
+      {
+        "id": "Q2561725",
+        "title": "Drakula halála",
+        "work": "Q41542",
+        "year": 1921
+      },
+      {
+        "id": "Q151895",
+        "title": "Nosferatu, el vampiro",
+        "work": "Q41542",
+        "year": 1922
+      },
+      {
+        "id": "Q279378",
+        "title": "Dracula",
+        "work": "Q41542",
+        "year": 1931
+      },
+      {
+        "id": "Q1102110",
+        "title": "Drácula",
+        "work": "Q41542",
+        "year": 1931
+      },
+      {
+        "id": "Q282276",
+        "title": "La hija de Drácula",
+        "work": "Q41542",
+        "year": 1936
+      },
+      {
+        "id": "Q4809431",
+        "title": "Dracula in Istanbul",
+        "work": "Q41542",
+        "year": 1953
+      },
+      {
+        "id": "Q642842",
+        "title": "Drácula",
+        "work": "Q41542",
+        "year": 1958
+      },
+      {
+        "id": "Q3038555",
+        "title": "Drácula en Paquistán",
+        "work": "Q41542",
+        "year": 1967
+      },
+      {
+        "id": "Q386714",
+        "title": "El conde Drácula",
+        "work": "Q41542",
+        "year": 1970
+      },
+      {
+        "id": "Q6272379",
+        "title": "Jonathan",
+        "work": "Q41542",
+        "year": 1970
+      },
+      {
+        "id": "Q96381322",
+        "title": "Hrabe Drakula",
+        "work": "Q41542",
+        "year": 1971
+      },
+      {
+        "id": "Q2609506",
+        "title": "Blood for Dracula",
+        "work": "Q41542",
+        "year": 1974
+      },
+      {
+        "id": "Q131842",
+        "title": "The Legend of the 7 Golden Vampires",
+        "work": "Q41542",
+        "year": 1974
+      },
+      {
+        "id": "Q27590084",
+        "title": "Dracula Sucks",
+        "work": "Q41542",
+        "year": 1978
+      },
+      {
+        "id": "Q568123",
+        "title": "Drácula",
+        "work": "Q41542",
+        "year": 1979
+      },
+      {
+        "id": "Q160259",
+        "title": "Nosferatu: Phantom der Nacht",
+        "work": "Q41542",
+        "year": 1979
+      },
+      {
+        "id": "Q107325",
+        "title": "Drácula de Bram Stoker",
+        "work": "Q41542",
+        "year": 1992
+      },
+      {
+        "id": "Q1254469",
+        "title": "Dracula: Dead and Loving It",
+        "work": "Q41542",
+        "year": 1995
+      },
+      {
+        "id": "Q484987",
+        "title": "Dracula 2000",
+        "work": "Q41542",
+        "year": 2000
+      },
+      {
+        "id": "Q5304682",
+        "title": "Dracula: Pages from a Virgin's Diary",
+        "work": "Q41542",
+        "year": 2002
+      },
+      {
+        "id": "Q1254476",
+        "title": "Bram Stoker's Dracula's Curse",
+        "work": "Q41542",
+        "year": 2006
+      },
+      {
+        "id": "Q16155883",
+        "title": "Dracula: Reborn",
+        "work": "Q41542",
+        "year": 2012
+      },
+      {
+        "id": "Q2058835",
+        "title": "Drácula",
+        "work": "Q41542",
+        "year": 2012
+      },
+      {
+        "id": "Q14512114",
+        "title": "Dracula Untold",
+        "work": "Q41542",
+        "year": 2014
+      },
+      {
+        "id": "Q131549328",
+        "title": "Nosferatu",
+        "work": "Q41542",
+        "year": 2023
+      },
+      {
+        "id": "Q107394970",
+        "title": "The Last Voyage of the Demeter",
+        "work": "Q41542",
+        "year": 2023
+      },
+      {
+        "id": "Q116361132",
+        "title": "Nosferatu",
+        "work": "Q41542",
+        "year": 2024
+      },
+      {
+        "id": "Q125187519",
+        "title": "Drácula: Una historia de amor",
+        "work": "Q41542",
+        "year": 2025
+      }
+    ]
+  },
+  "778916": {
+    "authorId": "arenas-reinaldo",
+    "isbn": "9788483105023",
+    "films": [
+      {
+        "id": "Q246997",
+        "title": "Antes que anochezca",
+        "work": "Q15094143",
+        "year": 2000
+      }
+    ]
+  },
+  "788070": {
+    "authorId": "larsson-stieg",
+    "isbn": "9788423340446",
+    "films": [
+      {
+        "id": "Q276343",
+        "title": "Los hombres que no amaban a las mujeres",
+        "work": "Q678288",
+        "year": 2009
+      },
+      {
+        "id": "Q474093",
+        "title": "The Girl with the Dragon Tattoo",
+        "work": "Q678288",
+        "year": 2011
+      }
+    ]
+  },
+  "788095": {
+    "authorId": "christie-agatha",
+    "isbn": "9788478718580",
+    "films": [
+      {
+        "id": "Q3241699",
+        "title": "Asesinato en el Orient Express",
+        "work": "Q845889",
+        "year": 1974
+      },
+      {
+        "id": "Q27689100",
+        "title": "Asesinato en el Orient Express",
+        "work": "Q845889",
+        "year": 2017
+      }
+    ]
+  },
+  "795345": {
+    "authorId": "grisham-john",
+    "isbn": "9788466617123",
+    "films": [
+      {
+        "id": "Q151870",
+        "title": "Runaway Jury",
+        "work": "Q268078",
+        "year": 2003
+      }
+    ]
+  },
+  "795360": {
+    "authorId": "allende-isabel",
+    "isbn": "9780060951290",
+    "films": [
+      {
+        "id": "Q3415210",
+        "title": "De amor y de sombra",
+        "work": "Q3700163",
+        "year": 1994
+      }
+    ]
+  },
+  "795361": {
+    "authorId": "cervantes-saavedra-miguel-de",
+    "isbn": "9780307475411",
+    "films": [
+      {
+        "id": "Q3035884",
+        "title": "Don Quixote",
+        "work": "Q480",
+        "year": 1915
+      },
+      {
+        "id": "Q16988903",
+        "title": "Don Quixote",
+        "work": "Q480",
+        "year": 1923
+      },
+      {
+        "id": "Q3713583",
+        "title": "Don Quixote",
+        "work": "Q480",
+        "year": 1927
+      },
+      {
+        "id": "Q3415590",
+        "title": "Don Quixote",
+        "work": "Q480",
+        "year": 1933
+      },
+      {
+        "id": "Q3713503",
+        "title": "Don Quijote de la Mancha",
+        "work": "Q480",
+        "year": 1947
+      },
+      {
+        "id": "Q518901",
+        "title": "Don Quijote",
+        "work": "Q480",
+        "year": 1957
+      },
+      {
+        "id": "Q3713502",
+        "title": "Don Chisciotte and Sancio Panza",
+        "work": "Q480",
+        "year": 1968
+      },
+      {
+        "id": "Q2640322",
+        "title": "El hombre de La Mancha",
+        "work": "Q480",
+        "year": 1972
+      },
+      {
+        "id": "Q5813247",
+        "title": "Don Quijote cabalga de nuevo",
+        "work": "Q480",
+        "year": 1973
+      },
+      {
+        "id": "Q5293358",
+        "title": "Don Quixote",
+        "work": "Q480",
+        "year": 1973
+      },
+      {
+        "id": "Q5824107",
+        "title": "El caballero Don Quijote",
+        "work": "Q480",
+        "year": 2002
+      },
+      {
+        "id": "Q3140173",
+        "title": "Honor de cavallería",
+        "work": "Q480",
+        "year": 2006
+      },
+      {
+        "id": "Q2095178",
+        "title": "The Man Who Killed Don Quixote",
+        "work": "Q480",
+        "year": 2018
+      }
+    ]
+  },
+  "809264": {
+    "authorId": "gilbert-elizabeth",
+    "isbn": "9781598209594",
+    "films": [
+      {
+        "id": "Q304030",
+        "title": "Eat Pray Love",
+        "work": "Q2661615",
+        "year": 2010
+      }
+    ]
+  },
+  "809725": {
+    "authorId": "ishiguro-kazuo",
+    "isbn": "9780307741226",
+    "films": [
+      {
+        "id": "Q927826",
+        "title": "Never Let Me Go",
+        "work": "Q951587",
+        "year": 2010
+      }
+    ]
+  },
+  "863670": {
+    "authorId": "garcia-marquez-gabriel",
+    "isbn": "9780307474728",
+    "films": [
+      {
+        "id": "Q5435060",
+        "title": "Goodbye Ark",
+        "work": "Q178869",
+        "year": 1984
+      }
+    ]
+  },
+  "863673": {
+    "authorId": "king-stephen",
+    "isbn": "9788497595698",
+    "films": [
+      {
+        "id": "Q162672",
+        "title": "Carrie",
+        "work": "Q623394",
+        "year": 1976
+      },
+      {
+        "id": "Q532461",
+        "title": "Carrie 2: La ira",
+        "work": "Q623394",
+        "year": 1999
+      },
+      {
+        "id": "Q45384",
+        "title": "Carrie",
+        "work": "Q623394",
+        "year": 2013
+      }
+    ]
+  },
+  "868072": {
+    "authorId": "colfer-eoin",
+    "isbn": "9780345804181",
+    "films": [
+      {
+        "id": "Q12302227",
+        "title": "Artemis Fowl",
+        "work": "Q706725",
+        "year": 2020
+      }
+    ]
+  },
+  "870371": {
+    "authorId": "chbosky-stephen",
+    "isbn": "9781476732459",
+    "films": [
+      {
+        "id": "Q675468",
+        "title": "The Perks of Being a Wallflower",
+        "work": "Q7723889",
+        "year": 2012
+      }
+    ]
+  },
+  "884641": {
+    "authorId": "king-stephen",
+    "isbn": "9780345806307",
+    "films": [
+      {
+        "id": "Q162672",
+        "title": "Carrie",
+        "work": "Q623394",
+        "year": 1976
+      },
+      {
+        "id": "Q532461",
+        "title": "Carrie 2: La ira",
+        "work": "Q623394",
+        "year": 1999
+      },
+      {
+        "id": "Q45384",
+        "title": "Carrie",
+        "work": "Q623394",
+        "year": 2013
+      }
+    ]
+  },
+  "889847": {
+    "authorId": "sparks-nicholas",
+    "isbn": "9788415729129",
+    "films": [
+      {
+        "id": "Q17150529",
+        "title": "The Best of Me",
+        "work": "Q3794646",
+        "year": 2014
+      }
+    ]
+  },
+  "897982": {
+    "authorId": "gilbert-elizabeth",
+    "isbn": "9781616052218",
+    "films": [
+      {
+        "id": "Q304030",
+        "title": "Eat Pray Love",
+        "work": "Q2661615",
+        "year": 2010
+      }
+    ]
+  },
+  "898394": {
+    "authorId": "poe-edgar-allan",
+    "isbn": "9788492840441",
+    "films": [
+      {
+        "id": "Q1747223",
+        "title": "La Chute de la maison Usher",
+        "work": "Q1197735",
+        "year": 1928
+      },
+      {
+        "id": "Q1844413",
+        "title": "La caída de la casa Usher",
+        "work": "Q1197735",
+        "year": 1928
+      },
+      {
+        "id": "Q16992029",
+        "title": "The Fall of the House of Usher",
+        "work": "Q1197735",
+        "year": 1950
+      },
+      {
+        "id": "Q2049168",
+        "title": "La caída de la casa Usher",
+        "work": "Q1197735",
+        "year": 1960
+      },
+      {
+        "id": "Q139397717",
+        "title": "La caida de la casa Usher",
+        "work": "Q1197735",
+        "year": 1979
+      },
+      {
+        "id": "Q7733222",
+        "title": "The Fall of the Louse of Usher",
+        "work": "Q1197735",
+        "year": 2002
+      },
+      {
+        "id": "Q3821635",
+        "title": "The House of Usher",
+        "work": "Q1197735",
+        "year": 2006
+      },
+      {
+        "id": "Q10298643",
+        "title": "House of Usher",
+        "work": "Q1197735",
+        "year": 2008
+      }
+    ]
+  },
+  "903229": {
+    "authorId": "green-john",
+    "isbn": "9780804171083",
+    "films": [
+      {
+        "id": "Q14704171",
+        "title": "Bajo la misma estrella",
+        "work": "Q658375",
+        "year": 2014
+      },
+      {
+        "id": "Q55648020",
+        "title": "Dil Bechara",
+        "work": "Q658375",
+        "year": 2020
+      }
+    ]
+  },
+  "912348": {
+    "authorId": "gilbert-elizabeth",
+    "isbn": "9788466318242",
+    "films": [
+      {
+        "id": "Q304030",
+        "title": "Eat Pray Love",
+        "work": "Q2661615",
+        "year": 2010
+      }
+    ]
+  },
+  "925286": {
+    "authorId": "gordon-noah",
+    "isbn": "9788415729259",
+    "films": [
+      {
+        "id": "Q5952747",
+        "title": "El médico",
+        "work": "Q687787",
+        "year": 2013
+      }
+    ]
+  },
+  "926692": {
+    "authorId": "green-john",
+    "isbn": "9781101873175",
+    "films": [
+      {
+        "id": "Q18603039",
+        "title": "Ciudades de Papel",
+        "work": "Q1138063",
+        "year": 2015
+      }
+    ]
+  },
+  "929353": {
+    "authorId": "riordan-rick",
+    "isbn": "9788498386264",
+    "films": [
+      {
+        "id": "Q244333",
+        "title": "Percy Jackson y el ladrón del rayo",
+        "work": "Q501514",
+        "year": 2010
+      }
+    ]
+  },
+  "936310": {
+    "authorId": "ishiguro-kazuo",
+    "isbn": "9788433928429",
+    "films": [
+      {
+        "id": "Q1625242",
+        "title": "Lo que queda del día",
+        "work": "Q829934",
+        "year": 1993
+      }
+    ]
+  },
+  "958310": {
+    "authorId": "moyes-jojo",
+    "isbn": "9781941999882",
+    "films": [
+      {
+        "id": "Q20735644",
+        "title": "Me Before You",
+        "work": "Q20657314",
+        "year": 2016
+      }
+    ]
+  },
+  "958314": {
+    "authorId": "adams-douglas",
+    "isbn": "9788433973108",
+    "films": [
+      {
+        "id": "Q836821",
+        "title": "The Hitchhiker's Guide to the Galaxy",
+        "work": "Q3107329",
+        "year": 2005
+      }
+    ]
+  },
+  "965745": {
+    "authorId": "austen-jane",
+    "isbn": "9789877183146",
+    "films": [
+      {
+        "id": "Q940014",
+        "title": "Más fuerte que el orgullo",
+        "work": "Q170583",
+        "year": 1940
+      },
+      {
+        "id": "Q2088470",
+        "title": "Pride & Prejudice: A Latter-Day Comedy",
+        "work": "Q170583",
+        "year": 2003
+      },
+      {
+        "id": "Q1354148",
+        "title": "Bodas y prejuicios",
+        "work": "Q170583",
+        "year": 2004
+      },
+      {
+        "id": "Q270385",
+        "title": "Orgullo y prejuicio",
+        "work": "Q170583",
+        "year": 2005
+      },
+      {
+        "id": "Q108101957",
+        "title": "Fire Island (película)",
+        "work": "Q170583",
+        "year": 2022
+      }
+    ]
+  },
+  "967883": {
+    "authorId": "roth-veronica",
+    "isbn": "9788427201187",
+    "films": [
+      {
+        "id": "Q8561227",
+        "title": "Divergent",
+        "work": "Q627192",
+        "year": 2014
+      }
+    ]
+  },
+  "967891": {
+    "authorId": "dashner-james",
+    "isbn": "9789876124232",
+    "films": [
+      {
+        "id": "Q23068002",
+        "title": "Maze Runner: The Death Cure",
+        "work": "Q7729402",
+        "year": 2018
+      }
+    ]
+  },
+  "969783": {
+    "authorId": "cameron-w-bruce",
+    "isbn": "9788416867219",
+    "films": [
+      {
+        "id": "Q21527614",
+        "title": "A Dog's Purpose",
+        "work": "Q4656528",
+        "year": 2017
+      }
+    ]
+  },
+  "970793": {
+    "authorId": "funke-cornelia",
+    "isbn": "9786075300252",
+    "films": [
+      {
+        "id": "Q531539",
+        "title": "El Príncipe de los Ladrones",
+        "work": "Q1613942",
+        "year": 2006
+      }
+    ]
+  },
+  "978443": {
+    "authorId": "allende-isabel",
+    "isbn": "9780525433576",
+    "films": [
+      {
+        "id": "Q3415210",
+        "title": "De amor y de sombra",
+        "work": "Q3700163",
+        "year": 1994
+      }
+    ]
+  },
+  "978516": {
+    "authorId": "l-engle-madeleine",
+    "isbn": "9786077358718",
+    "films": [
+      {
+        "id": "Q24301388",
+        "title": "A Wrinkle in Time",
+        "work": "Q2268391",
+        "year": 2018
+      }
+    ]
+  },
+  "978531": {
+    "authorId": "sparks-nicholas",
+    "isbn": "9788416240654",
+    "films": [
+      {
+        "id": "Q17150529",
+        "title": "The Best of Me",
+        "work": "Q3794646",
+        "year": 2014
+      }
+    ]
+  },
+  "978537": {
+    "authorId": "krakauer-jon",
+    "isbn": "9788466660570",
+    "films": [
+      {
+        "id": "Q269912",
+        "title": "Into the Wild",
+        "work": "Q1235125",
+        "year": 2007
+      }
+    ]
+  },
+  "986392": {
+    "authorId": "atwood-margaret",
+    "isbn": "9788498388015",
+    "films": [
+      {
+        "id": "Q569189",
+        "title": "El cuento de la doncella",
+        "work": "Q1541914",
+        "year": 1990
+      }
+    ]
+  },
+  "987304": {
+    "authorId": "morante-elsa",
+    "isbn": "9788426403285",
+    "films": [
+      {
+        "id": "Q75593",
+        "title": "L'isola di Arturo",
+        "work": "Q2778917",
+        "year": 1962
+      }
+    ]
+  },
+  "987952": {
+    "authorId": "ware-ruth",
+    "isbn": "9788498387964",
+    "films": [
+      {
+        "id": "Q126119788",
+        "title": "The Woman in Cabin 10",
+        "work": "Q99466367",
+        "year": 2025
+      }
+    ]
+  },
+  "989856": {
+    "authorId": "donoghue-emma",
+    "isbn": "9788466661034",
+    "films": [
+      {
+        "id": "Q113331181",
+        "title": "El prodigio",
+        "work": "Q114841703",
+        "year": 2022
+      }
+    ]
+  },
+  "995100": {
+    "authorId": "green-john",
+    "isbn": "9780525563099",
+    "films": [
+      {
+        "id": "Q112672843",
+        "title": "Turtles all the way down",
+        "work": "Q30612665",
+        "year": 2024
+      }
+    ]
+  },
+  "1186999": {
+    "authorId": "feito-virginia",
+    "isbn": "9788426424495",
+    "films": [
+      {
+        "id": "Q130751977",
+        "title": "Victorian Psycho",
+        "work": "Q133599241",
+        "year": 2026
+      }
+    ]
+  },
+  "1203493": {
+    "authorId": "hemingway-ernest",
+    "isbn": "9788497597937",
+    "films": [
+      {
+        "id": "Q244875",
+        "title": "Fiesta",
+        "work": "Q501351",
+        "year": 1957
+      }
+    ]
+  },
+  "1177324": {
+    "authorId": "torres-justin",
+    "isbn": "9788439725749",
+    "films": [
+      {
+        "id": "Q55642658",
+        "title": "We the Animals",
+        "work": "Q7977895",
+        "year": 2018
+      }
+    ]
+  },
+  "1187024": {
+    "authorId": "westerfeld-scott",
+    "isbn": "9788410298811",
+    "films": [
+      {
+        "id": "Q111945633",
+        "title": "Los feos",
+        "work": "Q543375",
+        "year": 2024
+      }
+    ]
+  },
+  "1184449": {
+    "authorId": "nemirovsky-irene",
+    "isbn": "9788419599575",
+    "films": [
+      {
+        "id": "Q13518774",
+        "title": "Le Bal",
+        "work": "Q3220209",
+        "year": 1931
+      }
+    ]
+  },
+  "1181730": {
+    "authorId": "adichie-chimamanda-ngozi",
+    "isbn": "9788466353564",
+    "films": [
+      {
+        "id": "Q16556678",
+        "title": "Half of a Yellow Sun",
+        "work": "Q3235393",
+        "year": 2013
+      }
+    ]
+  },
+  "1181733": {
+    "authorId": "han-kang",
+    "isbn": "9788439743897",
+    "films": [
+      {
+        "id": "Q19162104",
+        "title": "Vegetariana",
+        "work": "Q24082770",
+        "year": 2009
+      }
+    ]
+  },
+  "1153820": {
+    "authorId": "mcfadden-freida",
+    "isbn": "9781644739075",
+    "films": [
+      {
+        "id": "Q131630491",
+        "title": "La asistenta",
+        "work": "Q121304605",
+        "year": 2025
+      }
+    ]
+  },
+  "1153826": {
+    "authorId": "orwell-george",
+    "isbn": "9788419260154",
+    "films": [
+      {
+        "id": "Q664787",
+        "title": "1984",
+        "work": "Q208460",
+        "year": 1956
+      },
+      {
+        "id": "Q208424",
+        "title": "1984",
+        "work": "Q208460",
+        "year": 1984
+      },
+      {
+        "id": "Q123574470",
+        "title": "1984",
+        "work": "Q208460",
+        "year": 2023
+      }
+    ]
+  },
+  "1128248": {
+    "authorId": "allende-isabel",
+    "isbn": "9781644736821",
+    "films": [
+      {
+        "id": "Q312394",
+        "title": "La casa de los espíritus",
+        "work": "Q1168267",
+        "year": 1993
+      }
+    ]
+  },
+  "1136368": {
+    "authorId": "hazelwood-ali",
+    "isbn": "9788418945182",
+    "films": [
+      {
+        "id": "Q136540069",
+        "title": "La hipótesis del amor",
+        "work": "Q110269198",
+        "year": 2026
+      }
+    ]
+  },
+  "1177280": {
+    "authorId": "mead-richelle",
+    "isbn": "9788418359842",
+    "films": [
+      {
+        "id": "Q13217284",
+        "title": "Vampire Academy",
+        "work": "Q886816",
+        "year": 2014
+      }
+    ]
+  },
+  "1177281": {
+    "authorId": "mead-richelle",
+    "isbn": "9788418359859",
+    "films": [
+      {
+        "id": "Q13217284",
+        "title": "Vampire Academy",
+        "work": "Q886816",
+        "year": 2014
+      }
+    ]
+  },
+  "1119029": {
+    "authorId": "wells-h-g",
+    "isbn": "9788491055419",
+    "films": [
+      {
+        "id": "Q135932",
+        "title": "El hombre invisible",
+        "work": "Q1539509",
+        "year": 1933
+      },
+      {
+        "id": "Q1219687",
+        "title": "La mujer invisible",
+        "work": "Q1539509",
+        "year": 1940
+      },
+      {
+        "id": "Q759335",
+        "title": "Abbott y Costello contra el hombre invisible",
+        "work": "Q1539509",
+        "year": 1951
+      },
+      {
+        "id": "Q10305518",
+        "title": "Tomei Ningen",
+        "work": "Q1539509",
+        "year": 1954
+      },
+      {
+        "id": "Q15271096",
+        "title": "The Invisible Man",
+        "work": "Q1539509",
+        "year": 1985
+      },
+      {
+        "id": "Q1098140",
+        "title": "El hombre sin sombra",
+        "work": "Q1539509",
+        "year": 2000
+      },
+      {
+        "id": "Q64004122",
+        "title": "The Invisible Man",
+        "work": "Q1539509",
+        "year": 2020
+      }
+    ]
+  },
+  "1119028": {
+    "authorId": "hoover-colleen",
+    "isbn": "9786070788147",
+    "films": [
+      {
+        "id": "Q118641054",
+        "title": "Romper el círculo",
+        "work": "Q94292018",
+        "year": 2024
+      }
+    ]
+  },
+  "1123167": {
+    "authorId": "fitzgerald-f-scott",
+    "isbn": "9788413626215",
+    "films": [
+      {
+        "id": "Q1058934",
+        "title": "Suave es la noche",
+        "work": "Q247372",
+        "year": 1962
+      }
+    ]
+  },
+  "1095580": {
+    "authorId": "ishiguro-kazuo",
+    "isbn": "9788433980878",
+    "films": [
+      {
+        "id": "Q124409386",
+        "title": "Klara y el sol",
+        "work": "Q105704813",
+        "year": 2026
+      }
+    ]
+  },
+  "1103168": {
+    "authorId": "alam-rumaan",
+    "isbn": "9788418363573",
+    "films": [
+      {
+        "id": "Q111670916",
+        "title": "Dejar el mundo atrás",
+        "work": "Q104880303",
+        "year": 2023
+      }
+    ]
+  },
+  "1177335": {
+    "authorId": "mead-richelle",
+    "isbn": "9788418359835",
+    "films": [
+      {
+        "id": "Q13217284",
+        "title": "Vampire Academy",
+        "work": "Q886816",
+        "year": 2014
+      }
+    ]
+  },
+  "1091453": {
+    "authorId": "vonnegut-kurt",
+    "isbn": "9788418187926",
+    "films": [
+      {
+        "id": "Q648299",
+        "title": "Matadero cinco",
+        "work": "Q265954",
+        "year": 1972
+      }
+    ]
+  },
+  "1091465": {
+    "authorId": "atwood-margaret",
+    "isbn": "9788418173370",
+    "films": [
+      {
+        "id": "Q569189",
+        "title": "El cuento de la doncella",
+        "work": "Q1541914",
+        "year": 1990
+      }
+    ]
+  },
+  "1170007": {
+    "authorId": "osman-richard",
+    "isbn": "9786070772740",
+    "films": [
+      {
+        "id": "Q125622191",
+        "title": "El club del crimen de los jueves",
+        "work": "Q104881034",
+        "year": 2025
+      }
+    ]
+  },
+  "1110689": {
+    "authorId": "flaubert-gustave",
+    "isbn": "9788491055242",
+    "films": [
+      {
+        "id": "Q7884595",
+        "title": "Unholy Love",
+        "work": "Q193417",
+        "year": 1932
+      },
+      {
+        "id": "Q1747540",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 1934
+      },
+      {
+        "id": "Q3842236",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 1937
+      },
+      {
+        "id": "Q9026668",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 1947
+      },
+      {
+        "id": "Q742219",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 1949
+      },
+      {
+        "id": "Q4777868",
+        "title": "Anuradha",
+        "work": "Q193417",
+        "year": 1960
+      },
+      {
+        "id": "Q3791112",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 1969
+      },
+      {
+        "id": "Q1423795",
+        "title": "La hija de Ryan",
+        "work": "Q193417",
+        "year": 1970
+      },
+      {
+        "id": "Q1813438",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 1991
+      },
+      {
+        "id": "Q1700308",
+        "title": "Maya Memsaab",
+        "work": "Q193417",
+        "year": 1993
+      },
+      {
+        "id": "Q6726277",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 2000
+      },
+      {
+        "id": "Q17478107",
+        "title": "Las razones del corazón",
+        "work": "Q193417",
+        "year": 2011
+      },
+      {
+        "id": "Q15154960",
+        "title": "Madame Bovary",
+        "work": "Q193417",
+        "year": 2014
+      }
+    ]
+  },
+  "1110657": {
+    "authorId": "bronte-emily",
+    "isbn": "9788491055280",
+    "films": [
+      {
+        "id": "Q4150118",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1920
+      },
+      {
+        "id": "Q1140611",
+        "title": "Cumbres borrascosas",
+        "work": "Q202975",
+        "year": 1939
+      },
+      {
+        "id": "Q55637959",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1948
+      },
+      {
+        "id": "Q17046334",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1953
+      },
+      {
+        "id": "Q2656419",
+        "title": "Abismos de pasión",
+        "work": "Q202975",
+        "year": 1954
+      },
+      {
+        "id": "Q25136649",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1959
+      },
+      {
+        "id": "Q5276609",
+        "title": "Dil Diya Dard Liya",
+        "work": "Q202975",
+        "year": 1966
+      },
+      {
+        "id": "Q3414756",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1970
+      },
+      {
+        "id": "Q25524",
+        "title": "Cumbres borrascosas",
+        "work": "Q202975",
+        "year": 1985
+      },
+      {
+        "id": "Q661244",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1988
+      },
+      {
+        "id": "Q77893133",
+        "title": "Hihintayin Kita sa Langit",
+        "work": "Q202975",
+        "year": 1991
+      },
+      {
+        "id": "Q1568884",
+        "title": "Cumbres borrascosas",
+        "work": "Q202975",
+        "year": 1992
+      },
+      {
+        "id": "Q4329196",
+        "title": "The Promise",
+        "work": "Q202975",
+        "year": 2007
+      },
+      {
+        "id": "Q1189728",
+        "title": "Cumbres Borrascosas",
+        "work": "Q202975",
+        "year": 2011
+      },
+      {
+        "id": "Q130393881",
+        "title": "Cumbres Borrascosas",
+        "work": "Q202975",
+        "year": 2026
+      }
+    ]
+  },
+  "1089975": {
+    "authorId": "kawaguchi-toshikazu",
+    "isbn": "9788401024191",
+    "films": [
+      {
+        "id": "Q55536375",
+        "title": "Cafe Funiculi Funicula",
+        "work": "Q108660905",
+        "year": 2018
+      }
+    ]
+  },
+  "1110623": {
+    "authorId": "herbert-frank",
+    "isbn": "9786073197267",
+    "films": [
+      {
+        "id": "Q114819",
+        "title": "Dune",
+        "work": "Q190192",
+        "year": 1984
+      }
+    ]
+  },
+  "1103799": {
+    "authorId": "joyce-james",
+    "isbn": "9788466359405",
+    "films": [
+      {
+        "id": "Q820061",
+        "title": "Ulises",
+        "work": "Q6511",
+        "year": 1967
+      },
+      {
+        "id": "Q4928147",
+        "title": "Bloom",
+        "work": "Q6511",
+        "year": 2003
+      }
+    ]
+  },
+  "1095565": {
+    "authorId": "poe-edgar-allan",
+    "isbn": "9788418008160",
+    "films": [
+      {
+        "id": "Q1196346",
+        "title": "El cuervo",
+        "work": "Q22726",
+        "year": 1935
+      },
+      {
+        "id": "Q1196370",
+        "title": "El cuervo",
+        "work": "Q22726",
+        "year": 1963
+      }
+    ]
+  },
+  "1064503": {
+    "authorId": "king-stephen",
+    "isbn": "9780593311233",
+    "films": [
+      {
+        "id": "Q186341",
+        "title": "El resplandor",
+        "work": "Q470937",
+        "year": 1980
+      }
+    ]
+  },
+  "1054862": {
+    "authorId": "king-stephen",
+    "isbn": "9781984898784",
+    "films": [
+      {
+        "id": "Q829996",
+        "title": "Cujo",
+        "work": "Q835739",
+        "year": 1983
+      }
+    ]
+  },
+  "1099073": {
+    "authorId": "bronte-emily",
+    "isbn": "9788418008535",
+    "films": [
+      {
+        "id": "Q4150118",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1920
+      },
+      {
+        "id": "Q1140611",
+        "title": "Cumbres borrascosas",
+        "work": "Q202975",
+        "year": 1939
+      },
+      {
+        "id": "Q55637959",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1948
+      },
+      {
+        "id": "Q17046334",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1953
+      },
+      {
+        "id": "Q2656419",
+        "title": "Abismos de pasión",
+        "work": "Q202975",
+        "year": 1954
+      },
+      {
+        "id": "Q25136649",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1959
+      },
+      {
+        "id": "Q5276609",
+        "title": "Dil Diya Dard Liya",
+        "work": "Q202975",
+        "year": 1966
+      },
+      {
+        "id": "Q3414756",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1970
+      },
+      {
+        "id": "Q25524",
+        "title": "Cumbres borrascosas",
+        "work": "Q202975",
+        "year": 1985
+      },
+      {
+        "id": "Q661244",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1988
+      },
+      {
+        "id": "Q77893133",
+        "title": "Hihintayin Kita sa Langit",
+        "work": "Q202975",
+        "year": 1991
+      },
+      {
+        "id": "Q1568884",
+        "title": "Cumbres borrascosas",
+        "work": "Q202975",
+        "year": 1992
+      },
+      {
+        "id": "Q4329196",
+        "title": "The Promise",
+        "work": "Q202975",
+        "year": 2007
+      },
+      {
+        "id": "Q1189728",
+        "title": "Cumbres Borrascosas",
+        "work": "Q202975",
+        "year": 2011
+      },
+      {
+        "id": "Q130393881",
+        "title": "Cumbres Borrascosas",
+        "work": "Q202975",
+        "year": 2026
+      }
+    ]
+  },
+  "1069117": {
+    "authorId": "austen-jane",
+    "isbn": "9788491051329",
+    "films": [
+      {
+        "id": "Q940014",
+        "title": "Más fuerte que el orgullo",
+        "work": "Q170583",
+        "year": 1940
+      },
+      {
+        "id": "Q2088470",
+        "title": "Pride & Prejudice: A Latter-Day Comedy",
+        "work": "Q170583",
+        "year": 2003
+      },
+      {
+        "id": "Q1354148",
+        "title": "Bodas y prejuicios",
+        "work": "Q170583",
+        "year": 2004
+      },
+      {
+        "id": "Q270385",
+        "title": "Orgullo y prejuicio",
+        "work": "Q170583",
+        "year": 2005
+      },
+      {
+        "id": "Q108101957",
+        "title": "Fire Island (película)",
+        "work": "Q170583",
+        "year": 2022
+      }
+    ]
+  },
+  "1116000": {
+    "authorId": "hoover-colleen",
+    "isbn": "9786070769252",
+    "films": [
+      {
+        "id": "Q131523413",
+        "title": "Verity: La sombra de un engaño",
+        "work": "Q120790558",
+        "year": 2026
+      }
+    ]
+  },
+  "1044367": {
+    "authorId": "wilde-oscar",
+    "isbn": "9788417430290",
+    "films": [
+      {
+        "id": "Q7757057",
+        "title": "The Picture of Dorian Gray",
+        "work": "Q82464",
+        "year": 1916
+      },
+      {
+        "id": "Q7757058",
+        "title": "The Picture of Dorian Gray",
+        "work": "Q82464",
+        "year": 1917
+      },
+      {
+        "id": "Q7757059",
+        "title": "The Picture of Dorian Gray",
+        "work": "Q82464",
+        "year": 1917
+      },
+      {
+        "id": "Q1167299",
+        "title": "El retrato de Dorian Gray",
+        "work": "Q82464",
+        "year": 1945
+      },
+      {
+        "id": "Q327546",
+        "title": "El retrato de Dorian Gray",
+        "work": "Q82464",
+        "year": 1970
+      },
+      {
+        "id": "Q1170086",
+        "title": "El fantasma del paraíso",
+        "work": "Q82464",
+        "year": 1974
+      },
+      {
+        "id": "Q4166620",
+        "title": "Dorian",
+        "work": "Q82464",
+        "year": 2002
+      },
+      {
+        "id": "Q921510",
+        "title": "Dorian Gray",
+        "work": "Q82464",
+        "year": 2009
+      }
+    ]
+  },
+  "1044344": {
+    "authorId": "harris-thomas",
+    "isbn": "9786073176811",
+    "films": [
+      {
+        "id": "Q722682",
+        "title": "Hannibal",
+        "work": "Q929184",
+        "year": 2001
+      }
+    ]
+  },
+  "1057366": {
+    "authorId": "abbott-edwin-abbott",
+    "isbn": "9788441439924",
+    "films": [
+      {
+        "id": "Q5457924",
+        "title": "Flatland",
+        "work": "Q728312",
+        "year": 2007
+      }
+    ]
+  },
+  "1034669": {
+    "authorId": "king-stephen",
+    "isbn": "9781984898760",
+    "films": [
+      {
+        "id": "Q908213",
+        "title": "Pet Sematary",
+        "work": "Q742226",
+        "year": 1989
+      },
+      {
+        "id": "Q55102449",
+        "title": "Pet Sematary",
+        "work": "Q742226",
+        "year": 2019
+      },
+      {
+        "id": "Q120733524",
+        "title": "Pet Sematary: Bloodlines",
+        "work": "Q742226",
+        "year": 2023
+      }
+    ]
+  },
+  "1061727": {
+    "authorId": "tolstoi-leon",
+    "isbn": "9788415618881",
+    "films": [
+      {
+        "id": "Q771011",
+        "title": "Ana Karenina",
+        "work": "Q147787",
+        "year": 1914
+      },
+      {
+        "id": "Q4767137",
+        "title": "Ana Karenina",
+        "work": "Q147787",
+        "year": 1915
+      },
+      {
+        "id": "Q771020",
+        "title": "Ana Karenina",
+        "work": "Q147787",
+        "year": 1918
+      },
+      {
+        "id": "Q21868890",
+        "title": "Ana Karenina",
+        "work": "Q147787",
+        "year": 1920
+      },
+      {
+        "id": "Q561162",
+        "title": "Love",
+        "work": "Q147787",
+        "year": 1927
+      },
+      {
+        "id": "Q561208",
+        "title": "Ana Karenina",
+        "work": "Q147787",
+        "year": 1935
+      },
+      {
+        "id": "Q508219",
+        "title": "Ana Karenina",
+        "work": "Q147787",
+        "year": 1948
+      },
+      {
+        "id": "Q27862490",
+        "title": "Anna Karenina",
+        "work": "Q147787",
+        "year": 1953
+      },
+      {
+        "id": "Q4747628",
+        "title": "Amor prohibido",
+        "work": "Q147787",
+        "year": 1958
+      },
+      {
+        "id": "Q16529115",
+        "title": "Anna Karenina",
+        "work": "Q147787",
+        "year": 1961
+      },
+      {
+        "id": "Q561229",
+        "title": "Ana Karenina",
+        "work": "Q147787",
+        "year": 1967
+      },
+      {
+        "id": "Q4066532",
+        "title": "Ana Karenina",
+        "work": "Q147787",
+        "year": 1975
+      },
+      {
+        "id": "Q4767136",
+        "title": "Ana Karenina",
+        "work": "Q147787",
+        "year": 1977
+      },
+      {
+        "id": "Q84147",
+        "title": "Ana Karenina",
+        "work": "Q147787",
+        "year": 1997
+      },
+      {
+        "id": "Q4066535",
+        "title": "Ana Karenina",
+        "work": "Q147787",
+        "year": 2009
+      },
+      {
+        "id": "Q80204",
+        "title": "Ana Karenina",
+        "work": "Q147787",
+        "year": 2012
+      },
+      {
+        "id": "Q77885285",
+        "title": "Dark like the Night. Karenina-2019",
+        "work": "Q147787",
+        "year": 2019
+      }
+    ]
+  },
+  "1050156": {
+    "authorId": "puzo-mario",
+    "isbn": "9786073178181",
+    "films": [
+      {
+        "id": "Q1196895",
+        "title": "El siciliano",
+        "work": "Q960155",
+        "year": 1987
+      }
+    ]
+  },
+  "1050126": {
+    "authorId": "owens-delia",
+    "isbn": "9780593081617",
+    "films": [
+      {
+        "id": "Q106311043",
+        "title": "La chica salvaje",
+        "work": "Q65063529",
+        "year": 2022
+      }
+    ]
+  },
+  "1050368": {
+    "authorId": "king-stephen",
+    "isbn": "9781984898708",
+    "films": [
+      {
+        "id": "Q56881169",
+        "title": "Doctor Sueño",
+        "work": "Q3657739",
+        "year": 2019
+      }
+    ]
+  },
+  "1050375": {
+    "authorId": "king-stephen",
+    "isbn": "9781984898722",
+    "films": [
+      {
+        "id": "Q725552",
+        "title": "Misery",
+        "work": "Q596874",
+        "year": 1990
+      },
+      {
+        "id": "Q6308185",
+        "title": "Julie Ganapathi",
+        "work": "Q596874",
+        "year": 2003
+      }
+    ]
+  },
+  "1170037": {
+    "authorId": "harrison-jim",
+    "isbn": "9788417800031",
+    "films": [
+      {
+        "id": "Q913324",
+        "title": "Leyendas de pasión",
+        "work": "Q114870671",
+        "year": 1994
+      }
+    ]
+  },
+  "1095526": {
+    "authorId": "moyes-jojo",
+    "isbn": "9786073177467",
+    "films": [
+      {
+        "id": "Q72917013",
+        "title": "The Last Letter from Your Lover",
+        "work": "Q106176481",
+        "year": 2021
+      }
+    ]
+  },
+  "1023521": {
+    "authorId": "crichton-michael",
+    "isbn": "9788466343756",
+    "films": [
+      {
+        "id": "Q200873",
+        "title": "The Lost World: Jurassic Park",
+        "work": "Q580361",
+        "year": 1997
+      }
+    ]
+  },
+  "1023403": {
+    "authorId": "crichton-michael",
+    "isbn": "9781947783744",
+    "films": [
+      {
+        "id": "Q167726",
+        "title": "Parque Jurásico",
+        "work": "Q756866",
+        "year": 1993
+      }
+    ]
+  },
+  "1016303": {
+    "authorId": "kwan-kevin",
+    "isbn": "9781949061307",
+    "films": [
+      {
+        "id": "Q29588623",
+        "title": "Crazy Rich Asians",
+        "work": "Q21427286",
+        "year": 2018
+      }
+    ]
+  },
+  "1038718": {
+    "authorId": "doyle-arthur-conan",
+    "isbn": "9788415618874",
+    "films": [
+      {
+        "id": "Q2819914",
+        "title": "A Study in Scarlet",
+        "work": "Q223131",
+        "year": 1914
+      },
+      {
+        "id": "Q2819922",
+        "title": "A Study in Scarlet",
+        "work": "Q223131",
+        "year": 1914
+      },
+      {
+        "id": "Q300573",
+        "title": "Estudio en rojo",
+        "work": "Q223131",
+        "year": 1933
+      }
+    ]
+  },
+  "1038719": {
+    "authorId": "bronte-emily",
+    "isbn": "9788415618898",
+    "films": [
+      {
+        "id": "Q4150118",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1920
+      },
+      {
+        "id": "Q1140611",
+        "title": "Cumbres borrascosas",
+        "work": "Q202975",
+        "year": 1939
+      },
+      {
+        "id": "Q55637959",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1948
+      },
+      {
+        "id": "Q17046334",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1953
+      },
+      {
+        "id": "Q2656419",
+        "title": "Abismos de pasión",
+        "work": "Q202975",
+        "year": 1954
+      },
+      {
+        "id": "Q25136649",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1959
+      },
+      {
+        "id": "Q5276609",
+        "title": "Dil Diya Dard Liya",
+        "work": "Q202975",
+        "year": 1966
+      },
+      {
+        "id": "Q3414756",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1970
+      },
+      {
+        "id": "Q25524",
+        "title": "Cumbres borrascosas",
+        "work": "Q202975",
+        "year": 1985
+      },
+      {
+        "id": "Q661244",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1988
+      },
+      {
+        "id": "Q77893133",
+        "title": "Hihintayin Kita sa Langit",
+        "work": "Q202975",
+        "year": 1991
+      },
+      {
+        "id": "Q1568884",
+        "title": "Cumbres borrascosas",
+        "work": "Q202975",
+        "year": 1992
+      },
+      {
+        "id": "Q4329196",
+        "title": "The Promise",
+        "work": "Q202975",
+        "year": 2007
+      },
+      {
+        "id": "Q1189728",
+        "title": "Cumbres Borrascosas",
+        "work": "Q202975",
+        "year": 2011
+      },
+      {
+        "id": "Q130393881",
+        "title": "Cumbres Borrascosas",
+        "work": "Q202975",
+        "year": 2026
+      }
+    ]
+  },
+  "1050188": {
+    "authorId": "gilbert-elizabeth",
+    "isbn": "9788466330343",
+    "films": [
+      {
+        "id": "Q304030",
+        "title": "Eat Pray Love",
+        "work": "Q2661615",
+        "year": 2010
+      }
+    ]
+  },
+  "1016108": {
+    "authorId": "frank-anne",
+    "isbn": "9780525565888",
+    "films": [
+      {
+        "id": "Q707986",
+        "title": "El diario de Ana Frank",
+        "work": "Q6911",
+        "year": 1959
+      },
+      {
+        "id": "Q21986478",
+        "title": "Das Tagebuch der Anne Frank",
+        "work": "Q6911",
+        "year": 2016
+      },
+      {
+        "id": "Q48594537",
+        "title": "Love All You Have Left",
+        "work": "Q6911",
+        "year": 2017
+      }
+    ]
+  },
+  "1026859": {
+    "authorId": "backman-fredrik",
+    "isbn": "9781949061314",
+    "films": [
+      {
+        "id": "Q21935502",
+        "title": "Un hombre llamado Ove",
+        "work": "Q22815069",
+        "year": 2015
+      },
+      {
+        "id": "Q111608782",
+        "title": "A Man Called Otto",
+        "work": "Q22815069",
+        "year": 2022
+      }
+    ]
+  },
+  "1006832": {
+    "authorId": "cameron-w-bruce",
+    "isbn": "9788416240920",
+    "films": [
+      {
+        "id": "Q21527614",
+        "title": "A Dog's Purpose",
+        "work": "Q4656528",
+        "year": 2017
+      }
+    ]
+  },
+  "1011390": {
+    "authorId": "ferrante-elena",
+    "isbn": "9788426405265",
+    "films": [
+      {
+        "id": "Q3818486",
+        "title": "Nasty Love",
+        "work": "Q65129990",
+        "year": 1995
+      }
+    ]
+  },
+  "995030": {
+    "authorId": "garcia-marquez-gabriel",
+    "isbn": "9780525562443",
+    "films": [
+      {
+        "id": "Q5435060",
+        "title": "Goodbye Ark",
+        "work": "Q178869",
+        "year": 1984
+      }
+    ]
+  },
+  "997927": {
+    "authorId": "allende-isabel",
+    "isbn": "9780525433477",
+    "films": [
+      {
+        "id": "Q312394",
+        "title": "La casa de los espíritus",
+        "work": "Q1168267",
+        "year": 1993
+      }
+    ]
+  },
+  "993993": {
+    "authorId": "pullman-philip",
+    "isbn": "9788417092566",
+    "films": [
+      {
+        "id": "Q637021",
+        "title": "La brújula dorada",
+        "work": "Q169976",
+        "year": 2007
+      }
+    ]
+  },
+  "1008483": {
+    "authorId": "riordan-rick",
+    "isbn": "9788498386301",
+    "films": [
+      {
+        "id": "Q244333",
+        "title": "Percy Jackson y el ladrón del rayo",
+        "work": "Q501514",
+        "year": 2010
+      }
+    ]
+  },
+  "1013039": {
+    "authorId": "shetterly-margot-lee",
+    "isbn": "9780718092740",
+    "films": [
+      {
+        "id": "Q23755544",
+        "title": "Hidden Figures",
+        "work": "Q28464870",
+        "year": 2016
+      }
+    ]
+  },
+  "978545": {
+    "authorId": "bronte-emily",
+    "isbn": "9789877184068",
+    "films": [
+      {
+        "id": "Q4150118",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1920
+      },
+      {
+        "id": "Q1140611",
+        "title": "Cumbres borrascosas",
+        "work": "Q202975",
+        "year": 1939
+      },
+      {
+        "id": "Q55637959",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1948
+      },
+      {
+        "id": "Q17046334",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1953
+      },
+      {
+        "id": "Q2656419",
+        "title": "Abismos de pasión",
+        "work": "Q202975",
+        "year": 1954
+      },
+      {
+        "id": "Q25136649",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1959
+      },
+      {
+        "id": "Q5276609",
+        "title": "Dil Diya Dard Liya",
+        "work": "Q202975",
+        "year": 1966
+      },
+      {
+        "id": "Q3414756",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1970
+      },
+      {
+        "id": "Q25524",
+        "title": "Cumbres borrascosas",
+        "work": "Q202975",
+        "year": 1985
+      },
+      {
+        "id": "Q661244",
+        "title": "Wuthering Heights",
+        "work": "Q202975",
+        "year": 1988
+      },
+      {
+        "id": "Q77893133",
+        "title": "Hihintayin Kita sa Langit",
+        "work": "Q202975",
+        "year": 1991
+      },
+      {
+        "id": "Q1568884",
+        "title": "Cumbres borrascosas",
+        "work": "Q202975",
+        "year": 1992
+      },
+      {
+        "id": "Q4329196",
+        "title": "The Promise",
+        "work": "Q202975",
+        "year": 2007
+      },
+      {
+        "id": "Q1189728",
+        "title": "Cumbres Borrascosas",
+        "work": "Q202975",
+        "year": 2011
+      },
+      {
+        "id": "Q130393881",
+        "title": "Cumbres Borrascosas",
+        "work": "Q202975",
+        "year": 2026
+      }
+    ]
+  },
+  "1002302": {
+    "authorId": "vargas-llosa-mario",
+    "isbn": "9788490625637",
+    "films": [
+      {
+        "id": "Q129574",
+        "title": "La fiesta del Chivo",
+        "work": "Q650314",
+        "year": 2005
+      }
+    ]
+  },
+  "1002303": {
+    "authorId": "vargas-llosa-mario",
+    "isbn": "9788490625675",
+    "films": [
+      {
+        "id": "Q1425127",
+        "title": "Realidad y ficción",
+        "work": "Q2296752",
+        "year": 1990
+      }
+    ]
+  },
+  "1002304": {
+    "authorId": "vargas-llosa-mario",
+    "isbn": "9788490625934",
+    "films": [
+      {
+        "id": "Q9019195",
+        "title": "La ciudad y los perros",
+        "work": "Q763199",
+        "year": 1985
+      }
+    ]
+  },
+  "1023414": {
+    "authorId": "yourcenar-marguerite",
+    "isbn": "9786073157902",
+    "films": [
+      {
+        "id": "Q3205861",
+        "title": "The Abyss",
+        "work": "Q38793",
+        "year": 1988
+      }
+    ]
+  },
+  "1024597": {
+    "authorId": "meyer-stephenie",
+    "isbn": "9788466332965",
+    "films": [
+      {
+        "id": "Q160071",
+        "title": "Crepúsculo",
+        "work": "Q189378",
+        "year": 2008
+      }
+    ]
+  },
+  "1014246": {
+    "authorId": "ellroy-james",
+    "isbn": "9788439729297",
+    "films": [
+      {
+        "id": "Q313874",
+        "title": "La Dalia Negra",
+        "work": "Q1219298",
+        "year": 2006
+      }
+    ]
+  },
+  "992141": {
+    "authorId": "orwell-george",
+    "isbn": "9788499890944",
+    "films": [
+      {
+        "id": "Q664787",
+        "title": "1984",
+        "work": "Q208460",
+        "year": 1956
+      },
+      {
+        "id": "Q208424",
+        "title": "1984",
+        "work": "Q208460",
+        "year": 1984
+      },
+      {
+        "id": "Q123574470",
+        "title": "1984",
+        "work": "Q208460",
+        "year": 2023
+      }
+    ]
+  },
+  "1089946": {
+    "authorId": "lowry-lois",
+    "isbn": "9780358354741",
+    "films": [
+      {
+        "id": "Q15079344",
+        "title": "The Giver",
+        "work": "Q258953",
+        "year": 2014
+      }
+    ]
+  },
+  "921020": {
+    "authorId": "collins-suzanne",
+    "isbn": "9788498675399",
+    "films": [
+      {
+        "id": "Q212965",
+        "title": "Los juegos del hambre",
+        "work": "Q11678",
+        "year": 2012
+      }
+    ]
+  },
+  "967884": {
+    "authorId": "collins-suzanne",
+    "isbn": "9788427202122",
+    "films": [
+      {
+        "id": "Q212965",
+        "title": "Los juegos del hambre",
+        "work": "Q11678",
+        "year": 2012
+      }
+    ]
+  },
+  "967885": {
+    "authorId": "collins-suzanne",
+    "isbn": "9788427202139",
+    "films": [
+      {
+        "id": "Q574583",
+        "title": "Los juegos del hambre: en llamas",
+        "work": "Q837140",
+        "year": 2013
+      }
+    ]
+  },
+  "967886": {
+    "authorId": "collins-suzanne",
+    "isbn": "9788427202146",
+    "films": [
+      {
+        "id": "Q4142083",
+        "title": "Los juegos del hambre: sinsajo - Parte 1",
+        "work": "Q40354",
+        "year": 2014
+      },
+      {
+        "id": "Q10307713",
+        "title": "Los juegos del hambre: Sinsajo- Parte 2",
+        "work": "Q40354",
+        "year": 2015
+      }
+    ]
+  },
+  "783055": {
+    "authorId": "nabokov-vladimir",
+    "isbn": "9780307474674",
+    "films": [
+      {
+        "id": "Q536560",
+        "title": "Lolita",
+        "work": "Q127149",
+        "year": 1962
+      },
+      {
+        "id": "Q593877",
+        "title": "Lolita",
+        "work": "Q127149",
+        "year": 1997
+      },
+      {
+        "id": "Q21161359",
+        "title": "Russian Lolita",
+        "work": "Q127149",
+        "year": 2002
+      }
+    ]
+  },
+  "687095": {
+    "authorId": "brown-dan",
+    "isbn": "9788495618719",
+    "films": [
+      {
+        "id": "Q192934",
+        "title": "Ángeles y demonios",
+        "work": "Q182502",
+        "year": 2009
+      }
+    ]
+  },
+  "762204": {
+    "authorId": "lapierre-dominique",
+    "isbn": "9788432217180",
+    "films": [
+      {
+        "id": "Q2103576",
+        "title": "La ciudad de la alegría",
+        "work": "Q2311068",
+        "year": 1992
+      }
+    ]
+  },
+  "1166368": {
+    "authorId": "love-jessica",
+    "isbn": "9781536228564",
+    "films": [
+      {
+        "id": "Q141019617",
+        "title": "Julián",
+        "work": "Q99543296",
+        "year": 2026
+      }
+    ]
+  },
+  "1110625": {
+    "authorId": "dicamillo-kate",
+    "isbn": "9786075573694",
+    "films": [
+      {
+        "id": "Q83952365",
+        "title": "Flora & Ulysses",
+        "work": "Q17046136",
+        "year": 2021
+      }
+    ]
+  },
+  "1123124": {
+    "authorId": "gannett-ruth-stiles",
+    "isbn": "9788412384123",
+    "films": [
+      {
+        "id": "Q5366461",
+        "title": "My Father's Dragon",
+        "work": "Q11291108",
+        "year": 1997
+      }
+    ]
+  },
+  "1103811": {
+    "authorId": "carroll-lewis",
+    "isbn": "9788491050742",
+    "films": [
+      {
+        "id": "Q1120277",
+        "title": "Alicia en el país de las maravillas",
+        "work": "Q92640",
+        "year": 1933
+      },
+      {
+        "id": "Q1137844",
+        "title": "Alicia en el país de las maravillas",
+        "work": "Q92640",
+        "year": 1949
+      },
+      {
+        "id": "Q2096569",
+        "title": "Alicia en el país de las maravillas",
+        "work": "Q92640",
+        "year": 1972
+      },
+      {
+        "id": "Q4726315",
+        "title": "Alicia en el país de las maravillas",
+        "work": "Q92640",
+        "year": 1976
+      },
+      {
+        "id": "Q1761330",
+        "title": "Alicia en el país de las pornomaravillas",
+        "work": "Q92640",
+        "year": 1976
+      },
+      {
+        "id": "Q2550880",
+        "title": "Alicia o la última fuga",
+        "work": "Q92640",
+        "year": 1977
+      },
+      {
+        "id": "Q12835640",
+        "title": "Alice in Pornoland",
+        "work": "Q92640",
+        "year": 1993
+      },
+      {
+        "id": "Q140181454",
+        "title": "Depraved Fantasies 2",
+        "work": "Q92640",
+        "year": 1994
+      },
+      {
+        "id": "Q2090488",
+        "title": "Malice in Wonderland",
+        "work": "Q92640",
+        "year": 2009
+      },
+      {
+        "id": "Q174385",
+        "title": "Alicia en el país de las maravillas",
+        "work": "Q92640",
+        "year": 2010
+      },
+      {
+        "id": "Q1392258",
+        "title": "Alicia en pornolandia",
+        "work": "Q92640",
+        "year": 2010
+      },
+      {
+        "id": "Q121788210",
+        "title": "Alice, Through the Looking",
+        "work": "Q92640",
+        "year": 2021
+      },
+      {
+        "id": "Q131401515",
+        "title": "Alice in Terrorland",
+        "work": "Q92640",
+        "year": 2023
+      },
+      {
+        "id": "Q136523547",
+        "title": "Alice in Wonderland",
+        "work": "Q92640",
+        "year": 2025
+      }
+    ]
+  },
+  "1099088": {
+    "authorId": "blume-judy",
+    "isbn": "9786075571089",
+    "films": [
+      {
+        "id": "Q106448550",
+        "title": "Are You There God? It's Me, Margaret",
+        "work": "Q4466947",
+        "year": 2023
+      }
+    ]
+  },
+  "1086774": {
+    "authorId": "alcott-louisa-may",
+    "isbn": "9788427220225",
+    "films": [
+      {
+        "id": "Q6652563",
+        "title": "Mujercitas",
+        "work": "Q523076",
+        "year": 1917
+      },
+      {
+        "id": "Q194766",
+        "title": "Mujercitas (película de 1918)",
+        "work": "Q523076",
+        "year": 1918
+      },
+      {
+        "id": "Q195274",
+        "title": "Little Women",
+        "work": "Q523076",
+        "year": 1933
+      },
+      {
+        "id": "Q1466426",
+        "title": "Little Women",
+        "work": "Q523076",
+        "year": 1949
+      },
+      {
+        "id": "Q850522",
+        "title": "Mujercitas",
+        "work": "Q523076",
+        "year": 1994
+      },
+      {
+        "id": "Q56241200",
+        "title": "Little Women",
+        "work": "Q523076",
+        "year": 2018
+      },
+      {
+        "id": "Q56881140",
+        "title": "Little Women",
+        "work": "Q523076",
+        "year": 2019
+      }
+    ]
+  },
+  "1061732": {
+    "authorId": "carroll-lewis",
+    "isbn": "9788417430429",
+    "films": [
+      {
+        "id": "Q1120277",
+        "title": "Alicia en el país de las maravillas",
+        "work": "Q220331",
+        "year": 1933
+      },
+      {
+        "id": "Q2096569",
+        "title": "Alicia en el país de las maravillas",
+        "work": "Q220331",
+        "year": 1972
+      },
+      {
+        "id": "Q174385",
+        "title": "Alicia en el país de las maravillas",
+        "work": "Q220331",
+        "year": 2010
+      },
+      {
+        "id": "Q17485699",
+        "title": "Alicia a través del espejo",
+        "work": "Q220331",
+        "year": 2016
+      },
+      {
+        "id": "Q121788210",
+        "title": "Alice, Through the Looking",
+        "work": "Q220331",
+        "year": 2021
+      }
+    ]
+  },
+  "1027598": {
+    "authorId": "dahl-roald",
+    "isbn": "9781947783355",
+    "films": [
+      {
+        "id": "Q936327",
+        "title": "Willy Wonka & the Chocolate Factory",
+        "work": "Q466605",
+        "year": 1971
+      },
+      {
+        "id": "Q218235",
+        "title": "Charlie y la fábrica de chocolate",
+        "work": "Q466605",
+        "year": 2005
+      },
+      {
+        "id": "Q108456719",
+        "title": "Wonka",
+        "work": "Q466605",
+        "year": 2023
+      }
+    ]
+  },
+  "1074594": {
+    "authorId": "carroll-lewis",
+    "isbn": "9788415618713",
+    "films": [
+      {
+        "id": "Q1120277",
+        "title": "Alicia en el país de las maravillas",
+        "work": "Q92640",
+        "year": 1933
+      },
+      {
+        "id": "Q1137844",
+        "title": "Alicia en el país de las maravillas",
+        "work": "Q92640",
+        "year": 1949
+      },
+      {
+        "id": "Q2096569",
+        "title": "Alicia en el país de las maravillas",
+        "work": "Q92640",
+        "year": 1972
+      },
+      {
+        "id": "Q4726315",
+        "title": "Alicia en el país de las maravillas",
+        "work": "Q92640",
+        "year": 1976
+      },
+      {
+        "id": "Q1761330",
+        "title": "Alicia en el país de las pornomaravillas",
+        "work": "Q92640",
+        "year": 1976
+      },
+      {
+        "id": "Q2550880",
+        "title": "Alicia o la última fuga",
+        "work": "Q92640",
+        "year": 1977
+      },
+      {
+        "id": "Q12835640",
+        "title": "Alice in Pornoland",
+        "work": "Q92640",
+        "year": 1993
+      },
+      {
+        "id": "Q140181454",
+        "title": "Depraved Fantasies 2",
+        "work": "Q92640",
+        "year": 1994
+      },
+      {
+        "id": "Q2090488",
+        "title": "Malice in Wonderland",
+        "work": "Q92640",
+        "year": 2009
+      },
+      {
+        "id": "Q174385",
+        "title": "Alicia en el país de las maravillas",
+        "work": "Q92640",
+        "year": 2010
+      },
+      {
+        "id": "Q1392258",
+        "title": "Alicia en pornolandia",
+        "work": "Q92640",
+        "year": 2010
+      },
+      {
+        "id": "Q121788210",
+        "title": "Alice, Through the Looking",
+        "work": "Q92640",
+        "year": 2021
+      },
+      {
+        "id": "Q131401515",
+        "title": "Alice in Terrorland",
+        "work": "Q92640",
+        "year": 2023
+      },
+      {
+        "id": "Q136523547",
+        "title": "Alice in Wonderland",
+        "work": "Q92640",
+        "year": 2025
+      }
+    ]
+  },
+  "886087": {
+    "authorId": "blume-judy",
+    "isbn": "9781442460621",
+    "films": [
+      {
+        "id": "Q106448550",
+        "title": "Are You There God? It's Me, Margaret",
+        "work": "Q4466947",
+        "year": 2023
+      }
+    ]
+  },
+  "1119038": {
+    "authorId": "danforth-emily-m",
+    "isbn": "9788416517572",
+    "films": [
+      {
+        "id": "Q27923828",
+        "title": "The Miseducation of Cameron Post",
+        "work": "Q7751698",
+        "year": 2018
+      }
+    ]
+  },
+  "1084165": {
+    "authorId": "austen-jane",
+    "isbn": "9788417430603",
+    "films": [
+      {
+        "id": "Q4531678",
+        "title": "Emma",
+        "work": "Q223880",
+        "year": 1948
+      },
+      {
+        "id": "Q1338008",
+        "title": "Emma",
+        "work": "Q223880",
+        "year": 1996
+      },
+      {
+        "id": "Q2089221",
+        "title": "Aisha",
+        "work": "Q223880",
+        "year": 2010
+      },
+      {
+        "id": "Q65091224",
+        "title": "Emma",
+        "work": "Q223880",
+        "year": 2020
+      }
+    ]
+  },
+  "1095572": {
+    "authorId": "weir-andy",
+    "isbn": "9788418037016",
+    "films": [
+      {
+        "id": "Q107105860",
+        "title": "Project Hail Mary",
+        "work": "Q106852836",
+        "year": 2026
+      }
+    ]
+  },
+  "1074612": {
+    "authorId": "fitzgerald-f-scott",
+    "isbn": "9788466350969",
+    "films": [
+      {
+        "id": "Q1970911",
+        "title": "The Great Gatsby",
+        "work": "Q214371",
+        "year": 1926
+      },
+      {
+        "id": "Q1992646",
+        "title": "The Great Gatsby",
+        "work": "Q214371",
+        "year": 1949
+      },
+      {
+        "id": "Q1198799",
+        "title": "El gran Gatsby",
+        "work": "Q214371",
+        "year": 1974
+      },
+      {
+        "id": "Q892735",
+        "title": "The Great Gatsby",
+        "work": "Q214371",
+        "year": 2013
+      }
+    ]
+  },
+  "1030907": {
+    "authorId": "grann-david",
+    "isbn": "9780525566939",
+    "films": [
+      {
+        "id": "Q66316924",
+        "title": "Los Asesinos de la Luna",
+        "work": "Q42309957",
+        "year": 2023
+      }
+    ]
+  },
+  "1044291": {
+    "authorId": "hemingway-ernest",
+    "isbn": "9781644730546",
+    "films": [
+      {
+        "id": "Q1198269",
+        "title": "El viejo y el mar",
+        "work": "Q26505",
+        "year": 1958
+      }
+    ]
+  },
+  "1063702": {
+    "authorId": "twain-mark",
+    "isbn": "9788467731958",
+    "films": [
+      {
+        "id": "Q1752025",
+        "title": "Tom Sawyer",
+        "work": "Q326914",
+        "year": 1917
+      },
+      {
+        "id": "Q5928051",
+        "title": "Huck and Tom",
+        "work": "Q326914",
+        "year": 1918
+      },
+      {
+        "id": "Q2405363",
+        "title": "Tom Sawyer",
+        "work": "Q326914",
+        "year": 1930
+      },
+      {
+        "id": "Q107656602",
+        "title": "Tom Sawyer (1936 film)",
+        "work": "Q326914",
+        "year": 1936
+      },
+      {
+        "id": "Q2698650",
+        "title": "Las aventuras de Tom Sawyer",
+        "work": "Q326914",
+        "year": 1938
+      },
+      {
+        "id": "Q12047702",
+        "title": "Boys Will Be Boys",
+        "work": "Q326914",
+        "year": 1976
+      },
+      {
+        "id": "Q1616185",
+        "title": "Tom y Huck",
+        "work": "Q326914",
+        "year": 1995
+      },
+      {
+        "id": "Q1565481",
+        "title": "Tom Sawyer",
+        "work": "Q326914",
+        "year": 2011
+      },
+      {
+        "id": "Q1296303",
+        "title": "Tom und Hacke",
+        "work": "Q326914",
+        "year": 2012
+      },
+      {
+        "id": "Q19363933",
+        "title": "Tom Sawyer & Huckleberry Finn",
+        "work": "Q326914",
+        "year": 2014
+      },
+      {
+        "id": "Q23763028",
+        "title": "Band of Robbers",
+        "work": "Q326914",
+        "year": 2015
+      }
+    ]
+  },
+  "1063707": {
+    "authorId": "stoker-bram",
+    "isbn": "9788467731989",
+    "films": [
+      {
+        "id": "Q2561725",
+        "title": "Drakula halála",
+        "work": "Q41542",
+        "year": 1921
+      },
+      {
+        "id": "Q151895",
+        "title": "Nosferatu, el vampiro",
+        "work": "Q41542",
+        "year": 1922
+      },
+      {
+        "id": "Q279378",
+        "title": "Dracula",
+        "work": "Q41542",
+        "year": 1931
+      },
+      {
+        "id": "Q1102110",
+        "title": "Drácula",
+        "work": "Q41542",
+        "year": 1931
+      },
+      {
+        "id": "Q282276",
+        "title": "La hija de Drácula",
+        "work": "Q41542",
+        "year": 1936
+      },
+      {
+        "id": "Q4809431",
+        "title": "Dracula in Istanbul",
+        "work": "Q41542",
+        "year": 1953
+      },
+      {
+        "id": "Q642842",
+        "title": "Drácula",
+        "work": "Q41542",
+        "year": 1958
+      },
+      {
+        "id": "Q3038555",
+        "title": "Drácula en Paquistán",
+        "work": "Q41542",
+        "year": 1967
+      },
+      {
+        "id": "Q386714",
+        "title": "El conde Drácula",
+        "work": "Q41542",
+        "year": 1970
+      },
+      {
+        "id": "Q6272379",
+        "title": "Jonathan",
+        "work": "Q41542",
+        "year": 1970
+      },
+      {
+        "id": "Q96381322",
+        "title": "Hrabe Drakula",
+        "work": "Q41542",
+        "year": 1971
+      },
+      {
+        "id": "Q2609506",
+        "title": "Blood for Dracula",
+        "work": "Q41542",
+        "year": 1974
+      },
+      {
+        "id": "Q131842",
+        "title": "The Legend of the 7 Golden Vampires",
+        "work": "Q41542",
+        "year": 1974
+      },
+      {
+        "id": "Q27590084",
+        "title": "Dracula Sucks",
+        "work": "Q41542",
+        "year": 1978
+      },
+      {
+        "id": "Q568123",
+        "title": "Drácula",
+        "work": "Q41542",
+        "year": 1979
+      },
+      {
+        "id": "Q160259",
+        "title": "Nosferatu: Phantom der Nacht",
+        "work": "Q41542",
+        "year": 1979
+      },
+      {
+        "id": "Q107325",
+        "title": "Drácula de Bram Stoker",
+        "work": "Q41542",
+        "year": 1992
+      },
+      {
+        "id": "Q1254469",
+        "title": "Dracula: Dead and Loving It",
+        "work": "Q41542",
+        "year": 1995
+      },
+      {
+        "id": "Q484987",
+        "title": "Dracula 2000",
+        "work": "Q41542",
+        "year": 2000
+      },
+      {
+        "id": "Q5304682",
+        "title": "Dracula: Pages from a Virgin's Diary",
+        "work": "Q41542",
+        "year": 2002
+      },
+      {
+        "id": "Q1254476",
+        "title": "Bram Stoker's Dracula's Curse",
+        "work": "Q41542",
+        "year": 2006
+      },
+      {
+        "id": "Q16155883",
+        "title": "Dracula: Reborn",
+        "work": "Q41542",
+        "year": 2012
+      },
+      {
+        "id": "Q2058835",
+        "title": "Drácula",
+        "work": "Q41542",
+        "year": 2012
+      },
+      {
+        "id": "Q14512114",
+        "title": "Dracula Untold",
+        "work": "Q41542",
+        "year": 2014
+      },
+      {
+        "id": "Q131549328",
+        "title": "Nosferatu",
+        "work": "Q41542",
+        "year": 2023
+      },
+      {
+        "id": "Q107394970",
+        "title": "The Last Voyage of the Demeter",
+        "work": "Q41542",
+        "year": 2023
+      },
+      {
+        "id": "Q116361132",
+        "title": "Nosferatu",
+        "work": "Q41542",
+        "year": 2024
+      },
+      {
+        "id": "Q125187519",
+        "title": "Drácula: Una historia de amor",
+        "work": "Q41542",
+        "year": 2025
+      }
+    ]
+  },
+  "1166749": {
+    "authorId": "dickens-charles",
+    "isbn": "9788467732030",
+    "films": [
+      {
+        "id": "Q28453475",
+        "title": "Oliver Twist",
+        "work": "Q164974",
+        "year": 1912
+      },
+      {
+        "id": "Q7087891",
+        "title": "Oliver Twist",
+        "work": "Q164974",
+        "year": 1912
+      },
+      {
+        "id": "Q3881809",
+        "title": "Oliver Twist",
+        "work": "Q164974",
+        "year": 1916
+      },
+      {
+        "id": "Q7087893",
+        "title": "Oliver Twist",
+        "work": "Q164974",
+        "year": 1919
+      },
+      {
+        "id": "Q3350676",
+        "title": "Oliver Twist",
+        "work": "Q164974",
+        "year": 1920
+      },
+      {
+        "id": "Q55154954",
+        "title": "Oliver Twist, Jr.",
+        "work": "Q164974",
+        "year": 1921
+      },
+      {
+        "id": "Q2265019",
+        "title": "Oliver Twist",
+        "work": "Q164974",
+        "year": 1922
+      },
+      {
+        "id": "Q373141",
+        "title": "Oliver Twist",
+        "work": "Q164974",
+        "year": 1933
+      },
+      {
+        "id": "Q645752",
+        "title": "Oliver Twist",
+        "work": "Q164974",
+        "year": 1948
+      },
+      {
+        "id": "Q30308091",
+        "title": "Manik",
+        "work": "Q164974",
+        "year": 1961
+      },
+      {
+        "id": "Q141359",
+        "title": "Oliver",
+        "work": "Q164974",
+        "year": 1968
+      },
+      {
+        "id": "Q51930071",
+        "title": "Oliver Twist",
+        "work": "Q164974",
+        "year": 1974
+      },
+      {
+        "id": "Q3542561",
+        "title": "Twist",
+        "work": "Q164974",
+        "year": 2003
+      },
+      {
+        "id": "Q861202",
+        "title": "Oliver Twist",
+        "work": "Q164974",
+        "year": 2005
+      },
+      {
+        "id": "Q85811251",
+        "title": "Twist",
+        "work": "Q164974",
+        "year": 2021
+      }
+    ]
+  }
+}

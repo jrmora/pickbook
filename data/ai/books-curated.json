@@ -1,0 +1,35 @@
+{
+  "1084257": {
+    "authorId": "de-paola-tomie",
+    "isbn": "9788484641971",
+    "lgbtiSource": {
+      "name": "The Marginalian",
+      "url": "https://www.themarginalian.org/2015/08/07/oliver-button-is-a-sissy-tomie-depaola/"
+    }
+  },
+  "1110652": {
+    "authorId": "stuart-scott",
+    "isbn": "9786073806442",
+    "lgbtiSource": {
+      "name": "Google Books",
+      "url": "https://books.google.com/books/about/My_Shadow_Is_Pink.html?id=UXXJEQAAQBAJ"
+    }
+  },
+  "1166368": {
+    "authorId": "love-jessica",
+    "isbn": "9781536228564",
+    "lgbtiSource": {
+      "name": "Walker Books",
+      "url": "https://www.walker.co.uk/9781406386424/julian-is-a-mermaid/"
+    }
+  },
+  "1190892": {
+    "authorId": "nesb-jo",
+    "isbn": "9788466359900",
+    "synopsis": "El regreso de Carl a su pueblo noruego, acompañado por su esposa Shannon y un ambicioso proyecto hotelero, altera la vida de su hermano Roy. La iniciativa promete prosperidad para los vecinos, pero también despierta tensiones y vuelve a poner bajo sospecha antiguos sucesos relacionados con la familia.",
+    "cover": {
+      "id": 10951141,
+      "edition": "OL32328431M"
+    }
+  }
+}

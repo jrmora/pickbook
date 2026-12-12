@@ -1,4 +1,4 @@
-import { computed, inject, Injectable, signal } from '@angular/core';
+import { computed, inject, Injectable, signal, WritableSignal } from '@angular/core';
 import { toObservable } from '@angular/core/rxjs-interop';
 import { initializeApp } from 'firebase/app';
 import { getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithPopup, signOut, User } from 'firebase/auth';
@@ -16,6 +16,21 @@ const app = initializeApp({
   appId: '1:936470704009:web:9208ef8ffd85924b3afb58',
 });
 
+interface BookList {
+  collection: 'readBooks' | 'wantedBooks';
+  field: 'read' | 'wanted';
+  localKey: string;
+  label: string;
+  ready: WritableSignal<boolean>;
+  pending: WritableSignal<boolean>;
+  outstanding: WritableSignal<number>;
+  remote: Map<string, boolean>;
+  unsubscribe: Unsubscribe | null;
+  setCloud: (ids: Iterable<string>) => void;
+  useCloud: (handler: (id: string, value: boolean) => void) => void;
+  useLocal: () => void;
+}
+
 @Injectable({ providedIn: 'root' })
 export class ReadSyncService {
   private readonly prefs = inject(PrefsService);
@@ -25,17 +40,31 @@ export class ReadSyncService {
   ));
   private readonly auth = getAuth(app);
   private readonly db = getFirestore(app);
-  private unsubscribe: Unsubscribe | null = null;
+  private readonly lists: BookList[] = [
+    {
+      collection: 'readBooks', field: 'read', localKey: 'pickbook-read', label: 'libros leídos',
+      ready: this.prefs.readReady, pending: signal(false), outstanding: signal(0), remote: new Map(), unsubscribe: null,
+      setCloud: (ids) => this.prefs.setCloudReads(ids),
+      useCloud: (handler) => this.prefs.useCloudReads(handler),
+      useLocal: () => this.prefs.useLocalReads(),
+    },
+    {
+      collection: 'wantedBooks', field: 'wanted', localKey: 'pickbook-want', label: 'libros que quieres leer',
+      ready: this.prefs.wantReady, pending: signal(false), outstanding: signal(0), remote: new Map(), unsubscribe: null,
+      setCloud: (ids) => this.prefs.setCloudWants(ids),
+      useCloud: (handler) => this.prefs.useCloudWants(handler),
+      useLocal: () => this.prefs.useLocalWants(),
+    },
+  ];
   private generation = 0;
-  private remote = new Map<string, boolean>();
   readonly user = signal<User | null>(null);
-  readonly pending = signal(false);
+  readonly pending = computed(() => this.lists.some((list) => list.pending() || list.outstanding() > 0));
   readonly error = signal<string | null>(null);
 
   constructor() {
-    this.prefs.readReady.set(false);
+    for (const list of this.lists) list.ready.set(false);
     onAuthStateChanged(this.auth, (user) => {
-      void this.onUserChanged(user);
+      this.onUserChanged(user);
     }, () => {
       this.error.set('No se pudo comprobar la sesión de Google. Recarga la página.');
     });
@@ -61,78 +90,90 @@ export class ReadSyncService {
     }
   }
 
-  private async onUserChanged(user: User | null) {
+  private onUserChanged(user: User | null) {
     const generation = ++this.generation;
-    this.unsubscribe?.();
-    this.unsubscribe = null;
-    this.remote.clear();
     this.user.set(user);
-    this.pending.set(false);
     this.error.set(null);
-    if (!user) {
-      this.prefs.useLocalReads();
-      this.prefs.readReady.set(true);
-      return;
+    for (const list of this.lists) {
+      list.unsubscribe?.();
+      list.unsubscribe = null;
+      list.remote.clear();
+      list.pending.set(false);
+      list.outstanding.set(0);
+      if (!user) {
+        list.useLocal();
+        list.ready.set(true);
+      } else {
+        list.ready.set(false);
+        list.useCloud((id, value) => this.writeMark(list, user.uid, id, value));
+        list.setCloud([]);
+        void this.connectList(list, user.uid, generation);
+      }
     }
-    this.prefs.readReady.set(false);
-    this.prefs.useCloudReads((id, read) => this.writeRead(user.uid, id, read));
-    this.prefs.setCloudReads([]);
+  }
+
+  private async connectList(list: BookList, uid: string, generation: number) {
     try {
       const state = await firstValueFrom(this.catalogState.pipe(filter((value) => value !== 'loading')));
       if (state === 'error') throw new Error('Catalog is unavailable');
       if (generation !== this.generation) return;
-      await this.importLocalReads(user.uid, generation);
+      await this.importLocalMarks(list, uid, generation);
       if (generation !== this.generation) return;
-      this.unsubscribe = onSnapshot(
-        collection(this.db, 'users', user.uid, 'readBooks'),
+      list.unsubscribe = onSnapshot(
+        collection(this.db, 'users', uid, list.collection),
         { includeMetadataChanges: true },
         (snapshot) => {
-          this.remote = new Map(snapshot.docs.map((entry) => [entry.id, entry.data()['read'] === true]));
-          this.prefs.setCloudReads([...this.remote].filter(([, read]) => read).map(([id]) => id));
-          this.pending.set(snapshot.metadata.hasPendingWrites);
-          this.prefs.readReady.set(true);
+          if (generation !== this.generation) return;
+          list.remote = new Map(snapshot.docs.map((entry) => [entry.id, entry.data()[list.field] === true]));
+          list.setCloud([...list.remote].filter(([, value]) => value).map(([id]) => id));
+          list.pending.set(snapshot.metadata.hasPendingWrites);
+          list.ready.set(true);
         },
         (error) => {
-          console.error('Read synchronization failed', error);
-          this.prefs.readReady.set(false);
-          this.error.set('No se pudieron sincronizar los libros leídos. Comprueba la conexión y recarga la página.');
+          if (generation !== this.generation) return;
+          console.error('Book list synchronization failed', error);
+          list.ready.set(false);
+          this.error.set(`No se pudieron sincronizar los ${list.label}. Comprueba la conexión y recarga la página.`);
         },
       );
     } catch (error) {
-      console.error('Local read import failed', error);
+      console.error('Local book list import failed', error);
       if (generation !== this.generation) return;
-      this.error.set('No se pudieron importar los libros de este navegador. Comprueba la conexión y recarga la página; siguen guardados aquí.');
+      this.error.set(`No se pudieron importar los ${list.label} de este navegador. Comprueba la conexión y recarga la página; siguen guardados aquí.`);
     }
   }
 
-  private async importLocalReads(uid: string, generation: number) {
-    const raw = localStorage.getItem('pickbook-read');
+  private async importLocalMarks(list: BookList, uid: string, generation: number) {
+    const raw = localStorage.getItem(list.localKey);
     const ids: string[] = raw ? JSON.parse(raw) : [];
     for (const id of ids) {
-      const ref = doc(this.db, 'users', uid, 'readBooks', this.prefs.canonicalId(id));
+      const ref = doc(this.db, 'users', uid, list.collection, this.prefs.canonicalId(id));
       await runTransaction(this.db, async (transaction) => {
         const existing = await Promise.all(this.prefs.relatedIds(id).map((related) =>
-          transaction.get(doc(this.db, 'users', uid, 'readBooks', related)),
+          transaction.get(doc(this.db, 'users', uid, list.collection, related)),
         ));
-        if (!existing.some((entry) => entry.exists())) transaction.set(ref, { read: true });
+        if (!existing.some((entry) => entry.exists())) transaction.set(ref, { [list.field]: true });
       });
       if (generation !== this.generation) return;
     }
-    if (generation === this.generation && raw !== null && localStorage.getItem('pickbook-read') === raw) {
-      localStorage.setItem('pickbook-read-backup', raw);
-      localStorage.removeItem('pickbook-read');
+    if (generation === this.generation && raw !== null && localStorage.getItem(list.localKey) === raw) {
+      localStorage.setItem(`${list.localKey}-backup`, raw);
+      localStorage.removeItem(list.localKey);
     }
   }
 
-  private writeRead(uid: string, id: string, read: boolean) {
+  private writeMark(list: BookList, uid: string, id: string, value: boolean) {
+    const generation = this.generation;
     const batch = writeBatch(this.db);
-    const ids = new Set([id, ...[...this.remote.keys()].filter((key) => this.prefs.canonicalId(key) === id)]);
-    for (const key of ids) batch.set(doc(this.db, 'users', uid, 'readBooks', key), { read });
-    this.pending.set(true);
+    const ids = new Set([id, ...[...list.remote.keys()].filter((key) => this.prefs.canonicalId(key) === id)]);
+    for (const key of ids) batch.set(doc(this.db, 'users', uid, list.collection, key), { [list.field]: value });
+    list.outstanding.update((count) => count + 1);
     void batch.commit().catch((error: unknown) => {
-      console.error('Saving read status failed', error);
-      this.pending.set(false);
-      this.error.set('No se pudo guardar el cambio. Comprueba la conexión y vuelve a intentarlo.');
+      if (generation !== this.generation) return;
+      console.error('Saving book list status failed', error);
+      this.error.set(`No se pudo guardar el cambio en ${list.label}. Comprueba la conexión y vuelve a intentarlo.`);
+    }).finally(() => {
+      if (generation === this.generation) list.outstanding.update((count) => count - 1);
     });
   }
 }
