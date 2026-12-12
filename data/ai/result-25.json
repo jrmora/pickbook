@@ -1,0 +1,1516 @@
+[
+  {
+    "id": "1044393",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044378",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181740",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123164",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Emmy Jackson comparte con millones de seguidores de Instagram consejos y escenas de su vida familiar. Su imagen de madre imperfecta se ha convertido en el centro de su fama.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1169995",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Amélie tiene once años y es la segunda de siete hermanos. Después de haber compartido siempre habitación, empieza a sentir la necesidad de tener un espacio propio.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1063425",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1059190",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153817",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Mentirosos",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Éramos mentirosos"
+      ],
+      "note": "Es una precuela que se publicó después de Éramos mentirosos."
+    },
+    "synopsis": "Los Sinclair pasan los veranos en su isla privada de Beechwood. Un secreto nacido durante uno de esos veranos persigue a la familia durante generaciones.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1061764",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1047795",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Magasin général",
+      "pos": 7,
+      "total": 9,
+      "before": [
+        "Marie",
+        "Serge",
+        "Los hombres",
+        "Confesiones",
+        "Montreal",
+        "Ernest Latulippe"
+      ],
+      "note": null
+    },
+    "synopsis": "En el Quebec rural de los años veinte, Marie es una joven viuda que dirige el almacén general del pueblo. Su vida y la de sus vecinos se entrelazan en esta comedia social.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1177317",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Historias de Cathalian",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184469",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Historias de Cathalian",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Hija de la tierra"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034728",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1197591",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1181793",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Lur y Maddi",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181790",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Lur y Maddi",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Blanco inmaculado"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140553",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Convencido de haber matado a un policía, Manuel huye de Madrid y se instala en un pueblo abandonado. Allí descubre una vida autosuficiente y solitaria, hasta que la llegada de una familia de urbanitas altera su retiro.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181745",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140507",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1033908",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": {
+      "name": "Los salvajes",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1039783",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": {
+      "name": "Los salvajes",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Una boda francesa"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084193",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": "Esta colección reúne relatos iniciales de H. P. Lovecraft, entre ellos «Dagón» y «La tumba». Sus historias exploran una imaginación oscura y macabra.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1089946",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El dador",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Jonas vive en una comunidad donde la existencia está cuidadosamente regulada. Al acercarse la ceremonia de sus doce años, espera con inquietud conocer la función que le será asignada.",
+    "confidence": "high"
+  },
+  {
+    "id": "1086778",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Los cuatro hermanos Willoughby viven con unos padres poco afectuosos. Un día hacen un descubrimiento que pone en marcha una aventura familiar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1074585",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En una ciudad mexicana, un excónsul británico lucha contra el alcoholismo y sus recuerdos. El regreso de su esposa marca una jornada atravesada por la tensión personal y política.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110697",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1215165",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023402",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1057381",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Legend",
+      "pos": 4,
+      "total": 4,
+      "before": [
+        "Legend",
+        "Prodigy",
+        "Champion"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1103139",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050125",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una pareja de escritores y sus dos hijos viajan hacia el sur de Estados Unidos. Mientras él trabaja en un proyecto sobre los apaches, ella se interesa por la crisis migratoria.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044398",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Doris, de 96 años, vive sola en Estocolmo y mantiene el contacto con su sobrina nieta Jenny, que reside en Estados Unidos. Al sentir cerca el final de su vida, empieza a escribir sobre las personas de su agenda.",
+    "confidence": "medium"
+  },
+  {
+    "id": "903848",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Jason Bourne",
+      "pos": 9,
+      "total": null,
+      "before": [
+        "El caso Bourne",
+        "El mito de Bourne",
+        "El ultimátum de Bourne",
+        "El legado de Bourne",
+        "La traición de Bourne",
+        "La sanción de Bourne",
+        "El engaño de Bourne",
+        "El objetivo de Bourne"
+      ],
+      "note": null
+    },
+    "synopsis": "Jason Bourne viaja a Colombia para proteger a la hermana de un antiguo narcotraficante. Allí se ve envuelto en una conspiración de alcance internacional.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1184418",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Eilish Stack vive en Dublín con su marido y sus cuatro hijos. Cuando él desaparece en medio del avance del totalitarismo, ella intenta proteger a su familia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181712",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Te esperaré",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Te esperaré",
+        "Confía en mí",
+        "Quédate a mi lado"
+      ],
+      "note": null
+    },
+    "synopsis": "Roxy comienza a recibir amenazas después de que salga de prisión el presunto agresor de su mejor amigo. Mientras intenta averiguar quién está detrás de ellas, se reencuentra con el policía Reece.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023449",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170367",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170365",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050371",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1099107",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1140560",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1141867",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Richard Kraft, profesor de retórica en Tubinga, atraviesa dificultades económicas y matrimoniales. Un viejo amigo que enseña en Stanford lo invita a participar en una competición.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1034675",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Selina Kyle regresa a Gotham bajo una nueva identidad y adopta el disfraz de Catwoman. En una ciudad marcada por los conflictos, su camino se cruza con el del justiciero Batwing.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1034678",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Trono de cristal",
+      "pos": 7,
+      "total": 8,
+      "before": [
+        "Trono de cristal",
+        "Corona de medianoche",
+        "La espada asesina",
+        "Heredera de fuego",
+        "Reina de sombras",
+        "Imperio de tormentas"
+      ],
+      "note": "La espada asesina es una colección de relatos precuela."
+    },
+    "synopsis": "Mientras los reinos de Erilea se enfrentan y Aelin lucha por recuperar su corona, Chaol y Nesryn viajan a Antica. Su misión es encontrar ayuda y aliados para el conflicto que se avecina.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1170068",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Ciudad Medialuna",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Bryce, una joven mitad fae, trabaja en una tienda de antigüedades en Lunathion y disfruta de las fiestas. Una serie de asesinatos interrumpe su vida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1170012",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Ciudad Medialuna",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Casa de tierra y sangre",
+        "Casa de cielo y aliento"
+      ],
+      "note": null
+    },
+    "synopsis": "Bryce se encuentra atrapada en un mundo desconocido y busca la forma de regresar a Midgard. Allí espera reunirse con su familia, sus amigos y Hunt.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1170031",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Ciudad Medialuna",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Casa de tierra y sangre"
+      ],
+      "note": null
+    },
+    "synopsis": "Bryce y Hunt intentan recuperar una vida normal. Sin embargo, pronto se ven arrastrados a un conflicto contra la amenaza de los Asteri.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095535",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Rot & Ruin",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "La Primera Noche transformó el mundo cuando los zombis se extendieron por el planeta. Benny Imura crece en las difíciles condiciones de ese nuevo mundo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1144590",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1090007",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un niño se encuentra con un topo que se siente pequeño. Juntos contemplan la naturaleza y conversan, dando comienzo a una amistad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1153823",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023514",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Zoe Walker descubre su fotografía en los anuncios clasificados de un periódico londinense. Intrigada por la dirección web y el número de teléfono que la acompañan, decide investigar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181741",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Ffion Morgan",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La última fiesta"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1115989",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En la Inglaterra de 1866, Nelly Moon es rechazada por las marcas de nacimiento que cubren su cuerpo. Su padre la vende al circo de las maravillas de Jasper Jupiter, donde conoce una nueva forma de vida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1203522",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1170060",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023546",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099128",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1119051",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una niña de doce años sin pigmentación vive en un mundo de vivos colores, donde estos revelan los dones mágicos de cada persona. Emprende una búsqueda que la lleva a un territorio fantástico.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1063729",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Asesino de brujas",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Louise le Blanc es una bruja que se ha refugiado en Césarine, una ciudad donde la Iglesia persigue a las personas como ella. Allí intenta mantener su identidad en secreto.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1153798",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Nina Guerrera",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257175",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "June quiere construir un horno solar para preparar galletas de pizza. Un cambio de última hora en el lugar de reunión del club de ciencias trastoca sus planes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1063774",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1023419",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1089973",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "En el Milán de 1493, Leonardo da Vinci trabaja en un gigantesco caballo de bronce para la corte de Ludovico Sforza. El hallazgo de un cadáver cerca del castillo altera el curso de su estancia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1163037",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Para mantener sus poderes en secreto, la bruja Mika Moon lleva una vida solitaria y evita encariñarse con otras personas. Todo cambia cuando la contratan para enseñar a tres jóvenes brujas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103098",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En un hotel situado en una isla cercana a Vancouver confluyen los destinos de varias personas. Mientras se espera la llegada de su rico propietario, aparece un inquietante grafiti.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140533",
+    "category": "referencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057360",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023489",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En Andalucía, en 1863, se conocen Clément Delhorme, pionero de los vuelos en globo, y el joven ingeniero Gustave Eiffel. Entre ambos nace una amistad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110637",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En el Londres de 1908, una sufragista, un médico inconformista y un aristócrata excéntrico comparten su deseo de cambio. Cada uno lucha a su manera por el progreso.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1163016",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Meses a tu lado",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1163060",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Meses a tu lado",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "Antes de diciembre"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1163067",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Meses a tu lado",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "Antes de diciembre",
+        "Después de diciembre"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1163063",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Meses a tu lado",
+      "pos": 4,
+      "total": 4,
+      "before": [
+        "Antes de diciembre",
+        "Después de diciembre",
+        "Tres meses"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1103123",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1058881",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086735",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Marilla y su hermano Matthew Cuthbert deciden adoptar a un niño para que les ayude en la granja familiar. Un malentendido altera sus planes y lleva a Anne a Tejas Verdes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1047631",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una investigación de cuatro años examina las contradicciones de la Iglesia católica en torno a la homosexualidad. El libro explora la vida y el poder en el Vaticano.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1050409",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1030992",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "La historia narra la conquista de los Siete Reinos por la dinastía Targaryen. Los acontecimientos se sitúan tres siglos antes de los de «Juego de tronos».",
+    "confidence": "medium"
+  },
+  {
+    "id": "1194667",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En el Londres de la Segunda Guerra Mundial, una librería y su comunidad se enfrentan a los bombardeos. La novela celebra el poder de la lectura en tiempos difíciles.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1069109",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200920",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110706",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207512",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207513",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Esta novela evoca la vida cotidiana bajo el franquismo. Entre recuerdos y reflexiones, explora el empeño por existir en una época de oscurantismo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1207514",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En una ciudad de provincias durante la posguerra española, un grupo de jóvenes afronta las expectativas de su entorno. La novela retrata las convenciones y limitaciones de la sociedad de la época.",
+    "confidence": "high"
+  },
+  {
+    "id": "1148647",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1158015",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044343",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110695",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166331",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187035",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1203477",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1058668",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Dragon Girl",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "La leyenda maldita",
+        "El profesor robot"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057363",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Dragon Girl",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057364",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Dragon Girl",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La leyenda maldita"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1064629",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140506",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Ane Cestero",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "La danza de los tulipanes",
+        "La hora de las gaviotas"
+      ],
+      "note": "Cada investigación es independiente, aunque sus protagonistas reaparecen."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166336",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Los crímenes del faro",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "El faro del silencio"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166294",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Los crímenes del faro",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170094",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Los crímenes del faro",
+      "pos": 4,
+      "total": 4,
+      "before": [
+        "El faro del silencio",
+        "La fábrica de las sombras",
+        "El último akelarre"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170103",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Los crímenes del faro",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "El faro del silencio",
+        "La fábrica de las sombras"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023570",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1022070",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de 36 lofts muestra distintas formas de aprovechar espacios reducidos. Los proyectos prestan especial atención a la luz natural.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1025949",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El libro presenta más de treinta ampliaciones de viviendas. Cada proyecto muestra cómo se integra la nueva construcción en el conjunto de la casa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1092611",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Arquitectos y paisajistas presentan proyectos recientes de piscinas integradas en jardines. Fotografías, planos y bocetos ilustran las propuestas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1102549",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El libro presenta bibliotecas públicas de todo el mundo diseñadas por arquitectos contemporáneos. Explora espacios que conceden una importancia creciente a lo digital.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1166409",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086753",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1044336",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En Madrid, Berta Isla espera noticias de su marido, Tomás Nevinson, un agente secreto desaparecido. La incertidumbre transforma su vida y su matrimonio.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1184445",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un cantante de ópera irrumpe en la vida de una pareja. Su presencia perturba las convenciones que sostienen la relación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1034688",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044402",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1088136",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1157962",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054170",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103086",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": {
+      "name": "Sigfried Sauer",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El ángel de Múnich"
+      ],
+      "note": null
+    },
+    "synopsis": "El comisario muniqués Sigfried Sauer viaja a Berlín después de enterarse de que Rosa, la mujer a la que ama, ha desaparecido. Ella se había unido a la resistencia contra el régimen.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1163059",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054210",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1013130",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Doña Yolanda acepta dar trabajo a Julia, que está embarazada. Cuando nace el niño, Yolanda hace una predicción sobre su destino.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140551",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Frida McMoon",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054212",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023555",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140509",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1187604",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En 1963, la joven irlandoestadounidense Patricia acaba de llegar a Saigón. Allí entabla amistad con Charlene, una figura destacada de la comunidad de esposas estadounidenses.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1063692",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061708",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054217",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En el Londres de 1982, Charlie compra a Adam, un androide de inteligencia muy avanzada. La presencia de Adam transforma la relación de Charlie con su vecina Miranda.",
+    "confidence": "medium"
+  }
+]

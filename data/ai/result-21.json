@@ -1,0 +1,1483 @@
+[
+  {
+    "id": "1187029",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un narrador compra una enigmática casa en Bogotá con el dinero de un premio literario y se instala allí con su tía diplomática. La vivienda despierta recuerdos de su vida y de la pérdida de sus padres.",
+    "confidence": "high"
+  },
+  {
+    "id": "1123151",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140496",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110682",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Caraval",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Scarlett lleva años escribiendo a Legend, el maestro del extraordinario espectáculo Caraval, para que visite la isla donde vive. Junto a su hermana, sueña con escapar de la vida que lleva allí.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110628",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Caraval",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Caraval",
+        "Legendary"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1210994",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "A partir de una conferencia, García Lorca defiende la poesía como experiencia al alcance de todos. Reflexiona sobre lo absoluto y lo concreto de la expresión poética, frente a una poesía puramente abstracta.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1190886",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050193",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050196",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1158014",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166358",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "243913",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta edición reúne los romances gitanos de Federico García Lorca en traducción francesa. Sus poemas combinan imágenes intensas con ritmos y formas de la tradición popular.",
+    "confidence": "high"
+  },
+  {
+    "id": "1061688",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144602",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El volumen reúne tres obras teatrales de Federico García Lorca: Bodas de sangre, Yerma y La casa de Bernarda Alba. En ellas, el deseo, las convenciones sociales y la vida rural dan forma a conflictos trágicos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099060",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una boda prevista entre dos familias se ve amenazada por antiguas pasiones y rivalidades. Lorca convierte el conflicto en una tragedia sobre el deseo y las normas sociales.",
+    "confidence": "high"
+  },
+  {
+    "id": "735381",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El volumen reúne seis textos juveniles de carácter autobiográfico, un cuento de 1928 y una conferencia sobre las nanas españolas. La edición presenta textos de Federico García Lorca en español y francés.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1136602",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Estos poemas nacieron de la estancia de García Lorca en Estados Unidos entre 1929 y 1930. La colección explora la ciudad moderna a través de imágenes intensas y una voz crítica.",
+    "confidence": "high"
+  },
+  {
+    "id": "166941",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una serie de trece poemas compuestos por Federico García Lorca en 1921. Esta edición presenta los originales, fotografías de los manuscritos y una traducción francesa acompañada de dibujos del poeta.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1030998",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "537634",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En un pueblo todos parecen saber que Santiago Nasar va a morir, pero nadie consigue impedirlo. Años después, un narrador reconstruye los hechos y las voces que rodearon el crimen.",
+    "confidence": "high"
+  },
+  {
+    "id": "254041",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Gabriel García Márquez recuerda su infancia y juventud en Colombia y sus primeros pasos como periodista. El relato llega hasta 1955, cuando está a punto de viajar a Europa.",
+    "confidence": "high"
+  },
+  {
+    "id": "799243",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En el relato que da título al libro, la joven Eréndira queda sometida a las exigencias de su abuela. La colección reúne historias donde lo cotidiano convive con lo extraordinario.",
+    "confidence": "high"
+  },
+  {
+    "id": "809723",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de discursos pronunciados por Gabriel García Márquez en distintas etapas de su vida. Sus intervenciones abordan la literatura, la cultura y la realidad latinoamericana.",
+    "confidence": "high"
+  },
+  {
+    "id": "995030",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "La historia de la familia Buendía se entrelaza con la fundación y el devenir de Macondo. En el pueblo, lo extraordinario y lo cotidiano conviven a lo largo de varias generaciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023390",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061675",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una recopilación de cuentos de Gabriel García Márquez que recorre distintas etapas de su narrativa. Sus relatos exploran la vida, la muerte y lo insólito en escenarios diversos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1069066",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128284",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1151036",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En esta obra teatral, una mujer se dirige a su marido mientras ambos celebran sus veinticinco años de matrimonio. El monólogo despliega las tensiones y frustraciones acumuladas en la pareja.",
+    "confidence": "high"
+  },
+  {
+    "id": "1163024",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Cada 16 de agosto, Ana Magdalena Bach viaja a una isla del Caribe para llevar flores a la tumba de su madre. Una de esas visitas anuales la lleva a mirar su propia vida de otra manera.",
+    "confidence": "high"
+  },
+  {
+    "id": "1158021",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1013138",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089990",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038707",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "La ciudad blanca",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "El inspector Unai López de Ayala investiga un doble asesinato en la catedral de Santa María de Vitoria. El caso lo enfrenta a un inquietante patrón de crímenes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044338",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "La ciudad blanca",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "El silencio de la ciudad blanca"
+      ],
+      "note": null
+    },
+    "synopsis": "En el País Vasco, el inspector Unai López de Ayala investiga a un asesino en serie que ataca a mujeres embarazadas. Los crímenes parecen inspirados en antiguos rituales.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044339",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "La ciudad blanca",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "El silencio de la ciudad blanca",
+        "Los ritos del agua"
+      ],
+      "note": null
+    },
+    "synopsis": "Durante un acto literario en Vitoria aparece una persona muerta por envenenamiento. El método recuerda a los crímenes descritos en una exitosa novela histórica.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1076772",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1064498",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "999397",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Justin y Libby Denbe llevan una vida aparentemente perfecta en Boston hasta que desaparecen junto a su hija adolescente. La detective Tessa Leoni se encarga de investigar la desaparición.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023568",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Tras sobrevivir a un accidente de coche, Nicole Frank insiste en que debe salvar a su hija Vero. Su marido asegura que esa niña no existe, pero el sargento Wyatt Foster decide investigar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140512",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Elizabeth Zott es química en el Instituto Hastings y acaba convirtiéndose en la estrella de un programa de cocina. Sus métodos y su manera de pensar desafían las expectativas de su época.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050468",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "En vísperas de la coronación de Carlomagno, una joven se convierte en secretaria del erudito Alcuino de York. Juntos se ven envueltos en una investigación relacionada con un valioso pergamino.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1162987",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1083963",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Bill Gates examina cómo reducir las emisiones de gases de efecto invernadero y limitar el calentamiento global. Presenta soluciones disponibles y avances que considera necesarios para una transición energética.",
+    "confidence": "high"
+  },
+  {
+    "id": "1186974",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Bill Gates recuerda su infancia, a su familia y sus primeras pasiones. También evoca experiencias y encuentros que marcaron sus comienzos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023450",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1187009",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Bada y San recurren a la fecundación in vitro después de no lograr tener un hijo. La pareja afronta un proceso lleno de dificultades físicas y emocionales, presión familiar y esperanza.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1031000",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "Memorias de Cleopatra",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Los tres volúmenes forman una sola novela."
+    },
+    "synopsis": "Una reconstrucción novelada de la vida de Cleopatra, narrada como una autobiografía imaginaria. Esta entrega abre la edición dividida de la obra de Margaret George.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1030999",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "Memorias de Cleopatra",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La reina del Nilo"
+      ],
+      "note": "Los tres volúmenes forman una sola novela."
+    },
+    "synopsis": "Esta entrega continúa la autobiografía imaginaria de Cleopatra escrita por Margaret George. La novela histórica recrea el mundo de la reina egipcia y sus vínculos con Roma.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1031001",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "Memorias de Cleopatra",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "La reina del Nilo",
+        "La seducción de Marco Antonio"
+      ],
+      "note": "Los tres volúmenes forman una sola novela."
+    },
+    "synopsis": "Esta entrega concluye la edición dividida de las memorias noveladas de Cleopatra. Margaret George recrea la vida de la reina egipcia en una obra de ficción histórica.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1074588",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1007387",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005524",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1083998",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050400",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "historica"
+    ],
+    "saga": {
+      "name": "Sol negro",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En 1939, una antigua profecía sobre cuatro objetos capaces de otorgar un poder extraordinario desencadena una carrera entre nazis y aliados. En medio de la búsqueda se encuentra Tristan, un traficante de arte.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095553",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1163072",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044365",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este volumen reúne El profeta y El jardín del profeta, dos obras de prosa poética de Kahlil Gibran. A través de una voz reflexiva, exploran cuestiones de la vida y la experiencia humana.",
+    "confidence": "high"
+  },
+  {
+    "id": "1153795",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050143",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050188",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Elizabeth Gilbert relata el viaje que emprendió tras una crisis personal. Sus experiencias en Italia, India e Indonesia se entrelazan con una búsqueda de equilibrio y sentido.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050136",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En 1940, la joven Vivian Morris llega a Nueva York para vivir con su tía Peg, dueña de un teatro en Times Square. Allí descubre un mundo teatral que altera sus expectativas sobre la vida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1177273",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200933",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Elizabeth Gilbert recuerda su relación con Rayya Elias, a quien conoció en Nueva York en 2000. Su relato recorre una amistad que se transforma con el tiempo en una historia de amor.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023487",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Romane organiza talleres para ayudar a personas cuyo ego desmedido perjudica sus relaciones. La novela sigue sus esfuerzos por enfrentarse a este comportamiento y sus consecuencias.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1123185",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Basile, un inventor de imaginación singular, decide abrir una tienda poco convencional. Allí presenta creaciones destinadas a estimular la curiosidad y la creatividad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1074506",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089987",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Lulú y Nelson",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Cuando Lohita tiene que abandonar la India y los elefantes que tanto quiere, su abuela Lulú decide escribirle. Para consolarla, recuerda su propia juventud y los caminos inesperados de la vida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1186996",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086726",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Malcolm Gladwell examina cómo interpretamos las palabras y las intenciones de personas desconocidas. El libro cuestiona nuestra tendencia a dar por hecho que los demás dicen la verdad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1177345",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116056",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Hermanos Hidalgo",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "A través de mi ventana"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181762",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023437",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un joven marinero nicaragüense se embarca junto a otros compañeros latinoamericanos. Después de haber conocido la guerra, se enfrenta a una nueva experiencia marcada por la dureza y la incertidumbre.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1187038",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187036",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1169713",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166317",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1192496",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099069",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Lucky, una estrella de k-pop de diecisiete años, conoce a Jack, un joven paparazzi, en un hotel de lujo. Un encuentro inesperado los lleva a compartir una aventura lejos de sus rutinas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181750",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "En Londres, en 1812, las hermanas gemelas Augusta y Julia ayudan a mujeres que sufren abusos. Ambas se enfrentan a las restricciones que la sociedad impone a las mujeres solteras.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1057347",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Maggie crece en Quebec entre las expectativas de sus padres y sus sentimientos por Gabriel, un joven granjero. Su historia se entrelaza con la de una niña separada de su madre y criada en un orfanato.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023501",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una relación amorosa perturbada se convierte en el centro de un relato de tono surrealista. La percepción del tiempo y del espacio desempeña un papel esencial en la historia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1153821",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": {
+      "name": "La familia Cole",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "El médico",
+        "Chamán"
+      ],
+      "note": "Cada novela sigue a una generación distinta de la familia."
+    },
+    "synopsis": "La última entrega de la trilogía de la familia Cole sigue a una médica contemporánea en Massachusetts. Su historia se suma a la de una larga estirpe de profesionales de la medicina.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1170366",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1007379",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005624",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "612708",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 7,
+      "total": null,
+      "before": [
+        "Astérix el galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra"
+      ],
+      "note": "Las aventuras se pueden leer de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "612704",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 8,
+      "total": null,
+      "before": [
+        "Astérix el galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes"
+      ],
+      "note": "Las aventuras se pueden leer de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "612707",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 18,
+      "total": null,
+      "before": [
+        "Astérix el galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses"
+      ],
+      "note": "Las aventuras se pueden leer de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "612703",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 19,
+      "total": null,
+      "before": [
+        "Astérix el galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César"
+      ],
+      "note": "Las aventuras se pueden leer de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1099102",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089972",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123135",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "La autoridad de Amora, ahora reina de Visidia, se ve cuestionada en las islas de su reino. Para recuperar su magia, emprende una nueva búsqueda vinculada al pirata Bastian.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1184484",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Maple Hills",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada libro sigue a una pareja distinta del mismo entorno."
+    },
+    "synopsis": "Los equipos de patinaje artístico y hockey de Maple Hills deben compartir pista de entrenamiento. Anastasia, patinadora de élite, ve alterados sus planes por la nueva situación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1184428",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Maple Hills",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Romper el hielo",
+        "Saltan chispas"
+      ],
+      "note": "Cada libro sigue a una pareja distinta del mismo entorno."
+    },
+    "synopsis": "Henry Turner, capitán del equipo de hockey de Maple Hills, necesita esforzarse para salvar el curso. Una visita accidental a un club de lectura lo lleva a conocer a Halle Jacobs.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1184432",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Maple Hills",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Romper el hielo"
+      ],
+      "note": "Cada libro sigue a una pareja distinta del mismo entorno."
+    },
+    "synopsis": "Russ y Aurora se conocen en una fiesta de fin de curso y comparten una noche de pasión. Su encuentro deja abiertas preguntas sobre lo que ocurrirá después.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1130899",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "En 1926, Agatha Christie desaparece después de enterarse de que su marido quiere divorciarse para casarse con Nan O’Dea. Esta novela se inspira en la misteriosa ausencia de la escritora.",
+    "confidence": "medium"
+  },
+  {
+    "id": "871751",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1203483",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1030907",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "David Grann investiga los asesinatos de miembros de la nación osage en Oklahoma durante la década de 1920. La riqueza petrolera de sus tierras y las pesquisas federales forman parte de esta historia real.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190895",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En 1740, el navío británico Wager parte en una expedición y naufraga tras pasar el cabo de Hornos. David Grann reconstruye el viaje y las dificultades que afrontan los supervivientes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1011054",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190908",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1148599",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Durante la Segunda Guerra Mundial, el Capitán América y su joven compañero se enfrentan a una amenaza insólita. Un ejército de fantasmas formado por muertos de distintas guerras aparece en el campo de batalla.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1050155",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050373",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Colin Singleton es un joven superdotado que sueña con un gran descubrimiento y ha salido con diecinueve chicas llamadas Katherine. Tras su última ruptura, busca respuestas a sus desventuras amorosas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1003672",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Una vida oculta",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Nathan es hijo de una bruja blanca y un brujo negro, una unión prohibida. El Consejo de los brujos blancos vigila su vida y le impone numerosas restricciones.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095579",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1066900",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Robert Greene examina las vidas y los métodos de figuras destacadas para reflexionar sobre el desarrollo de la maestría. Propone ideas para cultivar las capacidades propias y avanzar hacia objetivos personales.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1070395",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099086",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "La arqueóloga Ruth Galloway investiga junto al inspector Harry Nelson el hallazgo de un esqueleto infantil bajo un edificio victoriano en Norwich. El descubrimiento plantea preguntas sobre la desaparición de dos niños.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023538",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044808",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Mark, Todd y Zola descubren que su facultad de derecho está vinculada a un negocio abusivo de préstamos estudiantiles. Abrumados por sus deudas, deben decidir cómo enfrentarse a la situación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103087",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Jake Brigance",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Tiempo de matar",
+        "La herencia"
+      ],
+      "note": "Cada caso judicial puede leerse de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128279",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Samuel Sooleymon, un joven sudanés de diecisiete años, viaja a Estados Unidos para participar en un torneo de baloncesto. Sueña con aprovechar la oportunidad para ayudar a su familia, que sigue en peligro.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1136382",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Lacy Stoltz",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El soborno"
+      ],
+      "note": "Cada caso puede leerse de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1158006",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1194652",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1203484",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177300",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Mitch McDeere",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Un joven abogado se incorpora a un prestigioso bufete y descubre que su nuevo empleo oculta vínculos con el crimen organizado. La firma utiliza sus conocimientos jurídicos para encubrir operaciones de la mafia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1089961",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Camino Island",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Los libros comparten personajes y escenario."
+    },
+    "synopsis": "Unos manuscritos originales de Fitzgerald son robados de la Universidad de Princeton. Bruce Cable, librero especializado en libros de colección, podría estar relacionado con el caso.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1089962",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Camino Island",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Camino Island: el caso Fitzgerald"
+      ],
+      "note": "Los libros comparten personajes y escenario."
+    },
+    "synopsis": "El huracán Leo golpea la isla de Camino y entre sus víctimas está el escritor de novelas de suspense Nelson Kerr. El librero Bruce Cable sospecha que hay algo más detrás de su muerte.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1177308",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "Camino Island",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Camino Island: el caso Fitzgerald",
+        "Camino Winds: el manuscrito"
+      ],
+      "note": "Los libros comparten personajes y escenario."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116036",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "social"
+    ],
+    "saga": {
+      "name": "Jake Brigance",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada caso judicial puede leerse de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1169324",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En el invierno de 1610, una joven sirvienta huye de un asentamiento colonial de Virginia asolado por el hambre y la enfermedad. Sola en la naturaleza, lucha por sobrevivir.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1024604",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089979",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una historiadora y un marinero bretón mantienen una relación apasionada e intermitente durante treinta años. Ambos están casados con otras personas y sus encuentros desafían las convenciones de sus vidas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1088135",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Michael Gruenbaum recuerda su infancia en Praga y la ocupación alemana de Checoslovaquia. Esta biografía novelada relata su experiencia de la persecución de los judíos durante la Segunda Guerra Mundial.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110670",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  }
+]

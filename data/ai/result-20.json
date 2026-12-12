@@ -1,0 +1,1678 @@
+[
+  {
+    "id": "1047657",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1047688",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1096612",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1163049",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1047646",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una niña acompaña a su padre en sus viajes como vendedor ambulante de herramientas por Chile. Desde su mirada descubre un mundo de adultos y sueños precarios.",
+    "confidence": "high"
+  },
+  {
+    "id": "1011390",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Tras la muerte por ahogamiento de su madre, una mujer napolitana se adentra en sus recuerdos y fantasías. Su búsqueda explora la ambivalencia de los vínculos familiares.",
+    "confidence": "high"
+  },
+  {
+    "id": "1069098",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Giovanna empieza a cuestionar la imagen que tiene de sí misma mientras deja atrás la infancia. Su búsqueda de identidad la enfrenta al mundo contradictorio de los adultos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1016300",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": {
+      "name": "Dos amigas",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "La amiga estupenda"
+      ],
+      "note": null
+    },
+    "synopsis": "En el Nápoles de los años sesenta, Lila trabaja en el negocio de la familia de su marido mientras Elena continúa sus estudios. Sus caminos siguen unidos por una amistad compleja.",
+    "confidence": "high"
+  },
+  {
+    "id": "1016302",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": {
+      "name": "Dos amigas",
+      "pos": 4,
+      "total": 4,
+      "before": [
+        "La amiga estupenda",
+        "Un mal nombre",
+        "Las deudas del cuerpo"
+      ],
+      "note": null
+    },
+    "synopsis": "Elena se entrega a su relación con Nino mientras descuida su carrera y la educación de sus hijas. En Nápoles, Lila intenta reencontrarse con ella.",
+    "confidence": "high"
+  },
+  {
+    "id": "1016301",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": {
+      "name": "Dos amigas",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "La amiga estupenda",
+        "Un mal nombre"
+      ],
+      "note": null
+    },
+    "synopsis": "A finales de los años sesenta, Elena acaba sus estudios en Pisa, en una Italia marcada por protestas y movimientos feministas. Su vínculo con Lila sigue acompañándola.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050484",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170065",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023472",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084202",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153813",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1055707",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 38,
+      "total": null,
+      "before": [
+        "Astérix el galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega",
+        "El regalo del César",
+        "La gran travesía",
+        "Obélix y compañía",
+        "Astérix en Bélgica",
+        "La gran zanja",
+        "La odisea de Astérix",
+        "El hijo de Astérix",
+        "Astérix en la India",
+        "La rosa y la espada",
+        "El mal trago de Obélix",
+        "Astérix y Latraviata",
+        "Astérix y lo nunca visto",
+        "¡El cielo se nos cae encima!",
+        "El aniversario de Astérix y Obélix: El libro de oro",
+        "Astérix y los pictos",
+        "El papiro del César",
+        "Astérix en Italia"
+      ],
+      "note": "Las aventuras pueden leerse de forma independiente."
+    },
+    "synopsis": "Perseguida por los romanos tras la rendición de su padre Vercingétorix, la joven Adrenalina queda al cuidado de Astérix y Obélix. Los irreductibles galos deberán protegerla.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181716",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 36,
+      "total": null,
+      "before": [
+        "Astérix el galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega",
+        "El regalo del César",
+        "La gran travesía",
+        "Obélix y compañía",
+        "Astérix en Bélgica",
+        "La gran zanja",
+        "La odisea de Astérix",
+        "El hijo de Astérix",
+        "Astérix en la India",
+        "La rosa y la espada",
+        "El mal trago de Obélix",
+        "Astérix y Latraviata",
+        "Astérix y lo nunca visto",
+        "¡El cielo se nos cae encima!",
+        "El aniversario de Astérix y Obélix: El libro de oro",
+        "Astérix y los pictos"
+      ],
+      "note": "Las aventuras pueden leerse de forma independiente."
+    },
+    "synopsis": "Julio César publica sus memorias, pero omite el capítulo dedicado a sus reveses frente a una aldea gala irreductible. Su consejero ha tenido mucho que ver con esa decisión.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184453",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Karen Reyes, una niña fascinada por los monstruos, investiga la muerte de una vecina en el Chicago de los años sesenta. Su diario ilustrado recoge sus pesquisas y la vida que la rodea.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170066",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1069112",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166390",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1069088",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Erizo y Cobaya son dos grandes amigos que crecen a través de sus juegos, descubrimientos y diferencias. En esta aventura comparten una pijamada.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1054155",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Erizo y Cobaya son dos grandes amigos que crecen a través de sus juegos, descubrimientos y diferencias. En esta historia, una bicicleta forma parte de sus aventuras.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1191208",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Cuando se acerca la Navidad, una macabra serie de paquetes postales siembra el terror en Suiza. La inspectora Ana Bertomeu se encarga de la investigación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1057346",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084045",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1169993",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1011152",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Anna Fox vive recluida en su casa de Nueva York y observa a sus vecinos desde la ventana. Un día cree presenciar algo inquietante y comienza a dudar de lo que ha visto.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166320",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "El escritor de novela negra Sebastian Trapp invita a Nicky Hunter a su casa de San Francisco para ayudarlo a escribir su biografía. A medida que trabaja en ella, Nicky empieza a hacerse preguntas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023530",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1158007",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074612",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En el verano de 1922, Nick Carraway se instala en Long Island para iniciar una carrera en la bolsa. Allí conoce a su enigmático y adinerado vecino, Jay Gatsby.",
+    "confidence": "high"
+  },
+  {
+    "id": "1123167",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En la Costa Azul de entreguerras, un psiquiatra y su esposa llevan una vida de riqueza y viajes. Tras la apariencia deslumbrante de la pareja se esconden tensiones.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184471",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Hush, hush",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "La vida de la estudiante Nora cambia cuando su profesor de biología la empareja con Patch para un trabajo. Su misterioso compañero le provoca tanto fascinación como inquietud.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184470",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Hush, hush",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "Hush, hush"
+      ],
+      "note": null
+    },
+    "synopsis": "Nora intenta recuperar la tranquilidad mientras su relación con Patch atraviesa momentos difíciles. Nuevas inquietudes complican su vida.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184465",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Hush, hush",
+      "pos": 4,
+      "total": 4,
+      "before": [
+        "Hush, hush",
+        "Crescendo",
+        "Silencio"
+      ],
+      "note": null
+    },
+    "synopsis": "Nora se encuentra al frente de los nefilim, que esperan que reúna un ejército. Mientras aumenta la tensión, deberá decidir cómo afrontar el conflicto.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110689",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Emma Bovary sueña con una vida apasionada y novelesca. Su matrimonio y la monotonía de la provincia normanda están lejos de satisfacerla.",
+    "confidence": "high"
+  },
+  {
+    "id": "1187012",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Hannah Swensen",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Hannah Swensen regresa a su ciudad natal y abre una tienda de galletas. Cuando encuentran asesinado a su repartidor detrás del local, se ve implicada en el misterio.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181766",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Hannah Swensen",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Unas galletas de muerte"
+      ],
+      "note": null
+    },
+    "synopsis": "Hannah participa en un concurso de repostería de su ciudad. La competición se vuelve una investigación cuando aparece muerto uno de los jueces.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1031005",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Susan Burke vive con su familia en Carterhook Manor, una antigua casa marcada por un drama. Cuando atraviesa una situación inquietante, recurre a una mujer que afirma tener facultades especiales.",
+    "confidence": "high"
+  },
+  {
+    "id": "1016311",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Una joven periodista regresa a su pueblo para investigar la desaparición de una niña. Allí debe afrontar recuerdos dolorosos de su propio pasado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1034707",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Amy desaparece el día de su aniversario de boda y su marido Nick queda en el centro de la investigación. A medida que se examina su matrimonio, surgen secretos y versiones enfrentadas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074578",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Sonic the Hedgehog",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Tras enfrentarse al Dr. Eggman, Sonic y sus amigos creen que solo quedan algunos robots por derrotar. Pero el erizo sospecha que la amenaza puede no haber terminado.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095521",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Sonic the Hedgehog",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "¡Consecuencias!"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144580",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Jess llega a París para visitar a su hermano, pero él ha desaparecido. Mientras pregunta a los vecinos del edificio, descubre que todos parecen guardar secretos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1034694",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "Kingsbridge",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Los pilares de la Tierra"
+      ],
+      "note": null
+    },
+    "synopsis": "En la Inglaterra del siglo XIV, cuatro niños presencian una persecución mortal. Sus destinos permanecerán entrelazados a lo largo de los años.",
+    "confidence": "high"
+  },
+  {
+    "id": "1022355",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "Kingsbridge",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En la Inglaterra del siglo XII, la construcción de una catedral reúne a personas de distintos orígenes. Sus vidas se entrecruzan en medio de ambiciones, conflictos y luchas de poder.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074590",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "Kingsbridge",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Los pilares de la Tierra",
+        "Un mundo sin fin",
+        "Una columna de fuego"
+      ],
+      "note": "Es una precuela publicada después de las tres primeras novelas."
+    },
+    "synopsis": "En el año 997, Inglaterra se enfrenta a ataques galeses y vikingos. Los destinos del constructor de barcos Edgar y de la noble normanda Ragna se entrecruzan con los de otros habitantes del reino.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103079",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Entre ataques terroristas y tráfico de drogas, el mundo se enfrenta a la amenaza de una nueva guerra. La presidenta estadounidense Pauline Green intenta recurrir a la diplomacia ante una crisis creciente.",
+    "confidence": "high"
+  },
+  {
+    "id": "1177889",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En plena Segunda Guerra Mundial, los bombarderos británicos sufren pérdidas inexplicables durante sus incursiones sobre Alemania. Un joven estudiante danés se ve envuelto en una peligrosa historia de espionaje.",
+    "confidence": "high"
+  },
+  {
+    "id": "1200919",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "El cantero Seft viaja a una feria del solsticio para comerciar y reencontrarse con Neen, de quien está enamorado. La hermana de ella, Joia, es una sacerdotisa visionaria.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1169992",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Ken Follett reconstruye un incidente político real ocurrido en Teherán en 1978. El relato documenta los acontecimientos con el ritmo de una narración de aventuras.",
+    "confidence": "high"
+  },
+  {
+    "id": "1153789",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "Kingsbridge",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "Los pilares de la Tierra",
+        "Un mundo sin fin",
+        "Una columna de fuego",
+        "Las tinieblas y el alba"
+      ],
+      "note": null
+    },
+    "synopsis": "A finales del siglo XVIII, la llegada de nuevas máquinas de tejer transforma el trabajo en las fábricas textiles de Kingsbridge. Sal, Spade, Kit y otras personas afrontan las tensiones de una época de cambios.",
+    "confidence": "high"
+  },
+  {
+    "id": "1177338",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1030933",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Scout y su hermano Jem crecen en la Alabama de los años treinta. Su padre, el abogado Atticus Finch, defiende a un hombre negro en un juicio marcado por el racismo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128323",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las crónicas de la Bruja Negra",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128286",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las crónicas de la Bruja Negra",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La Bruja Negra"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128294",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las crónicas de la Bruja Negra",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "La Bruja Negra",
+        "La flor de hierro"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057359",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1030989",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1085465",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153807",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Perséphone Fraser recuerda seis veranos que marcaron su primer amor y una decisión que cambió su vida. Un reencuentro le ofrece la posibilidad de una segunda oportunidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181719",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Dos desconocidos pasan juntos un día y se hacen una promesa que solo uno de ellos cumple. Años después, Fern Brookbanks se encuentra lejos de la vida que había imaginado.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1194658",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1203482",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Cuando su abuela sufre una caída, Alice Everly, fotógrafa agotada por el trabajo, hace una pausa en su vida. Juntas viajan a Barry’s Bay, junto a un lago de Ontario.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1169315",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190916",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095531",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181789",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1083978",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1174003",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Amor en el campus",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1173977",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Amor en el campus",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Amor para novatos"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1174054",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Amor en el campus",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Amor para novatos",
+        "Aprobado en amor"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1016108",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Anne Frank narra en su diario la vida cotidiana de su familia mientras permanece escondida durante la ocupación nazi de los Países Bajos. Sus apuntes recogen sus inquietudes, esperanzas y relaciones con quienes la acompañan.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084210",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Viktor Frankl relata su experiencia en los campos de concentración durante la Segunda Guerra Mundial. A partir de ella reflexiona sobre la importancia de encontrar sentido a la vida.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103160",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Russ Hildebrandt es pastor y vive con su familia en un suburbio de Chicago. Mientras atraviesa dificultades matrimoniales, también surgen conflictos en su asociación juvenil Crossroads.",
+    "confidence": "high"
+  },
+  {
+    "id": "1016304",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166370",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El papa Francisco presenta su visión de la felicidad en quince etapas hacia la alegría. El libro incluye extractos de autores como Borges, Dante y Tolkien.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1184426",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En su autobiografía, el papa Francisco repasa su vida y comparte reflexiones sobre el mundo. Aborda asuntos como las guerras, la crisis climática, las migraciones y la desigualdad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1169986",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "En vísperas de la Segunda Guerra Mundial, el arquitecto judío austríaco Max y la artista alemana Bettina se enamoran. Su historia queda amenazada por el ascenso del nazismo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1166410",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Enrique VIII se casa con Catalina Parr, una viuda de 31 años. Convertida en reina de Inglaterra, Catalina no olvida el destino de las anteriores esposas del monarca.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1035881",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un inspector de Dublín recuerda cómo cambió su vida veintidós años atrás, cuando su primer amor no acudió a una cita. Una aparición inesperada lo lleva a mirar de nuevo aquel pasado.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1130791",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un narrador cuya memoria se desvanece conserva un recuerdo obsesivo: el de Martín Mantra. Se hicieron hermanos de sangre a los nueve años tras un juego peligroso.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1166304",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023447",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086777",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054200",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Distintas voces y personajes retratan la vida y los contrastes sociales de Ciudad de México. La novela explora las huellas de la historia en una sociedad en transformación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1033911",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Carlos Fuentes recorre la historia de España y de la América hispánica y el encuentro entre ambas culturas. El ensayo relaciona acontecimientos históricos con arte, mitología y cultura.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1173983",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762436",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "212714",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Uno de los relatos de El naranjo aborda la conquista y sus huellas desde la perspectiva de los hijos del conquistador. Forma parte de una obra que reflexiona sobre los ciclos del tiempo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "704087",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Jerónimo de Aguilar, un español llegado al Nuevo Mundo, cuenta sus recuerdos desde más allá de la muerte. Su relato evoca su vida entre los indígenas y el encuentro de dos mundos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095527",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110687",
+    "category": "novela",
+    "subgenres": [
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238673",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "778058",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Carlos Fuentes recorre la historia de España y de la América hispánica y el encuentro entre ambas culturas. El ensayo relaciona acontecimientos históricos con arte, mitología y cultura.",
+    "confidence": "high"
+  },
+  {
+    "id": "1148623",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170030",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023519",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Juliette toma el metro cada día y se sumerge en su libro. También observa con curiosidad a los demás lectores y encuentra en ellos un contraste con su rutina.",
+    "confidence": "medium"
+  },
+  {
+    "id": "945849",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Forastera",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Claire Randall viaja a Escocia tras la Segunda Guerra Mundial y es transportada al siglo XVIII. Allí debe adaptarse a una época peligrosa mientras conoce a Jamie Fraser.",
+    "confidence": "high"
+  },
+  {
+    "id": "1116063",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Forastera",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Claire Randall viaja a Escocia tras la Segunda Guerra Mundial y es transportada al siglo XVIII. Allí debe adaptarse a una época peligrosa mientras conoce a Jamie Fraser.",
+    "confidence": "high"
+  },
+  {
+    "id": "1123104",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Forastera",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Forastera"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1119039",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Forastera",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Forastera",
+        "Atrapada en el tiempo"
+      ],
+      "note": null
+    },
+    "synopsis": "Veinte años después de su último viaje a la Escocia del siglo XVIII, Claire vive en Estados Unidos. Aunque ha rehecho su vida, no ha olvidado a Jamie.",
+    "confidence": "high"
+  },
+  {
+    "id": "953183",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Forastera",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Forastera",
+        "Atrapada en el tiempo",
+        "Viajera"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1119064",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Forastera",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "Forastera",
+        "Atrapada en el tiempo",
+        "Viajera",
+        "Tambores de otoño"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "970796",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Forastera",
+      "pos": 7,
+      "total": null,
+      "before": [
+        "Forastera",
+        "Atrapada en el tiempo",
+        "Viajera",
+        "Tambores de otoño",
+        "La cruz ardiente",
+        "Viento y ceniza"
+      ],
+      "note": null
+    },
+    "synopsis": "La historia de Claire Fraser continúa en 1776, en una época de conflictos en Norteamérica. Parte de este episodio se sitúa en Quebec.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095574",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Forastera",
+      "pos": 7,
+      "total": null,
+      "before": [
+        "Forastera",
+        "Atrapada en el tiempo",
+        "Viajera",
+        "Tambores de otoño",
+        "La cruz ardiente",
+        "Viento y ceniza"
+      ],
+      "note": null
+    },
+    "synopsis": "La historia de Claire Fraser continúa en 1776, en una época de conflictos en Norteamérica. Parte de este episodio se sitúa en Quebec.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1119059",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Forastera",
+      "pos": 6,
+      "total": null,
+      "before": [
+        "Forastera",
+        "Atrapada en el tiempo",
+        "Viajera",
+        "Tambores de otoño",
+        "La cruz ardiente"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283543",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1057392",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Cormoran Strike",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "El canto del cuco",
+        "El gusano de seda",
+        "El oficio del mal"
+      ],
+      "note": null
+    },
+    "synopsis": "Billy, un joven perturbado, pide a Cormoran Strike que investigue un crimen que cree haber presenciado de niño. El detective sigue una pista que lo conduce a distintos rincones de Londres.",
+    "confidence": "high"
+  },
+  {
+    "id": "1091468",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Cormoran Strike",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El canto del cuco",
+        "El gusano de seda"
+      ],
+      "note": null
+    },
+    "synopsis": "Robin Ellacott, ayudante de Cormoran Strike, recibe un paquete con la pierna amputada de una mujer. El detective sospecha de varias personas de su pasado y ambos comienzan a investigar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1119055",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140542",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una familia sudafricana se enfrenta a las consecuencias de una promesa hecha a la mujer que ha trabajado para ella durante años. Su historia se desarrolla a lo largo de décadas de cambio en el país.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166302",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Max Miau",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166396",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Max Miau",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El superhéroe gatuno"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1119037",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034706",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1035209",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034677",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Guardianes de la Ciudadela",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "El bestiario de Axlin"
+      ],
+      "note": null
+    },
+    "synopsis": "Axlin trabaja en la biblioteca de la Ciudadela y continúa investigando a los monstruos, mientras Xein protege la ciudad. La creciente presencia de estas criaturas amenaza su seguridad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023408",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Guardianes de la Ciudadela",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Axlin vive en un mundo amenazado por monstruos y decide reunir información sobre ellos. Su búsqueda la lleva más allá de su aldea.",
+    "confidence": "high"
+  },
+  {
+    "id": "1076749",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Memorias de Idhún",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Al regresar de la escuela, Jack descubre que su familia ha sido atacada y que los asesinos siguen allí. Dos desconocidos acuden en su ayuda y lo arrastran a un conflicto que supera su mundo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1083962",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Memorias de Idhún",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La Resistencia"
+      ],
+      "note": null
+    },
+    "synopsis": "Los miembros de la Resistencia llegan a Idhún, donde Ashran conoce la presencia de Jack y Victoria. El enfrentamiento con el nigromante continúa en un mundo amenazado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1066890",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En los llanos venezolanos se enfrentan doña Bárbara y Santos Luzardo, dos figuras de carácter opuesto. La novela retrata un mundo de haciendas, jinetes y ganado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1123109",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Las integrantes de un club de niñeras viven las alegrías y dificultades de la adolescencia. En esta adaptación gráfica, Stacey ocupa el centro de una nueva aventura.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1144616",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Las integrantes de un club de niñeras comparten sus experiencias y problemas adolescentes. Esta adaptación gráfica sigue una nueva aventura de Mary Anne y sus amigas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103142",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1070393",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": {
+      "name": "Carlos Lombardi",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Tiempo de siega"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050204",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": {
+      "name": "Carlos Lombardi",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099138",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1123115",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  }
+]

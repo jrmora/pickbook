@@ -1,0 +1,1473 @@
+[
+  {
+    "id": "1064633",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Jim Sams, una cucaracha, despierta convertido en primer ministro británico. Desde el poder impulsa el reversalismo, un proyecto que pretende invertir la circulación del dinero.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190875",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1186972",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1186973",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1197583",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Los recién casados Tricia y Ethan visitan la mansión aislada de una psiquiatra desaparecida cuatro años antes. Una tormenta de nieve los deja atrapados en la casa.",
+    "confidence": "high"
+  },
+  {
+    "id": "1200937",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Eve enseña matemáticas y vive con su marido, Nate. En el instituto donde trabaja persisten las consecuencias de un escándalo relacionado con un profesor.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207497",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Sydney, una neoyorquina soltera, ha tenido una serie de citas desastrosas. Cuando conoce a un médico atractivo y encantador, cree haber encontrado al hombre ideal.",
+    "confidence": "high"
+  },
+  {
+    "id": "1215180",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1197584",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "La empleada",
+      "pos": 2.5,
+      "total": null,
+      "before": [
+        "La empleada",
+        "El secreto de la empleada"
+      ],
+      "note": "Novela corta situada entre el segundo y el tercer libro."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153820",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "La empleada",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Tras diez años en prisión, Millie consigue trabajo como empleada doméstica de los Winchester, una familia adinerada de Nueva York. Pronto descubre que trabajar en esa casa no será tan sencillo como esperaba.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181703",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "La empleada",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La empleada"
+      ],
+      "note": null
+    },
+    "synopsis": "Millie trabaja para la familia Garrick mientras intenta proteger los secretos de su propio pasado. Al mismo tiempo, se preocupa por la señora Garrick, que parece sufrir malos tratos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181702",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "La empleada",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "La empleada",
+        "El secreto de la empleada",
+        "La boda de la empleada"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084133",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "La desaparición de Rebecca, una niña de trece años, sacude un pueblo inglés. A lo largo de trece años, la vida de sus habitantes continúa bajo la sombra de la búsqueda.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023425",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Maravilloso desastre",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Maravilloso desastre"
+      ],
+      "note": "Recuenta la historia del primer libro desde la perspectiva de Travis."
+    },
+    "synopsis": "Travis Maddox conoce a Abby en el ambiente de las peleas clandestinas. Su encuentro pone en cuestión las ideas que él tiene sobre la vida y el amor.",
+    "confidence": "high"
+  },
+  {
+    "id": "1153784",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190911",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190872",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190910",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050415",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086739",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Alguien está mintiendo",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Alguien está mintiendo"
+      ],
+      "note": null
+    },
+    "synopsis": "En el instituto Bayview, los rumores pueden sacar a la luz los secretos más vergonzosos de sus alumnos. Nadie parece estar a salvo de sus consecuencias.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103337",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Alguien está mintiendo",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Cinco estudiantes coinciden en un castigo escolar: Bronwyn, Addy, Nate, Cooper y Simon. Cuando Simon muere, los demás quedan en el centro de la investigación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1136339",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1163022",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Alguien está mintiendo",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Alguien está mintiendo",
+        "Alguien es el siguiente"
+      ],
+      "note": null
+    },
+    "synopsis": "En Bayview, los estudiantes temen que sus secretos más vergonzosos salgan a la luz. Los rumores vuelven a ponerlos en peligro.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1166387",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En plena crisis económica de los años treinta, el periodista Ellis Reed fotografía a dos niños ante un cartel que anuncia que están a la venta. La publicación de la imagen cambia el rumbo de su historia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170059",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En su nuevo instituto de Alabama, Chloe Green aspira a ser la mejor alumna de su promoción. Su principal rival es Shara Wheeler, la brillante hija del director.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181803",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Cuatro años después de romper, Theo y Kit coinciden por casualidad en un viaje gastronómico por Europa. Durante tres semanas deberán convivir con la tensión que persiste entre ellos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044390",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En 1990, Afsana viaja en el Transiberiano con su familia, que ha huido de Afganistán. Durante el trayecto recuerda su infancia en Kabul y los años de exilio, mientras imagina el futuro.",
+    "confidence": "high"
+  },
+  {
+    "id": "998024",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177335",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Vampire Academy",
+      "pos": 1,
+      "total": 6,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Rose Hathaway, una dhampir de diecisiete años, tiene la misión de proteger a su mejor amiga, la princesa moroí Lissa Dragomir. Después de dos años de huida, ambas son descubiertas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1177280",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Vampire Academy",
+      "pos": 2,
+      "total": 6,
+      "before": [
+        "Vampire Academy"
+      ],
+      "note": null
+    },
+    "synopsis": "Rose viaja con su mentor Dimitri para presentarse a una prueba de calificación. Al llegar, encuentran los restos de un ataque contra una familia de moroís.",
+    "confidence": "high"
+  },
+  {
+    "id": "1177281",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Vampire Academy",
+      "pos": 3,
+      "total": 6,
+      "before": [
+        "Vampire Academy",
+        "Sangre fría"
+      ],
+      "note": null
+    },
+    "synopsis": "La experiencia de Rose con los strigoi ha dejado huellas profundas. Mientras intenta seguir adelante en la academia, debe afrontar los cambios que esa experiencia ha provocado en ella.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103159",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1146556",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El periodista Tom llega a una estación científica y explora la Antártida. Sus encuentros con investigadores acercan al lector al continente y a su estudio.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1203478",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tras ser expulsada de su instituto, Miércoles Addams debe continuar sus estudios en la Academia Nevermore. Allí conoce a otros jóvenes marginados, incluida su compañera de habitación, Enid.",
+    "confidence": "high"
+  },
+  {
+    "id": "1173993",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En México, Polo trabaja como jardinero en un complejo residencial para ricos. Allí pasa las noches bebiendo y fumando con Franco, un adolescente que vive con sus abuelos en el lugar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1173971",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "policiaca",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un grupo de niños encuentra un cadáver en un canal junto al pueblo mexicano de La Matosa. El hallazgo de la mujer conocida como la Bruja abre una historia atravesada por la violencia y los conflictos de la comunidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1153787",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095561",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "El joven Ismael se embarca en el ballenero Pequod. Allí conoce a un capitán cuya obsesión por una ballena blanca marcará la travesía.",
+    "confidence": "high"
+  },
+  {
+    "id": "283408",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034442",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "humor",
+      "literaria"
+    ],
+    "saga": {
+      "name": "Las tres leyes del movimiento",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En la Barcelona de 1968, el joven periodista Rufo Batalla cubre la boda de un príncipe exiliado. El encuentro le lleva a interesarse por la historia del príncipe en una época de cambios para España.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023432",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110678",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1186278",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido por el impresionismo, movimiento pictórico nacido en Francia durante la segunda mitad del siglo XIX. Presenta obras representativas y artistas como Renoir, Monet, Manet y Degas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1089989",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "240355",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1050181",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una joven investigadora en astrofísica estudia los agujeros negros mientras trabaja en su tesis. Tras pedir una baja médica para ganar tiempo, empieza a experimentar síntomas reales.",
+    "confidence": "high"
+  },
+  {
+    "id": "1174023",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095538",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144619",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Nora, una maestra de Boston, vive sola y lleva una existencia austera. La llegada de la artista Sirena y su familia al piso de abajo altera su rutina.",
+    "confidence": "high"
+  },
+  {
+    "id": "1167756",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044285",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050131",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1136383",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207500",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1024588",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Alex, apodada la Química, trabaja para una agencia secreta estadounidense y sabe cómo hacer hablar a los criminales. Cuando la organización decide eliminarla porque sabe demasiado, su supervivencia queda en peligro.",
+    "confidence": "high"
+  },
+  {
+    "id": "1024597",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Crepúsculo",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Bella Swan deja Phoenix para vivir con su padre en la lluviosa localidad de Forks. Allí conoce a Edward Cullen y se siente atraída por el misterioso joven.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084203",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Crepúsculo",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": "Recuenta el primer libro desde la perspectiva de Edward."
+    },
+    "synopsis": "La historia de amor entre Bella Swan y Edward Cullen se cuenta desde la perspectiva de Edward. Su mirada ofrece una nueva versión de los acontecimientos que comienzan con su encuentro.",
+    "confidence": "high"
+  },
+  {
+    "id": "1057362",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Alicia Berenson permanece en silencio después de ser acusada de matar a su marido. Un psicoterapeuta intenta comprender qué ocurrió y conseguir que vuelva a hablar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170061",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "La antigua estrella de cine Lana Farrar invita a sus amigos más cercanos a una pequeña isla griega. Una tormenta y los secretos que afloran transforman la estancia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184624",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En una ciudad nevada y silenciosa, John y Helena caminan desde extremos opuestos para reencontrarse. Su travesía abre una historia sobre los vínculos entre ambos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140484",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "En Auschwitz, Mala Zimetbaum trabaja como intérprete y aprovecha su posición para ayudar a otros prisioneros. Allí conoce a Edward, en una historia inspirada en personas reales.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181755",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Los cazadores de antigüedades",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099068",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1136326",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1174028",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099098",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Patroclo conoce a Aquiles y entre ambos nace un vínculo que los acompaña hasta la guerra de Troya. La novela revisita la mitología griega desde la mirada de Patroclo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1173997",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Circe, hija del dios Helios, descubre su talento para la hechicería y los venenos. Exiliada en una isla, se cruza con figuras de la mitología griega, entre ellas Ulises.",
+    "confidence": "high"
+  },
+  {
+    "id": "1034689",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181744",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144608",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153780",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200962",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "724597",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1130827",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1130789",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128282",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1025423",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123154",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054194",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1083973",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1011053",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023525",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023471",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Un detective investiga un asesinato relacionado con dos ciudades que comparten un mismo espacio, pero cuyos habitantes deben ignorarse mutuamente. La pesquisa lo obliga a enfrentarse a las extrañas reglas que las separan.",
+    "confidence": "high"
+  },
+  {
+    "id": "1091498",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1194675",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En Kioto aparece misteriosamente un café bajo la luz de la luna. Lo regentan gatos expertos en astrología que reciben a visitantes humanos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074605",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Inspectora Elena Blanco",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La novia gitana"
+      ],
+      "note": null
+    },
+    "synopsis": "La inspectora Elena Blanco lleva meses tras la pista de la Red Púrpura, dedicada a difundir vídeos de asesinatos en la internet clandestina. La investigación tiene además una importancia personal para ella.",
+    "confidence": "high"
+  },
+  {
+    "id": "1076777",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Inspectora Elena Blanco",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "La novia gitana",
+        "La red púrpura"
+      ],
+      "note": null
+    },
+    "synopsis": "La inspectora Olmo desaparece en circunstancias misteriosas tras celebrar el Año Nuevo chino. Cuando despierta, se encuentra rodeada por tres hombres.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190891",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Inspectora Elena Blanco",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Una joven gitana desaparece después de su despedida de soltera y su cuerpo aparece dos días más tarde. La investigación descubre que su hermana murió años antes en circunstancias similares.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190890",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Inspectora Elena Blanco",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La novia gitana"
+      ],
+      "note": null
+    },
+    "synopsis": "La inspectora Elena Blanco lleva meses tras la pista de la Red Púrpura, dedicada a difundir vídeos de asesinatos en la internet clandestina. La investigación tiene además una importancia personal para ella.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190889",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Inspectora Elena Blanco",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "La novia gitana",
+        "La red púrpura"
+      ],
+      "note": null
+    },
+    "synopsis": "La inspectora Olmo desaparece en circunstancias misteriosas tras celebrar el Año Nuevo chino. Cuando despierta, se encuentra rodeada por tres hombres.",
+    "confidence": "high"
+  },
+  {
+    "id": "1158012",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Sergio del Molino relata la enfermedad de su hijo pequeño y la experiencia de su familia. Una reflexión íntima sobre la paternidad y el duelo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1076774",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1013132",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074591",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1197606",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200938",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181802",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044400",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Aunque la investigación concluyó que Rosa se suicidó, su novio Jar se niega a aceptarlo. Cinco años después intenta averiguar qué sucedió aquella noche en el muelle.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084267",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Una mujer llega a casa de Tony y Laura convencida de que es su hogar, pero solo recuerda la dirección. La pareja decide acogerla y la llama Jemma mientras busca ayuda médica.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084266",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166356",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "906144",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1023539",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054209",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123176",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110629",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166321",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034708",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034690",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1197601",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "En la Francia medieval, una joven se pone la armadura de un guerrero para escapar de la violencia que la amenaza. Su disfraz da comienzo a una aventura caballeresca.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044405",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084227",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084228",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116062",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181720",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166352",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103135",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1173965",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1131949",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Ana de Tejas Verdes",
+      "pos": 1,
+      "total": 8,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Los hermanos Cuthbert esperan adoptar a un niño que les ayude en su granja, pero por error reciben a Ana Shirley. La imaginativa huérfana transforma la vida de Tejas Verdes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140485",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Ana de Tejas Verdes",
+      "pos": 2,
+      "total": 8,
+      "before": [
+        "Ana de Tejas Verdes"
+      ],
+      "note": null
+    },
+    "synopsis": "Ana Shirley empieza a trabajar como maestra en Avonlea. Sus inquietudes y su imaginación siguen acompañándola en esta nueva etapa.",
+    "confidence": "high"
+  },
+  {
+    "id": "1115976",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Ana de las Tejas Verdes (edición por entregas)",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Esta edición divide las novelas originales en varias entregas."
+    },
+    "synopsis": "Marilla y Matthew Cuthbert quieren adoptar a un niño que los ayude en la granja familiar. Un malentendido los lleva a recibir en cambio a una niña huérfana.",
+    "confidence": "high"
+  },
+  {
+    "id": "1116026",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Ana de las Tejas Verdes (edición por entregas)",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La llegada"
+      ],
+      "note": "Esta edición divide las novelas originales en varias entregas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128318",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Ana de las Tejas Verdes (edición por entregas)",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "La llegada",
+        "Una amistad para siempre"
+      ],
+      "note": "Esta edición divide las novelas originales en varias entregas."
+    },
+    "synopsis": "Ana Shirley acaba de cumplir dieciséis años y comienza a trabajar como maestra. Su imaginación y su mirada vivaz siguen marcando sus días en Avonlea.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128363",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Ana de las Tejas Verdes (edición por entregas)",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "La llegada",
+        "Una amistad para siempre",
+        "La maestra de Avonlea"
+      ],
+      "note": "Esta edición divide las novelas originales en varias entregas."
+    },
+    "synopsis": "A los dieciséis años, Ana Shirley es maestra en Avonlea. Su curiosidad e imaginación acompañan sus experiencias en esta etapa.",
+    "confidence": "high"
+  },
+  {
+    "id": "1197597",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Ana de Tejas Verdes",
+      "pos": 5,
+      "total": 8,
+      "before": [
+        "Ana de Tejas Verdes",
+        "Ana de Avonlea",
+        "Ana de la isla",
+        "Ana de Álamos Ventosos"
+      ],
+      "note": null
+    },
+    "synopsis": "Ana Shirley y Gilbert Blythe se han casado y dejan Avonlea para instalarse en Glen St. Mary. Allí comienzan su vida en una pequeña casa junto a una comunidad de pescadores.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170102",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1198934",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El escritor y activista Carlos Moore repasa en estas memorias su vida y la discriminación racial en Cuba. Su relato también examina el legado de la revolución y de Fidel Castro.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099081",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En el barrio de Kensington, en Filadelfia, dos hermanas antes inseparables llevan vidas muy distintas. Mickey trabaja en la policía mientras los problemas de drogas golpean a su comunidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1200944",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084201",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta biografía sigue la trayectoria de Kamala Harris, desde su infancia en California hasta las elecciones presidenciales de 2020. También recorre su carrera como fiscal general del estado.",
+    "confidence": "high"
+  }
+]

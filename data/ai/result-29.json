@@ -1,0 +1,1688 @@
+[
+  {
+    "id": "1050156",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": {
+      "name": "El padrino",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El padrino"
+      ],
+      "note": "Novela vinculada a El padrino, centrada en Salvatore Giuliano."
+    },
+    "synopsis": "En la Sicilia de la posguerra, el bandido Salvatore Giuliano se convierte en una figura legendaria. Michael Corleone, hijo del célebre Padrino, también interviene en la historia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1013134",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "La teniente Agatha Crispies funda un club de lectura en la comisaría de New York, una pequeña localidad de Colorado, para combatir el aburrimiento de su destino disciplinario. Sus conocimientos literarios pronto resultan útiles en una investigación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110694",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1158004",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1158013",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1025570",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Negro, un perro veterano de las peleas clandestinas, vive en un barrio donde los animales forman su propia comunidad. La desaparición de dos amigos lo lleva a investigar entre los peligros de las calles.",
+    "confidence": "high"
+  },
+  {
+    "id": "1026860",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "historica"
+    ],
+    "saga": {
+      "name": "Falcó",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Falcó",
+        "Eva"
+      ],
+      "note": null
+    },
+    "synopsis": "En plena guerra civil española, el agente Lorenzo Falcó recibe una misión en París relacionada con el Guernica de Picasso. Entre espías y conspiraciones, tendrá que moverse en un ambiente lleno de enemigos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1091121",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un asesinato actual lleva a investigar una partida de ajedrez representada en una pintura flamenca de 1571. Las pistas del cuadro conectan un misterio antiguo con los peligros del presente.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1128249",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Un joven ingeniero de minas español presencia el estallido de la Revolución mexicana. El encuentro con sus protagonistas transforma su vida y su visión del mundo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181699",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123911",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Dos miembros de la Real Academia Española viajan al París del siglo XVIII para conseguir una edición de la Enciclopedia. Su misión los enfrenta a los obstáculos de una Europa en plena efervescencia intelectual.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128258",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Durante la invasión napoleónica de España, dos jóvenes húsares descubren la realidad de la guerra. La campaña pone a prueba sus expectativas de gloria.",
+    "confidence": "medium"
+  },
+  {
+    "id": "271258",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Poco antes de la batalla del Berézina, el batallón de infantería 326 intenta alcanzar las líneas rusas. Desde una colina, Napoleón observa la maniobra e interpreta mal sus intenciones.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1057293",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023541",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Beatrice Lockwood trabaja como dama de compañía mientras cumple una misión secreta y lleva una pistola escondida bajo sus faldas. El encuentro con Joshua Gage altera sus precauciones.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023454",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023556",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110698",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084117",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica",
+      "relatos"
+    ],
+    "saga": {
+      "name": "Bridgerton",
+      "pos": 9,
+      "total": 9,
+      "before": [
+        "El duque y yo",
+        "El vizconde que me amó",
+        "Te doy mi corazón",
+        "Seduciendo a Mr. Bridgerton",
+        "A Sir Phillip, con amor",
+        "El corazón de una Bridgerton",
+        "Por un beso",
+        "Buscando esposa"
+      ],
+      "note": "Recopilación complementaria de segundos epílogos y un relato; se lee después de las ocho novelas."
+    },
+    "synopsis": "La familia Bridgerton regresa en una colección de episodios posteriores a sus historias. Daphne, Eloise, Francesca y otros miembros de la familia afrontan nuevas situaciones en sus vidas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1084109",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Bridgerton",
+      "pos": 1,
+      "total": 8,
+      "before": [],
+      "note": "Cada novela se centra en un miembro de la familia."
+    },
+    "synopsis": "Daphne Bridgerton y el duque de Hastings fingen un cortejo para resolver sus respectivos problemas en la sociedad londinense. Su acuerdo se complica conforme crece su intimidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084110",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Bridgerton",
+      "pos": 2,
+      "total": 8,
+      "before": [
+        "El duque y yo"
+      ],
+      "note": "Cada novela se centra en un miembro de la familia."
+    },
+    "synopsis": "Anthony Bridgerton decide buscar una esposa por la que no sienta amor. En Londres pone sus ojos en Edwina Sheffield, la joven más solicitada de la temporada.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1084111",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Bridgerton",
+      "pos": 3,
+      "total": 8,
+      "before": [
+        "El duque y yo",
+        "El vizconde que me amó"
+      ],
+      "note": "Cada novela se centra en un miembro de la familia."
+    },
+    "synopsis": "Sophie Beckett conoce a Benedict Bridgerton en un baile de máscaras. Su encuentro abre la puerta a una historia de amor atravesada por las diferencias sociales.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084112",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Bridgerton",
+      "pos": 4,
+      "total": 8,
+      "before": [
+        "El duque y yo",
+        "El vizconde que me amó",
+        "Te doy mi corazón"
+      ],
+      "note": "Cada novela se centra en un miembro de la familia."
+    },
+    "synopsis": "Penelope Featherington lleva años enamorada de Colin Bridgerton, amigo de su familia. Cuando Colin vuelve a Londres, empieza a verla bajo una luz distinta.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084113",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Bridgerton",
+      "pos": 5,
+      "total": 8,
+      "before": [
+        "El duque y yo",
+        "El vizconde que me amó",
+        "Te doy mi corazón",
+        "Seduciendo a Mr. Bridgerton"
+      ],
+      "note": "Cada novela se centra en un miembro de la familia."
+    },
+    "synopsis": "Sir Phillip Crane solo conoce a Eloise Bridgerton por las encantadoras cartas que ella le ha enviado. Viudo y sabiendo que Eloise sigue soltera, decide invitarla a visitarlo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1084114",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Bridgerton",
+      "pos": 6,
+      "total": 8,
+      "before": [
+        "El duque y yo",
+        "El vizconde que me amó",
+        "Te doy mi corazón",
+        "Seduciendo a Mr. Bridgerton",
+        "A Sir Phillip, con amor"
+      ],
+      "note": "Cada novela se centra en un miembro de la familia."
+    },
+    "synopsis": "Michael Stirling ha pasado de conquista en conquista sin entregar su corazón. Todo cambia cuando se enamora de Francesca, una mujer a la que no debería cortejar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1084115",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Bridgerton",
+      "pos": 7,
+      "total": 8,
+      "before": [
+        "El duque y yo",
+        "El vizconde que me amó",
+        "Te doy mi corazón",
+        "Seduciendo a Mr. Bridgerton",
+        "A Sir Phillip, con amor",
+        "El corazón de una Bridgerton"
+      ],
+      "note": "Cada novela se centra en un miembro de la familia."
+    },
+    "synopsis": "La inteligente y franca Hyacinth Bridgerton desespera a su madre, que teme que se quede soltera. Sus cualidades no encajan fácilmente con lo que muchos hombres de su época esperan de una esposa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1084116",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Bridgerton",
+      "pos": 8,
+      "total": 8,
+      "before": [
+        "El duque y yo",
+        "El vizconde que me amó",
+        "Te doy mi corazón",
+        "Seduciendo a Mr. Bridgerton",
+        "A Sir Phillip, con amor",
+        "El corazón de una Bridgerton",
+        "Por un beso"
+      ],
+      "note": "Cada novela se centra en un miembro de la familia."
+    },
+    "synopsis": "Gregory Bridgerton es un romántico convencido de la existencia del amor verdadero. Cuando conoce a Hermione, cree experimentar un flechazo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103783",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Smythe-Smith",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Honoria Smythe-Smith vive con su madre desde que su hermano se marchó y desea casarse. Sus planes para encontrar marido se complican con la intervención de su amigo Marcus.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103133",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Smythe-Smith",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "Un romance adorable"
+      ],
+      "note": null
+    },
+    "synopsis": "Anne Wynter trabaja como institutriz de tres jóvenes aristócratas. Daniel Smythe-Smith queda fascinado al verla y busca la manera de acercarse a ella.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110635",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Smythe-Smith",
+      "pos": 4,
+      "total": 4,
+      "before": [
+        "Un romance adorable",
+        "Una noche inolvidable",
+        "La suma de todos los besos"
+      ],
+      "note": null
+    },
+    "synopsis": "Iris cree que acabará soltera porque nadie la corteja. Todo cambia cuando sir Richard se fija en ella durante una actuación del cuarteto Smythe-Smith y le propone matrimonio.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1144614",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "El 8 de septiembre de 1761, Carlota de Mecklemburgo-Strelitz y el rey se conocen en el palacio de St. James. Su boda está prevista para unas horas después.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099135",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Rokesby",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Sybilla Bridgerton siempre ha sido muy cercana a Edward y Andrew Rokesby. Sin embargo, es su hermano George quien acude en su ayuda cuando ella sufre un accidente.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099118",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Rokesby",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "Por culpa de Miss Bridgerton"
+      ],
+      "note": null
+    },
+    "synopsis": "Cecilia viaja a Estados Unidos para ayudar a su hermano Thomas, herido en la guerra. Al no encontrarlo, descubre que su mejor amigo, Edward Rokesby, está en coma.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103156",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Rokesby",
+      "pos": 4,
+      "total": 4,
+      "before": [
+        "Por culpa de Miss Bridgerton",
+        "Un marido inventado",
+        "Una dama a bordo"
+      ],
+      "note": null
+    },
+    "synopsis": "Georgiana Bridgerton no se opone al matrimonio, pero esperaba poder elegir a su marido. Su reputación peligra después de verse comprometida por un libertino.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110675",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta selección de tiras destaca la dimensión feminista y emancipadora de Mafalda. Con humor, la niña cuestiona las complejidades de la sociedad que la rodea.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110667",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153805",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153811",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1157971",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1157970",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177322",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187608",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184438",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184439",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184441",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187609",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177318",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177336",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1194662",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200936",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de tiras de Mafalda aborda la injusticia con humor y espíritu crítico. El álbum pertenece a una colección publicada con motivo del cincuentenario del personaje.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1201475",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de tiras de Mafalda explora las relaciones familiares con humor. El álbum forma parte de una colección publicada por el cincuentenario del personaje.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1115998",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034699",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1130807",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Estos relatos combinan realismo y elementos fantásticos mediante detalles inquietantes. La muerte, la naturaleza y las zonas oscuras de la experiencia humana atraviesan la colección.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1173966",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044333",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1056874",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido ilustrado descubre la historia y el legado colonial de Cuba. El libro visita lugares como Varadero, Cayo Coco y Trinidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1030494",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034676",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1121359",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El libro presenta 22 estudios de arquitectura repartidos por el mundo. Sus proyectos muestran distintas posiciones teóricas e innovaciones técnicas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181805",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166385",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1006454",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103137",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116051",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1016579",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller",
+      "social"
+    ],
+    "saga": {
+      "name": "Dolores Morales",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El cielo llora por mí"
+      ],
+      "note": "Cada investigación es independiente, pero la vida de Morales avanza."
+    },
+    "synopsis": "El inspector Morales, antiguo guerrillero, investiga la desaparición de una joven por encargo de su poderoso padrastro. Para encontrarla cuenta con la ayuda de Sofía, también exguerrillera.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1014241",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110651",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller",
+      "social"
+    ],
+    "saga": {
+      "name": "Dolores Morales",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El cielo llora por mí",
+        "Ya nadie llora por mí"
+      ],
+      "note": "Cada investigación es independiente, pero la vida de Morales avanza."
+    },
+    "synopsis": "En Managua, el inspector Morales investiga a un personaje conocido como el Enmascarado, autor de sorprendentes revelaciones en Twitter. Mientras el jefe de los servicios secretos lo busca, este se refugia en casa de un sacerdote.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140466",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166379",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1092610",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una presentación de la vida y la obra del pintor italiano Rafael. Recorre su trayectoria entre 1483 y 1520.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1146380",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "A bordo de una nave espacial, una serie de declaraciones de sus trabajadores humanos y humanoides revela tensiones en la tripulación. Unos objetos extraños despiertan preguntas sobre el trabajo, los sentimientos y la condición humana.",
+    "confidence": "high"
+  },
+  {
+    "id": "1158002",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Billie, Mary Alice, Helen y Natalie se retiran tras cuarenta años trabajando para una organización de asesinos de élite. La organización las invita a un crucero, sin que ellas sospechen lo que les espera.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1177284",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "A finales de los años cuarenta, Victoria Nash vive en Iola, Colorado, y se ocupa de los huertos de su familia. Es la última mujer de una casa marcada por un padre irascible, un hermano violento y un tío huraño.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1084067",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1130760",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Mis razones",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1158000",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Quererte",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086727",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En Filadelfia, Emira Tucker, una joven afroamericana que se pregunta qué hacer con su futuro, cuida de la hija de la influyente Alix Chamberlain. Un incidente con un vigilante pone de manifiesto tensiones de raza y clase.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1211596",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Game Changers",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Game Changer"
+      ],
+      "note": "Cada novela tiene protagonistas propios dentro del mismo universo."
+    },
+    "synopsis": "Shane Hollander, estrella del hockey y capitán de Montreal, ha construido su vida sobre el control y la disciplina. Su rivalidad con Ilya Rozanov, figura de Boston, encierra una atracción que ambos intentan mantener en secreto.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110709",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Emma cree haber perdido a su marido y, con el tiempo, vuelve a enamorarse. Cuando él reaparece, debe enfrentarse a una decisión que nunca imaginó.",
+    "confidence": "high"
+  },
+  {
+    "id": "1130792",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "La antigua campeona de tenis Carrie Soto decide volver a competir cuando su récord está en peligro. Para preparar su regreso cuenta con la ayuda de su padre y entrenador.",
+    "confidence": "high"
+  },
+  {
+    "id": "1197586",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1104003",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La tríada de Nyxia",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Emmett vive en Detroit con su madre enferma y su padre, que apenas consigue llegar a fin de mes. Una oportunidad ofrecida por la corporación Babel parece abrirle una salida a su difícil situación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1104004",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La tríada de Nyxia",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Nyxia"
+      ],
+      "note": null
+    },
+    "synopsis": "Emmett procede de un barrio de Detroit con pocas oportunidades y su familia atraviesa dificultades económicas. Vinculado a la corporación Babel, forma parte de una aventura que lo lleva lejos de casa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1066902",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La tríada de Nyxia",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Nyxia",
+        "Nyxia liberada"
+      ],
+      "note": null
+    },
+    "synopsis": "Emmett creció en Detroit, en una familia golpeada por la enfermedad y las dificultades económicas. Su relación con la corporación Babel lo ha llevado a una aventura interplanetaria.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1061677",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "aventura",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Publicada en 1554, esta obra es un referente de la novela picaresca. Las peripecias de Lázaro retratan con ironía la sociedad de su tiempo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1123166",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023401",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "policiaca",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103173",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1163064",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1031007",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166401",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023515",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1076747",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "fantasia",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Cometierra posee un don que le permite buscar a personas desaparecidas mediante la tierra. En un entorno marcado por la violencia contra las mujeres, sus vecinos recurren a ella en busca de respuestas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166372",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En el violento reino de Camavor, la general Kalista ve cómo su tío Viego accede al trono. Decidida a frenar la cadena de matanzas, se convierte en su confidente.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1170015",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Atletismo",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "Fantasma",
+        "Patina"
+      ],
+      "note": "Cada libro se centra en un integrante del equipo de atletismo."
+    },
+    "synopsis": "Sunny destaca en la carrera de 1600 metros, disciplina en la que su padre lo inició desde pequeño. Sin embargo, nunca le preguntó si quería correr: deseaba que cumpliera el sueño de su madre fallecida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1173942",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Atletismo",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": "Cada libro se centra en un integrante del equipo de atletismo."
+    },
+    "synopsis": "Castle Cranshaw, apodado Ghost, corre extraordinariamente rápido. Su habilidad nació de una noche terrible en la que él y su madre tuvieron que huir de su padre.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1148597",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Miles Morales se ha convertido en otro Spider-Man de Nueva York tras la picadura de una araña modificada genéticamente. Mientras aprende a ser héroe, cuenta con los consejos de su amigo Peter Parker.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1089980",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023559",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "terror",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Ramsés el maldito",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Una expedición descubre una momia egipcia vinculada al legendario Ramsés. El hallazgo da paso a una aventura sobrenatural entre el Egipto antiguo y la Inglaterra moderna.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023557",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Crónicas angélicas",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "La hora del ángel"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1211628",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1194664",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050154",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El hogar de Miss Peregrine para niños peculiares",
+      "pos": 4,
+      "total": 6,
+      "before": [
+        "El hogar de Miss Peregrine para niños peculiares",
+        "La ciudad desolada",
+        "La biblioteca de almas"
+      ],
+      "note": null
+    },
+    "synopsis": "Tras sobrevivir al derrumbe de un bucle temporal, los niños peculiares pueden llegar al presente sin temor a envejecer de golpe. Jacob y sus amigos se preparan para nuevas aventuras fuera de los refugios que conocían.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110716",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El hogar de Miss Peregrine para niños peculiares",
+      "pos": 5,
+      "total": 6,
+      "before": [
+        "El hogar de Miss Peregrine para niños peculiares",
+        "La ciudad desolada",
+        "La biblioteca de almas",
+        "El mapa de los días"
+      ],
+      "note": null
+    },
+    "synopsis": "Jacob y Noor apenas han escapado de un peligro cuando surge una nueva amenaza. Una oscura profecía relacionada con los siete los impulsa a actuar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1174943",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Las siete hermanas",
+      "pos": 5,
+      "total": 8,
+      "before": [
+        "Las siete hermanas: la historia de Maia",
+        "La hermana tormenta",
+        "La hermana sombra",
+        "La hermana perla"
+      ],
+      "note": null
+    },
+    "synopsis": "Tiggy busca pistas sobre sus orígenes mientras intenta encontrar su lugar en el mundo. Su investigación la conecta con una historia familiar que se extiende hasta España.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110701",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187028",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Esta novela temprana de Lucinda Riley se publicó originalmente bajo su seudónimo Lucinda Edmonds. Su hijo Harry Whittaker la revisó para rendir homenaje a la autora.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1174005",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Las siete hermanas",
+      "pos": 4,
+      "total": 8,
+      "before": [
+        "Las siete hermanas: la historia de Maia",
+        "La hermana tormenta",
+        "La hermana sombra"
+      ],
+      "note": null
+    },
+    "synopsis": "CeCe emprende un viaje para descubrir sus raíces después de la muerte de su padre adoptivo. Las pistas la llevan a Australia y a una historia familiar del pasado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1173984",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Las siete hermanas",
+      "pos": 1,
+      "total": 8,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Tras la muerte de su padre adoptivo, Maia recibe una pista sobre sus orígenes. Su búsqueda la lleva de Suiza a Brasil, donde descubre una historia familiar anterior a su nacimiento.",
+    "confidence": "high"
+  },
+  {
+    "id": "1174024",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Las siete hermanas",
+      "pos": 3,
+      "total": 8,
+      "before": [
+        "Las siete hermanas: la historia de Maia",
+        "La hermana tormenta"
+      ],
+      "note": null
+    },
+    "synopsis": "Star recibe una pista sobre su pasado tras la muerte de su padre adoptivo. Al seguirla, comienza a descubrir una historia que la conecta con Inglaterra.",
+    "confidence": "high"
+  },
+  {
+    "id": "1174037",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Las siete hermanas",
+      "pos": 2,
+      "total": 8,
+      "before": [
+        "Las siete hermanas: la historia de Maia"
+      ],
+      "note": null
+    },
+    "synopsis": "Ally recibe una pista sobre sus orígenes después de la muerte de su padre adoptivo. Su búsqueda la lleva a Noruega y a una historia relacionada con la música.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074589",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Las siete hermanas",
+      "pos": 6,
+      "total": 8,
+      "before": [
+        "Las siete hermanas: la historia de Maia",
+        "La hermana tormenta",
+        "La hermana sombra",
+        "La hermana perla",
+        "La hermana luna"
+      ],
+      "note": null
+    },
+    "synopsis": "Electra intenta hacer frente a sus problemas personales mientras indaga en sus orígenes. Las pistas la conectan con una historia familiar ligada a África.",
+    "confidence": "high"
+  },
+  {
+    "id": "1174031",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Las siete hermanas",
+      "pos": 8,
+      "total": 8,
+      "before": [
+        "Las siete hermanas: la historia de Maia",
+        "La hermana tormenta",
+        "La hermana sombra",
+        "La hermana perla",
+        "La hermana luna",
+        "La hermana sol",
+        "La hermana perdida"
+      ],
+      "note": null
+    },
+    "synopsis": "Este último volumen pone fin a la historia de las siete hermanas. Harry Whittaker lo escribió siguiendo las indicaciones que dejó su madre, Lucinda Riley.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1197596",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En estas cartas, Rilke reflexiona sobre la soledad, la creación y la realización interior. Se dirige a un joven poeta que busca orientación sobre su vocación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1186992",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1186993",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089984",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144621",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Oliver Marks, antiguo alumno de una prestigiosa academia artística, sale de prisión tras cumplir diez años por el asesinato de otro estudiante. La muerte cambió para siempre su vida y la de sus compañeros.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1003324",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Percy Jackson vuelve a contar mitos griegos con su característico sentido del humor. Esta vez repasa las vidas de héroes como Perseo y Hércules.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1009047",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Percy Jackson y otros semidioses se encuentran con los hermanos Kane en estas aventuras cruzadas. Los mundos de la mitología griega y la egipcia se unen ante nuevas amenazas mágicas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110666",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "La Academia Harding-Pencroft forma a futuros biólogos marinos, exploradores y capitanes. Una de sus alumnas mantiene desde siempre una estrecha conexión con el océano.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1157989",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Después de afrontar numerosas pruebas y pérdidas, Nico di Angelo espera encontrar algo de tranquilidad. Pero el joven semidiós aún tiene nuevos desafíos por delante.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103092",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las pruebas de Apolo",
+      "pos": 1,
+      "total": 5,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Zeus castiga a Apolo y lo envía a la Tierra convertido en el adolescente Lester Papadopoulos. Privado de su condición divina, deberá afrontar una peligrosa búsqueda entre mortales y semidioses.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103131",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las pruebas de Apolo",
+      "pos": 2,
+      "total": 5,
+      "before": [
+        "El oráculo oculto"
+      ],
+      "note": null
+    },
+    "synopsis": "Convertido en el adolescente Lester, Apolo busca comprender por qué los oráculos han dejado de dar profecías. Para ello recorre Estados Unidos con otros semidioses y se enfrenta a monstruos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1026877",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las pruebas de Apolo",
+      "pos": 3,
+      "total": 5,
+      "before": [
+        "El oráculo oculto",
+        "La profecía oscura"
+      ],
+      "note": null
+    },
+    "synopsis": "Apolo continúa su búsqueda en la Tierra bajo la identidad del adolescente Lester Papadopoulos. Acompañado por sus aliados, debe enfrentarse a los peligros que amenazan los oráculos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099149",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las pruebas de Apolo",
+      "pos": 4,
+      "total": 5,
+      "before": [
+        "El oráculo oculto",
+        "La profecía oscura",
+        "El laberinto en llamas"
+      ],
+      "note": null
+    },
+    "synopsis": "Castigado por Zeus, Apolo sigue atrapado en la Tierra como el adolescente Lester Papadopoulos. Su misión lo lleva a afrontar nuevas amenazas junto a los semidioses.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099147",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las pruebas de Apolo",
+      "pos": 5,
+      "total": 5,
+      "before": [
+        "El oráculo oculto",
+        "La profecía oscura",
+        "El laberinto en llamas",
+        "La tumba del tirano"
+      ],
+      "note": null
+    },
+    "synopsis": "Apolo permanece en la Tierra bajo la identidad del adolescente Lester Papadopoulos. La búsqueda del dios y sus aliados se acerca a su desenlace.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1012026",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los héroes del Olimpo",
+      "pos": 4,
+      "total": 5,
+      "before": [
+        "El héroe perdido",
+        "El hijo de Neptuno",
+        "La marca de Atenea"
+      ],
+      "note": null
+    },
+    "synopsis": "Percy y Annabeth caen en el Tártaro después de recuperar la estatua de Atenea y enfrentarse a Aracne. Sus amigos deben continuar la misión mientras buscan una manera de ayudarlos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1203525",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  }
+]

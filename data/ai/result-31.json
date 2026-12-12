@@ -1,0 +1,1434 @@
+[
+  {
+    "id": "1014240",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1031011",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1076778",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "Illumbe",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Cada historia presenta personajes y misterios relacionados con Illumbe."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1186986",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1166398",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123100",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057386",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1143003",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089991",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023439",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1157961",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061737",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "literaria"
+    ],
+    "saga": {
+      "name": "Arturo Zarco",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Black, black, black",
+        "Un buen detective no se casa jamás"
+      ],
+      "note": "Cada investigación puede leerse por separado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1181697",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El autor relata el vínculo singular que comparte con Ubac, su boyero de Berna. Su historia explora una relación capaz de superar muchas otras.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1187002",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "El rey João III de Portugal decide regalar al archiduque Maximiliano de Austria un elefante llamado Salomón. El animal emprende un largo viaje desde Lisboa hacia Viena.",
+    "confidence": "high"
+  },
+  {
+    "id": "1136338",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110639",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En un pueblo portugués de comienzos del siglo XX, una mujer pierde repentinamente a su marido y queda al cuidado de sus dos hijos. Mientras se ocupa de la finca familiar, intenta afrontar su soledad y sus deseos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1030997",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1200932",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187026",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184481",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1014335",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido fotográfico por pequeñas viviendas de todo el mundo. Presenta tendencias arquitectónicas de principios del siglo XXI.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1166345",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En el Hawkins de 1984, Eddie Munson espera terminar el instituto y marcharse de la ciudad. Mientras toca con su grupo de metal, Corroded Coffin, conoce a Paige, una joven originaria de Hawkins.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1005628",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Charlie Brown y su pandilla protagonizan una colección de tiras y pequeñas historias humorísticas. Entre sus aventuras cotidianas destaca el apego de Linus a su manta.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1005546",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005527",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005563",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005626",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005590",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038722",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1007397",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1119021",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1162991",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En 1714, Addie hace un pacto que le concede la inmortalidad a cambio de que nadie recuerde su nombre ni su rostro. A lo largo de los siglos, su vida queda marcada por encuentros fugaces.",
+    "confidence": "high"
+  },
+  {
+    "id": "1158001",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los colores de la magia",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Kell es uno de los pocos magos capaces de viajar entre versiones paralelas de Londres. Un encuentro con la audaz Lila Bard lo arrastra a una aventura entre mundos y magia peligrosa.",
+    "confidence": "high"
+  },
+  {
+    "id": "1158024",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los colores de la magia",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Una magia más oscura"
+      ],
+      "note": null
+    },
+    "synopsis": "Cuatro versiones de Londres están conectadas por una magia que solo algunos pueden atravesar. Mientras los magos compiten en torneos, las tensiones entre mundos siguen presentes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1158023",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los colores de la magia",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Una magia más oscura",
+        "Un concilio de sombras"
+      ],
+      "note": null
+    },
+    "synopsis": "Las distintas versiones de Londres están unidas por la magia y sus viajeros. En ellas, magos y soberanos deben afrontar los peligros que amenazan el equilibrio entre mundos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1162994",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Arnold Schwarzenegger propone siete reglas inspiradas en su trayectoria para orientar la vida hacia un propósito. Las acompaña con anécdotas personales y reflexiones sobre cómo ser útil a los demás.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1174049",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "thriller",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Los kentukis son peluches conectados con ruedas y cámaras en los ojos. Su popularidad permite que desconocidos observen la vida de otras personas desde cualquier lugar del mundo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1173972",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "fantasia",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Una colección de relatos inquietantes donde lo insólito irrumpe en la vida cotidiana. Entre sus personajes hay una joven que solo come pájaros vivos y un psiquiatra fascinado por el crimen de un paciente.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203488",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "fantasia",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Estos relatos exploran el dolor, la ternura y la culpa a través de situaciones extrañas. Una arquitecta cree reconocer a un niño desaparecido en el ojo de un caballo maltratado, mientras otras historias se acercan al duelo y al miedo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1090010",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Dos periodistas retratan a Meghan y Harry desde su compromiso y a través de sus decisiones como pareja. El libro reúne anécdotas y examina sus ambiciones y su relación con la familia real.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1173994",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170051",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Ally, una diseñadora gráfica con dificultades económicas, pierde su trabajo en un restaurante tras discutir con Dominic Russo. Él es el heredero de una revista de moda y sus caminos vuelven a cruzarse.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1197588",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": {
+      "name": "Story Lake",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Tras separarse de su marido, la escritora Hazel Hart sufre un bloqueo creativo. Decide dejar Nueva York e instalarse en Story Lake, donde empieza a involucrarse en la vida local.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140531",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": {
+      "name": "Knockemout",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Cada novela sigue a una pareja distinta de la misma localidad."
+    },
+    "synopsis": "Naomi huye de su boda y acude a Knockemout para ayudar a su hermana gemela. Allí se encuentra con problemas familiares y con una comunidad que no esperaba conocer tan de cerca.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170049",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": {
+      "name": "Knockemout",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Cosas que nunca dejamos atrás"
+      ],
+      "note": "Cada novela sigue a una pareja distinta de la misma localidad."
+    },
+    "synopsis": "Lina llega a Knockemout con la intención de quedarse poco tiempo. Sin embargo, conoce a su vecino Nash Morgan, jefe de la policía local, y la atracción entre ambos amenaza con cambiar sus planes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181757",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": {
+      "name": "Knockemout",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Cosas que nunca dejamos atrás",
+        "Cosas que ocultamos de la luz"
+      ],
+      "note": "Cada novela sigue a una pareja distinta de la misma localidad."
+    },
+    "synopsis": "Aunque comparten grupo de amigos, Sloane y Lucian parecen detestarse y guardan un secreto. La relación entre ambos vuelve a cobrar importancia en la pequeña ciudad de Knockemout.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099119",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099070",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Nata",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Natalie espera reencontrarse en el instituto con Lily, su mejor amiga de la infancia. Pero el regreso a clases y el reencuentro no resultan como imaginaba.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099129",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Nata",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Cool Nata"
+      ],
+      "note": null
+    },
+    "synopsis": "Natalie está enamorada de Derek y no consigue dejar de pensar en él. Su deseo de pasar tiempo a su lado afecta a su atención y a sus actividades cotidianas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1026868",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Princesa de cenizas",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Theodosia es hija de la reina de fuego de Astrée y presencia el asesinato de su madre cuando es niña. Bajo el dominio de los invasores kalovaxianos, crece como princesa cautiva.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181723",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En la China del siglo XIX, dos jóvenes de distintas condiciones sociales forjan una profunda amistad. Sus vidas muestran las restricciones y los vínculos que marcan la experiencia de las mujeres de su época.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023404",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200905",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "En un mundo devastado por la guerra, una mujer amnésica lucha por sobrevivir. Mientras intenta recuperar sus recuerdos, debe enfrentarse a un entorno peligroso.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1058780",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En el verano de 1957, Daniel Matheson viaja a Madrid con su familia. Apasionado por la fotografía, quiere conocer a través de su cámara el país donde nació su madre.",
+    "confidence": "high"
+  },
+  {
+    "id": "1144615",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En el Bucarest de 1989, el estudiante Cristian Florescu sueña con la poesía y el cine estadounidense. La policía secreta del régimen de Ceaușescu lo convoca y lo presiona para que se convierta en informante.",
+    "confidence": "high"
+  },
+  {
+    "id": "1047623",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1182340",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1158018",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Esta novela combina elementos de comedia romántica con una mirada emotiva a la amistad y a los planes de futuro. Una abogada ve cuestionada la vida que había imaginado para sí misma.",
+    "confidence": "high"
+  },
+  {
+    "id": "1095541",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103164",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1047791",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Cecilia Van Helsing",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Cecilia, nieta de un famoso cazavampiros, acaba de cumplir ocho años. Como buena Van Helsing, siente la necesidad de investigar fenómenos paranormales y misterios.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1200926",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089970",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1014433",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido fotográfico por viviendas prefabricadas de distintas partes del mundo. La obra presenta tendencias arquitectónicas de principios del siglo XXI.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1050211",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una joven apasionada por la literatura y criada entre libros recibe el encargo de escribir la biografía de una célebre novelista inglesa. La relación entre ambas abre la puerta a una historia llena de secretos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1171225",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una introducción a la vida y la obra del pintor y dibujante francés Georges Seurat. El libro presenta una selección de su trabajo artístico.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1128307",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Una joven turca y una joven de origen armenio se encuentran en Estambul. Su historia aborda los lazos familiares, la memoria y los tabúes que rodean el pasado de sus comunidades.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190913",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054211",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "El priorato del naranjo",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Las novelas comparten mundo y pueden leerse de forma independiente."
+    },
+    "synopsis": "La casa Berethnet gobierna Inys desde hace mil años, pero la reina Sabran IX necesita una heredera para asegurar el futuro del reino. Mientras tanto, asesinos y antiguas amenazas ponen en peligro su mundo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1177278",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "El priorato del naranjo",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El priorato del naranjo"
+      ],
+      "note": "Esta precuela transcurre antes de la primera novela publicada."
+    },
+    "synopsis": "Tunuva Melim se prepara en el Priorato para luchar contra los dragones, aunque hace mucho que no aparecen. En otros reinos, soberanos y guardianes afrontan sus propias inquietudes ante un mundo cambiante.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181777",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "La era de huesos",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En 2059, Paige Mahoney trabaja para una organización criminal clandestina gracias a su capacidad de entrar en la mente de otras personas. En una sociedad que persigue a los videntes, su don la expone a graves peligros.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181788",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "La era de huesos",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La era de huesos"
+      ],
+      "note": null
+    },
+    "synopsis": "Paige Mahoney escapa de la colonia penal de Sheol I y es perseguida por los Rephaïm. De vuelta en Londres, retoma sus vínculos con el sindicato criminal de los videntes.",
+    "confidence": "high"
+  },
+  {
+    "id": "966489",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "963920",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1148594",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Pizza y Taco",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187032",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura",
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050475",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En el prestigioso instituto de Beacon Heights, Nolan Hotchkiss es uno de los chicos más populares. En ese entorno competitivo, los secretos y los conflictos entre adolescentes rodean su historia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1086742",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1013039",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Margot Lee Shetterly cuenta la trayectoria de cuatro matemáticas afroamericanas que trabajaron para el programa espacial estadounidense. Sus vidas permiten explorar tanto sus aportaciones científicas como la segregación de su época.",
+    "confidence": "high"
+  },
+  {
+    "id": "1047638",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "El quinteto de Nagasaki",
+      "pos": 1,
+      "total": 5,
+      "before": [],
+      "note": "Este volumen reúne las cinco novelas del ciclo."
+    },
+    "synopsis": "Cinco novelas entrelazadas recorren la historia de una familia marcada por secretos. Sus distintas voces permiten acercarse a varias generaciones y a su pasado en Japón.",
+    "confidence": "high"
+  },
+  {
+    "id": "1038700",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Maria Shriver reúne reflexiones, oraciones y meditaciones sobre lo que hace significativa una vida. Invita a cada lector a pensar en sus propios valores y prioridades.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1045270",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089976",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1124376",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050205",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1030906",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153801",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181795",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038695",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Tras el asesinato de un agente infiltrado, Gabriel Allon busca a un topo al servicio de Moscú dentro del MI6. La investigación lo lleva a explorar secretos relacionados con la Guerra Fría.",
+    "confidence": "high"
+  },
+  {
+    "id": "1061672",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1194696",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "La profesora de historia del arte Charlotte Blake aparece asesinada en un sendero de Cornualles. El espía y restaurador Gabriel Allon es llamado para ayudar en la investigación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1001730",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de ideas para decorar interiores con mobiliario industrial recuperado. Las fotografías muestran lámparas, estanterías, sillas metálicas y otros objetos reutilizados.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1096035",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1061769",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El hijo infinito",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Los gemelos Emil y Brighton viven en una Nueva York donde se enfrentan grupos con poderes sobrenaturales. Criados entre cómics y leyendas, se ven atraídos por ese mundo de magia y conflictos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099136",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En el Bronx, Aaron trata de sobrellevar el suicidio de su padre y la distancia que siente respecto a quienes lo rodean. La existencia de un procedimiento para borrar recuerdos le plantea nuevas posibilidades.",
+    "confidence": "high"
+  },
+  {
+    "id": "1150830",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187602",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un atlas ilustrado dedicado a los paisajes, la naturaleza, la arquitectura y la historia de Canadá. Incluye un mapa, recorridos y sugerencias de visitas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023562",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En el verano de 1914, la joven profesora de latín Beatrice Nash llega a la localidad inglesa de Rye. Allí conoce a sus vecinos y se incorpora a la vida de la comunidad en vísperas de la guerra.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1083979",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054169",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054171",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050203",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1174013",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1091492",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Odile Fouchet trabaja en la Biblioteca Americana de París cuando estalla la Segunda Guerra Mundial. Junto a sus compañeros, participa en la resistencia ayudando a lectores judíos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1169990",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Para ayudar a su pueblo azotado por el hambre, la princesa Elodie acepta casarse con el príncipe de un reino rico. Al llegar a Aurea, queda impresionada por la belleza del lugar y la amabilidad de su prometido.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1013038",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Un expolicía aparece muerto en el futuro club nocturno de una estrella del béisbol. Will Trent investiga un caso en el que parece estar implicada Angie, su esposa.",
+    "confidence": "high"
+  },
+  {
+    "id": "1083956",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "En Atlanta, una mujer es atacada y la investigación no consigue avanzar. El inspector Will Trent entra en contacto con un preso que asegura haber sido condenado injustamente por un crimen similar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1057315",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128358",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Cuarteto estacional",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": "Las novelas comparten temas y algunos personajes."
+    },
+    "synopsis": "Tras el referéndum del Brexit, Elisabeth visita en una residencia a Daniel Gluck, su antiguo vecino centenario. La amistad entre ambos se remonta a la infancia de ella y atraviesa generaciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128359",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Cuarteto estacional",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "Otoño"
+      ],
+      "note": "Las novelas comparten temas y algunos personajes."
+    },
+    "synopsis": "Sophia invita a su hijo Art por Navidad para conocer a su novia Charlotte. Cuando la pareja rompe, Art propone a una desconocida que finja ser ella durante la visita.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128360",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Cuarteto estacional",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "Otoño",
+        "Invierno"
+      ],
+      "note": "Las novelas comparten temas y algunos personajes."
+    },
+    "synopsis": "El director de cine Richard Lease emprende un viaje al norte mientras trata de afrontar la muerte de su amiga Paddy. En el camino, su historia se cruza con la de Bretagne, que trabaja en un centro de detención de inmigrantes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128361",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Cuarteto estacional",
+      "pos": 4,
+      "total": 4,
+      "before": [
+        "Otoño",
+        "Invierno",
+        "Primavera"
+      ],
+      "note": "Las novelas comparten temas y algunos personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1020446",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una guía de costura a mano y a máquina para confeccionar prendas y piezas para el hogar. Reúne técnicas y explicaciones para quienes quieren aprender o ampliar sus conocimientos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1203480",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123133",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Hoja de sangre",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207930",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Patti Smith recuerda sus años de juventud y su relación con el artista y fotógrafo Robert Mapplethorpe. Sus memorias recorren la búsqueda artística de ambos en Nueva York.",
+    "confidence": "high"
+  },
+  {
+    "id": "1186988",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1184417",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En la Inglaterra de la década de 1870, la viuda Mrs Touchet sigue un caso judicial que fascina al país. Un hombre afirma ser el heredero de los Tichborne, desaparecido en el mar años antes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1116052",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una colección de relatos que reúne personajes y situaciones diversas. Entre ellos aparecen un hombre en su último día de vida y una mujer que recuerda sus años universitarios.",
+    "confidence": "high"
+  },
+  {
+    "id": "265312",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023421",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023427",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170089",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1031012",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170005",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166344",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1174026",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "En una masía aislada entre montañas catalanas, una mujer muy anciana vive su último día. A su alrededor resuenan las historias de las mujeres que nacieron y murieron entre aquellos muros.",
+    "confidence": "high"
+  },
+  {
+    "id": "1070403",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1090000",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "La tribu chatarra",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1077784",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  }
+]

@@ -1,0 +1,683 @@
+[
+  {
+    "id": "238830",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "770590",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1034685",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "285246",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "715529",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "aventura",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "Una expedición se propone alcanzar la Luna en un proyectil. Publicada en 1865, esta aventura de anticipación combina cálculos e hipótesis científicos de su época.",
+    "confidence": "high"
+  },
+  {
+    "id": "726001",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este poemario reúne textos breves y de estilo lapidario. Sus versos expresan la inquietud metafísica que inspira el mundo moderno.",
+    "confidence": "high"
+  },
+  {
+    "id": "762738",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1203499",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "271278",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "987231",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "literaria",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En 2004, Juan Pablo recibe una beca para realizar un doctorado en Barcelona. Arrastrado por un primo, se ve implicado contra su voluntad en una red criminal y su viaje toma un rumbo inesperado.",
+    "confidence": "high"
+  },
+  {
+    "id": "535936",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "738487",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762251",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En la Cuba colonial, Cecilia Valdés y Leonardo Gamboa se enamoran en una sociedad marcada por la esclavitud y las desigualdades raciales. La novela retrata las tensiones de la sociedad habanera del siglo XIX.",
+    "confidence": "high"
+  },
+  {
+    "id": "810518",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En busca del alma del universo, la poeta recorre un paisaje espiritual guiada por la memoria de sus antepasados amerindios. Los versos evocan la naturaleza y la herencia ancestral.",
+    "confidence": "high"
+  },
+  {
+    "id": "571632",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Estos poemas evocan el mundo amerindio y buscan transmitir un mensaje anterior a la alienación. La obra continúa la exploración poética de La luna de la India.",
+    "confidence": "high"
+  },
+  {
+    "id": "977032",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238671",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "920314",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "814884",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271273",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "271254",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "852988",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En 114 capítulos breves, el autor compone una obra fragmentaria. La presenta como un mosaico de novela, aforismos y autobiografía.",
+    "confidence": "high"
+  },
+  {
+    "id": "778919",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Tras la Segunda Guerra Mundial, un científico estadounidense investiga la identidad de Klingsor, un misterioso asesor científico del régimen nazi. Su búsqueda lo conduce al mundo de los físicos alemanes y sus vínculos con el poder.",
+    "confidence": "high"
+  },
+  {
+    "id": "1211583",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "José Altamirano relata su vida y la de su padre en una Colombia convulsa, hasta los acontecimientos que rodean la separación de Panamá. Su historia dialoga con la figura de Joseph Conrad y su novela Nostromo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1177330",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En Bogotá, Antonio Yammara conoce a Ricardo Laverde, un hombre enigmático cuyo pasado despierta su curiosidad. Al indagar en su historia, se enfrenta a la memoria de la violencia ligada al narcotráfico en Colombia.",
+    "confidence": "high"
+  },
+  {
+    "id": "719304",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "705859",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "542376",
+    "category": "novela",
+    "subgenres": [
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "961256",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "719282",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "720643",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "En la Jerusalén de las cruzadas, el joven rey Balduino IV gobierna mientras convive con la lepra. La novela recrea las tensiones políticas y religiosas de su tiempo.",
+    "confidence": "high"
+  },
+  {
+    "id": "560158",
+    "category": "novela",
+    "subgenres": [
+      "aventura"
+    ],
+    "saga": {
+      "name": "Tuareg",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En el desierto del Sáhara, el tuareg Gacel Sayah acoge a unos desconocidos de acuerdo con las leyes de hospitalidad de su pueblo. La irrupción de las autoridades lo enfrenta a un conflicto que pone a prueba sus tradiciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "539716",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "557488",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "536269",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "561222",
+    "category": "novela",
+    "subgenres": [
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "539912",
+    "category": "novela",
+    "subgenres": [
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "551369",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "548355",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1257211",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1181736",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Tilda estudia matemáticas, trabaja como cajera y vive con su madre alcohólica y su hermana pequeña, Ida. Nadar cada noche es uno de los pocos momentos de respiro en su vida.",
+    "confidence": "high"
+  },
+  {
+    "id": "912173",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "547513",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "987952",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "La periodista Laura Blacklock embarca en un lujoso yate rumbo a los mares del norte. Una inquietante escena nocturna interrumpe lo que parecía un crucero tranquilo.",
+    "confidence": "high"
+  },
+  {
+    "id": "770596",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "763543",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257206",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Acompaña a un bebé a lo largo del día, desde la hora de comer hasta la de dormir. Este álbum rimado celebra las distintas maneras en que se alimentan los bebés.",
+    "confidence": "high"
+  },
+  {
+    "id": "1215197",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Ricki Wilde es la hija impulsiva y artística de una poderosa familia de Atlanta. Sus talentos y su personalidad la distinguen de sus hermanas y de lo que se espera de ella.",
+    "confidence": "high"
+  },
+  {
+    "id": "737556",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "El padrino",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El padrino",
+        "El regreso del padrino"
+      ],
+      "note": "Continúa la historia de la familia Corleone."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "934662",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La quinta ola",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Una sucesión de ataques extraterrestres ha devastado la Tierra. Cassie intenta sobrevivir en un mundo donde resulta cada vez más difícil saber en quién confiar.",
+    "confidence": "high"
+  },
+  {
+    "id": "992886",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La quinta ola",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "La quinta ola",
+        "El mar infinito"
+      ],
+      "note": null
+    },
+    "synopsis": "Cinco oleadas de destrucción han condenado a la humanidad a luchar por sobrevivir. En el último volumen de la serie, los protagonistas afrontan las consecuencias de la devastación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1254527",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica",
+      "relatos"
+    ],
+    "saga": {
+      "name": "Empíreo",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Alas de sangre",
+        "Alas de hierro",
+        "Alas de ónix"
+      ],
+      "note": "Es un relato ambientado en el mundo de la serie."
+    },
+    "synopsis": "En el Colegio de Guerra de Basgiath, los aspirantes a jinetes se enfrentan a la Trilla. Esta prueba brutal decide si logran vincularse con un dragón o mueren en el intento.",
+    "confidence": "medium"
+  },
+  {
+    "id": "788102",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta guía ofrece información y consejos prácticos sobre alimentación y salud. Examina los aliados y enemigos de la salud, los alimentos beneficiosos y el papel de la dieta frente a la enfermedad.",
+    "confidence": "high"
+  },
+  {
+    "id": "862984",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una pareja neoyorquina afronta una enfermedad grave mientras el marido recuerda las etapas de su matrimonio. La novela alterna el presente con los comienzos y las dificultades de su vida en común.",
+    "confidence": "high"
+  },
+  {
+    "id": "549663",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Marguerite Yourcenar reflexiona sobre la vida y la obra del escritor japonés Yukio Mishima. Su ensayo explora la relación entre su creación literaria y su visión del mundo.",
+    "confidence": "high"
+  },
+  {
+    "id": "916303",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Malala cuenta su infancia en Pakistán y su defensa del derecho de las niñas a estudiar. También relata cómo su activismo la convirtió en blanco de los talibanes.",
+    "confidence": "high"
+  },
+  {
+    "id": "283414",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086787",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Alex Dogboy",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Alex Dogboy"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "772667",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "934663",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Sarah y Jennifer sufrieron tres años de cautiverio a manos de un hombre sádico. Desde prisión, su captor envía cartas inquietantes a Sarah, la única superviviente, que intenta impedir su libertad condicional.",
+    "confidence": "high"
+  },
+  {
+    "id": "539932",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "760646",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "760581",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Titeuf observa el mundo de los jóvenes a través de un humor deliberadamente infantil y caricaturesco. Su lenguaje y sus ocurrencias provocan reacciones encontradas.",
+    "confidence": "high"
+  },
+  {
+    "id": "760580",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Titeuf observa el mundo de los jóvenes a través de un humor deliberadamente infantil y caricaturesco. Su lenguaje y sus ocurrencias provocan reacciones encontradas.",
+    "confidence": "high"
+  },
+  {
+    "id": "760582",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Titeuf observa el mundo de los jóvenes a través de un humor deliberadamente infantil y caricaturesco. Su lenguaje y sus ocurrencias provocan reacciones encontradas.",
+    "confidence": "high"
+  },
+  {
+    "id": "539333",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En esta obra teatral, don Juan apuesta a conquistar a doña Inés. El encuentro transforma sus vidas en un drama romántico de amor y redención.",
+    "confidence": "high"
+  },
+  {
+    "id": "798779",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  }
+]

@@ -1,0 +1,1409 @@
+[
+  {
+    "id": "271097",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "553967",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Doce recopilaciones de poemas folclóricos y populares componen esta obra. Se presentan en forma de fascículos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "763437",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271299",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "284732",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una recopilación ilustrada reproduce motivos ornamentales chinos, muchos de ellos encontrados en templos. Los diseños se agrupan en flores, animales, personajes, motivos geométricos y objetos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "286900",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "770589",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "677957",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "737877",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "904532",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257174",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1257180",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "268249",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257230",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1203517",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tras recuperarse de una cirugía a corazón abierto, Héctor Abad Faciolince acepta una invitación a una feria del libro en Ucrania. El viaje literario de 2023 se convierte en una experiencia que va más allá de los libros.",
+    "confidence": "medium"
+  },
+  {
+    "id": "770598",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "958314",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "humor",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Guía del autoestopista galáctico",
+      "pos": 1,
+      "total": 5,
+      "before": [],
+      "note": "La serie principal comprende cinco novelas de Douglas Adams."
+    },
+    "synopsis": "La Tierra es destruida para construir una autopista hiperespacial. Un joven terrestre se ve lanzado a una disparatada aventura de ciencia ficción por el espacio.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257200",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una introducción ilustrada a la vida a bordo del Titanic antes de su hundimiento. El barco, considerado insumergible, chocó contra un iceberg en 1912.",
+    "confidence": "medium"
+  },
+  {
+    "id": "976680",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "992775",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Durante la Segunda Guerra Mundial, dos pilotos británicos se estrellan en territorio alemán. Perseguidos por una patrulla enemiga, suben a un tren para escapar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "966534",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Departamento Q",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "La mujer que arañaba las paredes",
+        "Los chicos que cayeron en la trampa",
+        "El mensaje que llegó en una botella",
+        "Expediente 64"
+      ],
+      "note": "Cada caso se resuelve en el libro, mientras la vida de los investigadores avanza."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271267",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "275962",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "237991",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271286",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "790550",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Esta novela de 1966 lleva la adolescencia a la literatura mexicana tanto en sus temas como en su lenguaje. Celebra la libertad, la imaginación y el inconformismo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "912897",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Posdata: te quiero",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Una joven intenta afrontar la muerte del hombre al que amaba. Para acompañarla en el duelo, él le ha dejado diez cartas que debe abrir mes a mes.",
+    "confidence": "high"
+  },
+  {
+    "id": "969782",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Imperfectos",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "978542",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "983018",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "589183",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Un empleado de oficina solitario y filósofo autodidacta decide convivir con una enorme serpiente. Su peculiar compañía refleja su necesidad de afecto.",
+    "confidence": "medium"
+  },
+  {
+    "id": "707637",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762217",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "547519",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "887832",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "539938",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "275964",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "275959",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762320",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Guzmán de Alfarache",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": "Primera parte de la novela picaresca."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762474",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Guzmán de Alfarache",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Guzmán de Alfarache. 1"
+      ],
+      "note": "Segunda parte de la novela picaresca."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "871201",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "589092",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "682743",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Isabel Allende escribe sobre su hija Paula y la historia de su familia mientras vela junto a ella. El relato combina recuerdos personales y reflexión sobre la pérdida.",
+    "confidence": "high"
+  },
+  {
+    "id": "535034",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "fantasia",
+      "historica"
+    ],
+    "saga": {
+      "name": "La casa de los espíritus",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Las novelas comparten personajes y se presentan aquí por orden de publicación."
+    },
+    "synopsis": "La familia Trueba atraviesa varias generaciones marcadas por el amor, los conflictos y los cambios políticos de su país. Sus vivencias entrelazan la historia familiar con acontecimientos extraordinarios.",
+    "confidence": "high"
+  },
+  {
+    "id": "544019",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura",
+      "romantica"
+    ],
+    "saga": {
+      "name": "La casa de los espíritus",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La casa de los espíritus"
+      ],
+      "note": "Las novelas comparten personajes y se presentan aquí por orden de publicación."
+    },
+    "synopsis": "Eliza Sommers deja Chile rumbo a California durante la fiebre del oro. En su viaje busca al hombre que ama y descubre un mundo nuevo.",
+    "confidence": "high"
+  },
+  {
+    "id": "536267",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Memorias del Águila y del Jaguar",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Ante la grave enfermedad de su madre, un adolescente californiano se queda con su abuela exploradora. Ella lo lleva a la Amazonía, donde conoce a una joven venezolana.",
+    "confidence": "high"
+  },
+  {
+    "id": "539944",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "719950",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura",
+      "romantica"
+    ],
+    "saga": {
+      "name": "La casa de los espíritus",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La casa de los espíritus"
+      ],
+      "note": "Las novelas comparten personajes y se presentan aquí por orden de publicación."
+    },
+    "synopsis": "Eliza Sommers deja Chile rumbo a California durante la fiebre del oro. En su viaje busca al hombre que ama y descubre un mundo nuevo.",
+    "confidence": "high"
+  },
+  {
+    "id": "795360",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una periodista participa en el descubrimiento de una masacre. Las consecuencias la obligan a abandonar su país.",
+    "confidence": "high"
+  },
+  {
+    "id": "242842",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "852469",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Memorias del Águila y del Jaguar",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "La ciudad de las bestias",
+        "El reino del dragón de oro"
+      ],
+      "note": null
+    },
+    "synopsis": "Kate, periodista y exploradora, vuelve a viajar junto a su nieto Alexander y la amiga de este. Esta aventura cierra la trilogía iniciada con La ciudad de las bestias.",
+    "confidence": "high"
+  },
+  {
+    "id": "294227",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Diego de la Vega, hijo de un caballero español y una madre de ascendencia indígena, siente pronto la llamada de la aventura. Su historia narra los orígenes del legendario Zorro.",
+    "confidence": "high"
+  },
+  {
+    "id": "676569",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Inés Suárez viaja a América en el siglo XVI buscando a su marido. Allí su destino se cruza con la conquista de Chile y con Pedro de Valdivia.",
+    "confidence": "high"
+  },
+  {
+    "id": "762147",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "La casa de los espíritus",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "La casa de los espíritus",
+        "Hija de la fortuna"
+      ],
+      "note": "Las novelas comparten personajes y se presentan aquí por orden de publicación."
+    },
+    "synopsis": "Aurora del Valle intenta reconstruir su historia y comprender los secretos de su familia. Su búsqueda la lleva a explorar sus recuerdos y sus raíces.",
+    "confidence": "high"
+  },
+  {
+    "id": "952011",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "En el siglo XVI, Inés Suárez parte hacia América en busca de su marido. Su vida se entrelaza con la de Pedro de Valdivia y la conquista de Chile.",
+    "confidence": "high"
+  },
+  {
+    "id": "775452",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Esta crónica familiar comienza en Santo Domingo en la década de 1770. Una joven ocupa el centro de la historia en una sociedad marcada por la esclavitud.",
+    "confidence": "high"
+  },
+  {
+    "id": "869866",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una periodista participa en el descubrimiento de una masacre. Las consecuencias la obligan a exiliarse.",
+    "confidence": "medium"
+  },
+  {
+    "id": "887815",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Maya Vidal, una joven estadounidense con un pasado difícil y problemas de adicción, huye de unos traficantes y del FBI. Busca refugio en una isla de Chiloé, frente a la costa chilena.",
+    "confidence": "high"
+  },
+  {
+    "id": "951363",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Memorias del Águila y del Jaguar",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Ante la grave enfermedad de su madre, un adolescente californiano se queda con su abuela exploradora. Ella lo lleva a la Amazonía, donde conoce a una joven venezolana.",
+    "confidence": "high"
+  },
+  {
+    "id": "893945",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "942296",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Alma Belasco, una mujer culta de ochenta años, deja su hogar familiar para instalarse en una residencia. Allí entabla amistad con Irina, una joven enfermera moldava.",
+    "confidence": "high"
+  },
+  {
+    "id": "978443",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una periodista participa en el descubrimiento de una masacre. Las consecuencias la obligan a abandonar su país.",
+    "confidence": "high"
+  },
+  {
+    "id": "983052",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "La novela entrelaza los destinos de una familia blanca del oeste estadounidense y una familia mexicana. Sus vidas se cruzan en el contexto de la sociedad californiana.",
+    "confidence": "medium"
+  },
+  {
+    "id": "987193",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "992809",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Lucía Maraz, chilena exiliada cuya vida sigue marcada por la dictadura, llega a Nueva York como profesora invitada. Allí se instala en casa de su colega Richard Bowmaster.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207501",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Emilia del Valle es una joven escritora y periodista que viaja a Chile para cubrir una guerra civil. Allí se enfrenta tanto a la violencia del conflicto como a su propia historia familiar.",
+    "confidence": "high"
+  },
+  {
+    "id": "852946",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Diego de la Vega, hijo de un caballero español y una madre de ascendencia indígena, siente pronto la llamada de la aventura. Su historia narra los orígenes del legendario Zorro.",
+    "confidence": "high"
+  },
+  {
+    "id": "762130",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238819",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "fantasia",
+      "historica"
+    ],
+    "saga": {
+      "name": "La casa de los espíritus",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Las novelas comparten personajes y se presentan aquí por orden de publicación."
+    },
+    "synopsis": "La familia Trueba atraviesa varias generaciones marcadas por el amor, los conflictos y los cambios políticos de su país. Sus vivencias entrelazan la historia familiar con acontecimientos extraordinarios.",
+    "confidence": "high"
+  },
+  {
+    "id": "1215217",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Las raíces invaden los cimientos de una casa y la vegetación se confunde con sus muros. Los animales ocupan los espacios y objetos abandonados.",
+    "confidence": "medium"
+  },
+  {
+    "id": "734815",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El detective privado Philip Marlowe ayuda a su amigo Terry Lennox a cruzar a México. Después se entera de que Lennox está acusado del asesinato de su esposa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "561056",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283566",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271259",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En un pueblo colombiano, la violencia política transforma la vida cotidiana de sus habitantes. La novela retrata las tensiones de la época de La Violencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "238743",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "936312",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "911051",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "761335",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Las hermanas Mirabal viven bajo la dictadura de Rafael Trujillo en la República Dominicana. Sus historias personales se entrelazan con la resistencia política.",
+    "confidence": "high"
+  },
+  {
+    "id": "762718",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "humor",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Publicada en 1958, esta novela muestra la vertiente intimista y humorística de Jorge Amado. Su mirada sigue comprometida con el pueblo brasileño.",
+    "confidence": "high"
+  },
+  {
+    "id": "876388",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "589071",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "591905",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "933589",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "978530",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Maya Angelou relata su infancia como niña negra en el sur de Estados Unidos y en la costa oeste. Recuerda una niñez marcada por la pobreza y la dureza, pero también por la ternura.",
+    "confidence": "high"
+  },
+  {
+    "id": "589131",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "778925",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762234",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una joven de buena familia ejerce la prostitución mientras continúa sus estudios. La narración explora su experiencia y su relación con la familia.",
+    "confidence": "high"
+  },
+  {
+    "id": "238722",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "740241",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "778916",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "275972",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "275969",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Esta novela se inspira en la infancia del escritor peruano José María Arguedas. Su perspectiva se inscribe en la literatura indigenista.",
+    "confidence": "high"
+  },
+  {
+    "id": "238748",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762304",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238773",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "273708",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "275951",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762769",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Los siete locos",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": "La historia continúa en Los lanzallamas."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238800",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238700",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "283445",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "560413",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "283539",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "770597",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "983379",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Clay recibe un paquete anónimo con siete casetes grabados por Hannah Baker, una compañera que se ha suicidado. Al escucharlos, se enfrenta a su relato.",
+    "confidence": "high"
+  },
+  {
+    "id": "1136366",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Fundación",
+      "pos": 5,
+      "total": 7,
+      "before": [
+        "Fundación",
+        "Fundación e imperio",
+        "Segunda Fundación",
+        "Los límites de la Fundación"
+      ],
+      "note": "Orden de publicación; las dos últimas novelas son precuelas."
+    },
+    "synopsis": "La historia de la Fundación continúa con una nueva exploración del futuro imaginado por Asimov. El relato retoma las especulaciones sobre Trántor y la psicohistoria.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110638",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Fundación",
+      "pos": 1,
+      "total": 7,
+      "before": [],
+      "note": "Este volumen reúne las tres primeras novelas publicadas de la serie."
+    },
+    "synopsis": "Este volumen reúne Fundación, Fundación e imperio y Segunda Fundación. La trilogía imagina el futuro de una civilización a partir de la psicohistoria desarrollada por Hari Seldon.",
+    "confidence": "high"
+  },
+  {
+    "id": "589231",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "589160",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "271257",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "544384",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "539948",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238776",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "972268",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "986392",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "social"
+    ],
+    "saga": {
+      "name": "El cuento de la criada",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "La historia continúa en Los testamentos."
+    },
+    "synopsis": "En una sociedad represiva y obsesionada con la natalidad, las mujeres fértiles quedan sometidas a un régimen de control. La novela explora las consecuencias del fundamentalismo y del puritanismo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1197592",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El cuento de la criada",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "La historia continúa en Los testamentos."
+    },
+    "synopsis": "Esta adaptación gráfica de Renee Nault recrea el universo de Gilead imaginado por Margaret Atwood. Allí, un régimen represivo controla la vida y los cuerpos de las mujeres.",
+    "confidence": "high"
+  },
+  {
+    "id": "1215164",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En esta colección de poemas, Margaret Atwood reflexiona sobre la pérdida, la memoria, el envejecimiento y el paso del tiempo. También aborda la naturaleza y el asombro.",
+    "confidence": "medium"
+  },
+  {
+    "id": "271087",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "721981",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Elizabeth Bennet y el señor Darcy se conocen en la sociedad rural inglesa. Sus primeras impresiones y los prejuicios sociales complican su relación.",
+    "confidence": "high"
+  },
+  {
+    "id": "965745",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "La señora Bennet tiene cinco hijas en la Inglaterra rural. La novela sigue su vida doméstica entre bailes, visitas y encuentros sociales.",
+    "confidence": "high"
+  },
+  {
+    "id": "978514",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La reina roja",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "La reina roja"
+      ],
+      "note": null
+    },
+    "synopsis": "En Norta, los señores de sangre plateada poseen poderes que los habitantes de sangre roja no suelen tener. Mare Barrow es una excepción: pese a tener sangre roja, también controla la electricidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "990821",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "556427",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283454",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257197",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "719937",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "887747",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "927967",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Will Robie",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "934661",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "959217",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Amos Decker",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Los casos son independientes, pero la vida del protagonista evoluciona."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  }
+]

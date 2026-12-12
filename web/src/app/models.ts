@@ -1,0 +1,79 @@
+export interface SeriesInfo {
+  name: string;
+  position?: number;
+  total?: number;
+  /** Book IDs (available in Spanish) that should be read before this one. */
+  readAfter?: string[];
+  /** Titles that should be read before but are not available in Spanish here. */
+  readAfterMissing?: string[];
+  note?: string;
+}
+
+export interface Book {
+  id: string;
+  title: string;
+  subtitle?: string;
+  originalTitle?: string;
+  authorId?: string;
+  authorName?: string;
+  contributors?: string;
+  year?: number;
+  publisher?: string;
+  pages?: number;
+  isbn?: string;
+  cover?: string;
+  synopsis?: string;
+  synopsisLang?: 'es' | 'fr' | 'en';
+  category: string;
+  subgenres: string[];
+  audience: 'adult' | 'teen' | 'child';
+  libraries: string[];
+  copies: number;
+  series?: SeriesInfo;
+  rating?: { average: number; count: number };
+  catalogUrl: string;
+}
+
+export interface OtherBook {
+  title: string;
+  language: string;
+  year?: number;
+  url: string;
+}
+
+export interface Author {
+  id: string;
+  name: string;
+  displayName: string;
+  lifespan?: string;
+  description?: string;
+  bio?: string;
+  photo?: string;
+  wikipedia?: string;
+  otherBooks: OtherBook[];
+}
+
+export interface Subgenre {
+  id: string;
+  label: string;
+  count: number;
+}
+
+export interface Category {
+  id: string;
+  label: string;
+  icon: string;
+  count: number;
+  subgenres?: Subgenre[];
+}
+
+export interface Library {
+  name: string;
+  count: number;
+}
+
+export interface Meta {
+  generatedAt: string;
+  categories: Category[];
+  libraries: Library[];
+}

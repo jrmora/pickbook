@@ -1,0 +1,1347 @@
+[
+  {
+    "id": "788066",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Dos poemarios exploran el amor, el deseo y la pérdida. Sus versos recorren la intimidad amorosa con imágenes de la naturaleza.",
+    "confidence": "high"
+  },
+  {
+    "id": "238772",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Neruda celebra en sus odas las cosas cotidianas, los alimentos y los elementos naturales. El libro transforma lo sencillo en materia poética.",
+    "confidence": "high"
+  },
+  {
+    "id": "238771",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Estos poemas recorren las distintas facetas del amor y el deseo. La voz poética celebra la intimidad y también sus inquietudes.",
+    "confidence": "high"
+  },
+  {
+    "id": "238802",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Neruda reúne poemas de tono reflexivo y a menudo lúdico. En ellos contempla la vida diaria, el tiempo y la propia identidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "238854",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El primer libro de Neruda reúne poemas de juventud. Sus versos evocan el amor, el paisaje y la melancolía.",
+    "confidence": "high"
+  },
+  {
+    "id": "238742",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este extenso poema recorre la geografía y la historia de América Latina. Neruda entrelaza naturaleza, pueblos y luchas sociales.",
+    "confidence": "high"
+  },
+  {
+    "id": "238697",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una nueva colección de odas celebra objetos, alimentos y experiencias de la vida cotidiana. Neruda encuentra poesía en lo común.",
+    "confidence": "high"
+  },
+  {
+    "id": "536934",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En estas memorias, Pablo Neruda recuerda su infancia, sus viajes y su vida literaria y política. El poeta evoca a las personas y los lugares que marcaron su trayectoria.",
+    "confidence": "high"
+  },
+  {
+    "id": "692137",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Cien sonetos celebran el amor y recorren las horas del día. Neruda dedica estos poemas a Matilde Urrutia.",
+    "confidence": "high"
+  },
+  {
+    "id": "551513",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Neruda celebra en sus odas las cosas cotidianas, los alimentos y los elementos naturales. El libro transforma lo sencillo en materia poética.",
+    "confidence": "high"
+  },
+  {
+    "id": "762123",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Estos poemas exploran la soledad, el tiempo y la inquietud ante la existencia. Su lenguaje crea imágenes intensas y a menudo desconcertantes.",
+    "confidence": "high"
+  },
+  {
+    "id": "242845",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este extenso poema recorre la geografía y la historia de América Latina. Neruda entrelaza naturaleza, pueblos y luchas sociales.",
+    "confidence": "high"
+  },
+  {
+    "id": "762141",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Estos poemas evocan el deseo, el amor y la separación. La naturaleza acompaña una voz marcada por la pasión y la nostalgia.",
+    "confidence": "high"
+  },
+  {
+    "id": "242841",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "170315",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta edición bilingüe reúne dos libros amorosos de Pablo Neruda. Sus poemas exploran el deseo, la intimidad y la ausencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "958315",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Harry Hole regresa a Noruega para investigar una serie de asesinatos. La búsqueda lo enfrenta a un criminal especialmente peligroso.",
+    "confidence": "high"
+  },
+  {
+    "id": "1215201",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En el octavo mes de embarazo, Alina recibe la noticia de que su hija no podrá sobrevivir al nacimiento. Ella y su pareja emprenden un doloroso proceso de aceptación.",
+    "confidence": "high"
+  },
+  {
+    "id": "283541",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207530",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Dioses y monstruos",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El libro de Azrael"
+      ],
+      "note": "Primera parte de la segunda novela."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1207489",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Dioses y monstruos",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El libro de Azrael",
+        "Trono de monstruos",
+        "Trono de dioses",
+        "El despertar de la reina maldita"
+      ],
+      "note": "Segunda parte de la tercera novela; va después de El despertar de la reina maldita."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1215162",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207531",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Dioses y monstruos",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Hace mil años, Dianna sacrificó su vida mortal para salvar a su hermana. Su decisión la llevó a un mundo de dioses y monstruos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207488",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Dioses y monstruos",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El libro de Azrael",
+        "Trono de monstruos",
+        "Trono de dioses"
+      ],
+      "note": "Primera parte de la tercera novela."
+    },
+    "synopsis": "Nismera y sus legiones gobiernan los reinos mientras el poder de Samkiel llena los cielos. Ella está decidida a conservar el trono, sin importar el precio.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207487",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Dioses y monstruos",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El libro de Azrael",
+        "Trono de monstruos"
+      ],
+      "note": "Segunda parte de la segunda novela; va después de Trono de monstruos."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "975224",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "863680",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "863679",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Gaturro",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Las historietas comparten personajes y pueden leerse de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "970727",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los inmortales",
+      "pos": 6,
+      "total": 6,
+      "before": [
+        "Eternidad",
+        "Espejismos",
+        "Tinieblas",
+        "Llama oscura",
+        "Desafío"
+      ],
+      "note": null
+    },
+    "synopsis": "Ever sigue buscando una forma de romper la maldición que pesa sobre Damen. Aunque ha perdido una esperanza importante, cree que todavía puede encontrar la solución.",
+    "confidence": "high"
+  },
+  {
+    "id": "862980",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los inmortales",
+      "pos": 1,
+      "total": 6,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Tras sobrevivir al accidente que mató a su familia, Ever descubre que puede ver las auras y leer pensamientos. A sus dieciséis años intenta convivir con sus nuevas facultades y su dolor.",
+    "confidence": "high"
+  },
+  {
+    "id": "863675",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los inmortales",
+      "pos": 3,
+      "total": 6,
+      "before": [
+        "Eternidad",
+        "Espejismos"
+      ],
+      "note": null
+    },
+    "synopsis": "Ever y Damen afrontan las consecuencias de una peligrosa trampa. La maldición que pesa sobre ellos amenaza su relación.",
+    "confidence": "high"
+  },
+  {
+    "id": "863677",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los inmortales",
+      "pos": 4,
+      "total": 6,
+      "before": [
+        "Eternidad",
+        "Espejismos",
+        "Tinieblas"
+      ],
+      "note": null
+    },
+    "synopsis": "Ever debe afrontar una difícil decisión que afecta tanto a Damen como a su amiga Haven. La magia y sus consecuencias ponen a prueba sus relaciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "854708",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los inmortales",
+      "pos": 5,
+      "total": 6,
+      "before": [
+        "Eternidad",
+        "Espejismos",
+        "Tinieblas",
+        "Llama oscura"
+      ],
+      "note": null
+    },
+    "synopsis": "Haven busca vengarse de Ever y utiliza su encanto de inmortal para cambiar las jerarquías del instituto. Su antigua amistad se convierte en un peligroso enfrentamiento.",
+    "confidence": "high"
+  },
+  {
+    "id": "271282",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207508",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Una mujer y un hombre que apenas se conocen quedan a la deriva en el mar. Juntos deben encontrar la manera de sobrevivir y regresar a tierra.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257212",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Los animales de una granja se rebelan contra su dueño para construir una sociedad más justa. La fábula satiriza el poder y sus abusos.",
+    "confidence": "high"
+  },
+  {
+    "id": "775455",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Barack Obama narra su búsqueda de identidad y de los orígenes de su familia. Sus recuerdos exploran la raza, la herencia y el sentido de pertenencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "762135",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257183",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una apuesta que se salió de control culminó en un beso y complicó las relaciones de sus protagonistas. Este tercer volumen continúa una historia sobre el amor y el descubrimiento personal.",
+    "confidence": "high"
+  },
+  {
+    "id": "275926",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "886622",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "928920",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Cada verano, los jóvenes de Carp pueden participar en Panic, un juego secreto de desafíos. Los concursantes ponen a prueba sus límites en una competición arriesgada.",
+    "confidence": "high"
+  },
+  {
+    "id": "710735",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "271093",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "238809",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200918",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "717310",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257221",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190914",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Heartstopper",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Nick se siente confundido tras besar a Charlie y teme la reacción de los demás. Ambos intentan comprender lo que sienten y afrontar juntos esa incertidumbre.",
+    "confidence": "high"
+  },
+  {
+    "id": "242882",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "955051",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "770607",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1203500",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283455",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "702452",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "271301",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "283439",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1203508",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Cristina Oñoro presenta un recorrido por la vida y la obra de Jane Austen. La biografía literaria cuenta con ilustraciones de Ana Jarén.",
+    "confidence": "high"
+  },
+  {
+    "id": "764576",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "719195",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "770612",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238799",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238721",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "537595",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "971159",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Dorothy debe morir",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "967876",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "967865",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tres relatos complementan la historia de Auggie Pullman, un niño con una anomalía craneofacial que comienza a ir a la escuela. Julian, Christopher y Charlotte ofrecen sus propias perspectivas.",
+    "confidence": "high"
+  },
+  {
+    "id": "238818",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Ricardo Palma recrea episodios y personajes del pasado peruano en relatos breves. Las tradiciones mezclan historia, leyenda e ironía.",
+    "confidence": "high"
+  },
+  {
+    "id": "238815",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238015",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "868088",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El legado",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "Eragon",
+        "Eldest"
+      ],
+      "note": null
+    },
+    "synopsis": "Eragon debe afrontar revelaciones inquietantes mientras continúa la lucha contra Galbatorix. Acompañado por Saphira, sigue buscando su lugar en el conflicto.",
+    "confidence": "high"
+  },
+  {
+    "id": "868086",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El legado",
+      "pos": 4,
+      "total": 4,
+      "before": [
+        "Eragon",
+        "Eldest",
+        "Brisingr"
+      ],
+      "note": null
+    },
+    "synopsis": "Se acerca el enfrentamiento decisivo contra Galbatorix y su imperio. Eragon, Saphira y sus aliados se preparan para la lucha.",
+    "confidence": "high"
+  },
+  {
+    "id": "911156",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271312",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257184",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Junie B. presume de que tendrá el mejor trabajo del mundo para el Día de las Profesiones. Ahora debe averiguar cuál será.",
+    "confidence": "high"
+  },
+  {
+    "id": "906143",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257194",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este álbum bilingüe explora el valor y la alegría de ser amable con los demás. Todd Parr aborda el tema con humor y sensibilidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "271263",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "26899",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "33876",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238025",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "736251",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "656261",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "531286",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271102",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "254068",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "788074",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254519",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207552",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Gabi es un niño sensible que vive con sus padres y sus tres hermanos mayores en una casa de campo. Sus hermanos disfrutan haciéndole la vida difícil.",
+    "confidence": "high"
+  },
+  {
+    "id": "283427",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "692480",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283418",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "953182",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "986383",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762708",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "291326",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271245",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "568966",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "847559",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "886621",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "El inspector William Monk investiga un caso relacionado con la explotación sexual de menores. La investigación lo enfrenta a delincuentes reincidentes.",
+    "confidence": "high"
+  },
+  {
+    "id": "923802",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "852476",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "El inspector Monk, recién casado, se enfrenta a una nueva investigación. El caso lo lleva a indagar en el Londres victoriano.",
+    "confidence": "high"
+  },
+  {
+    "id": "259042",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762737",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En un diálogo, un banquero expone su paradójica manera de entender el anarquismo. Su razonamiento contrapone sus propias ideas a las de otros anarquistas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257204",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El pez arcoíris invita a explorar los opuestos en el mundo submarino. Este libro bilingüe de cartón introduce conceptos para los más pequeños.",
+    "confidence": "high"
+  },
+  {
+    "id": "1254503",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Blair regresa a su pueblo natal para pasar el verano con su familia, preocupada por la enfermedad de su tía. Allí se reencuentra con su mejor amigo de la infancia y primer amor.",
+    "confidence": "high"
+  },
+  {
+    "id": "868085",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Chicago Stars",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada novela sigue una pareja distinta vinculada al equipo."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "532041",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "887833",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1148608",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Supergatito y Maya enseñan a un grupo de jóvenes ranas a crear sus propias historietas. En el club, los pequeños artistas descubren la colaboración y la imaginación.",
+    "confidence": "high"
+  },
+  {
+    "id": "760596",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": {
+      "name": "El capitán Calzoncillos",
+      "pos": 1,
+      "total": 12,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Jorge y Berto inventan al capitán Calzoncillos, un superhéroe muy peculiar. Una travesura hace que su creación cobre vida de una manera inesperada.",
+    "confidence": "high"
+  },
+  {
+    "id": "760589",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": {
+      "name": "El capitán Calzoncillos",
+      "pos": 2,
+      "total": 12,
+      "before": [
+        "Las aventuras del capitán Calzoncillos"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "760595",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "760593",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "760594",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "760592",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254466",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El Comandante Pastelito y Chispitas unen fuerzas con Hombre Perro para salvar la ciudad de los extraterrestres. En el camino aparecen viejos recuerdos y nuevas amenazas.",
+    "confidence": "high"
+  },
+  {
+    "id": "762762",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un antiguo militante guevarista regresa al Perú quince años después. Mientras realiza un reportaje fotográfico, busca esclarecer una historia de traición.",
+    "confidence": "high"
+  },
+  {
+    "id": "238761",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "272604",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "710978",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Estos poemas evocan paisajes urbanos y el espacio entre la palabra y el silencio. La voz poética explora la herida y la memoria.",
+    "confidence": "high"
+  },
+  {
+    "id": "746800",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "821966",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238093",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta colección reúne 47 poemas breves sobre el paso del tiempo y la memoria. La naturaleza y las estaciones reflejan también el recuerdo de un amor perdido.",
+    "confidence": "high"
+  },
+  {
+    "id": "887831",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "relatos",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Esta selección reúne relatos extraordinarios y cómicos de Poe junto con Las aventuras de Arthur Gordon Pym. Sus páginas combinan misterio, aventura y humor.",
+    "confidence": "high"
+  },
+  {
+    "id": "898394",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "La colección reúne relatos de Edgar Allan Poe como «Ligeia» y «El pozo y el péndulo». Sus historias exploran el miedo, la obsesión y lo inquietante.",
+    "confidence": "high"
+  },
+  {
+    "id": "238806",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Jesusa Palancares recuerda su vida en un México marcado por la pobreza y la Revolución. Su voz relata una trayectoria de lucha y resistencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "552877",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Un pastelero madrileño anota los secretos de su distinguida clientela. Su muerte desencadena una historia que combina intriga policial y humor.",
+    "confidence": "high"
+  },
+  {
+    "id": "944841",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Escipión el Africano",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "La novela sigue los primeros pasos de Publio Cornelio Escipión en la Roma de las guerras púnicas. Su destino se cruza con la amenaza de Aníbal.",
+    "confidence": "high"
+  },
+  {
+    "id": "944842",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Escipión el Africano",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Africanus: el hijo del cónsul"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "944843",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Escipión el Africano",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Africanus: el hijo del cónsul",
+        "Las legiones malditas"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  }
+]

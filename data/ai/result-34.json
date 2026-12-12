@@ -1,0 +1,554 @@
+[
+  {
+    "id": "1197626",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Danny Ryan",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Ciudad en llamas"
+      ],
+      "note": null
+    },
+    "synopsis": "Perseguido por la mafia, la policía y el FBI, Danny Ryan deja la costa Este junto a su familia y los supervivientes de su banda. En Hollywood, los agentes federales vuelven a encontrarlo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1197625",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Danny Ryan",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Ciudad en llamas",
+        "Ciudad de los sueños"
+      ],
+      "note": null
+    },
+    "synopsis": "Danny Ryan ha construido una nueva vida como empresario en Las Vegas. Pero las ambiciones y las amenazas que lo rodean ponen en peligro todo lo que ha conseguido.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166322",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1014432",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido fotográfico por el patrimonio y los paisajes de Chile, desde el desierto de Atacama hasta los glaciares de Tierra del Fuego. También muestra sus costas del Pacífico y las cumbres de los Andes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1005614",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una crónica de los primeros meses de Donald Trump en la Casa Blanca, centrada en las relaciones y tensiones dentro de su equipo. Michael Wolff reconstruye el funcionamiento de la presidencia a partir de testimonios y anécdotas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050378",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1091474",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103129",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Jacqueline Woodson evoca en verso su infancia como niña afroamericana entre el Sur y el Norte de Estados Unidos. Sus recuerdos familiares se entrelazan con las transformaciones sociales de la época.",
+    "confidence": "high"
+  },
+  {
+    "id": "1025569",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Bob Woodward examina el funcionamiento de la Casa Blanca durante la presidencia de Donald Trump. La investigación retrata las decisiones y disputas de su entorno político.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084200",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "A partir de entrevistas y otras fuentes, Bob Woodward examina la presidencia de Donald Trump y las decisiones de su administración. El libro aborda, entre otros acontecimientos, la respuesta a la pandemia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140511",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Virginia Woolf reflexiona sobre las condiciones materiales y sociales que han limitado la escritura de las mujeres. Defiende la importancia de la independencia económica y de un espacio propio para crear.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181773",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Virginia Woolf imagina la vida de Flush, el perro de la poeta Elizabeth Barrett Browning. A través de sus experiencias ofrece una mirada singular a la sociedad victoriana.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140499",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En el transcurso de un día, Clarissa Dalloway prepara una recepción mientras sus recuerdos y cambios de ánimo la llevan a revisitar su pasado. La novela explora su vida interior y sus relaciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140544",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Seis amigos recorren el camino de la infancia a la madurez. Sus voces interiores componen una exploración poética de la identidad, el paso del tiempo y la amistad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140555",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Andrea Wulf reconstruye la vida intelectual del círculo de Jena y el nacimiento del primer romanticismo alemán. El libro explora cómo sus ideas transformaron la concepción del yo y de la libertad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1153825",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "La muerte de una mujer en una habitación cerrada plantea un enigma en una mansión de las Tierras Altas escocesas. El doctor Eustace Hailey intenta esclarecer lo ocurrido.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023495",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "Un científico viaja a una isla de Micronesia y estudia un fenómeno que parece desafiar los límites de la vida humana. Su relato plantea preguntas sobre la ciencia, la ambición y la explotación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1116045",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "Una extensa narración presenta tres versiones de Estados Unidos a lo largo de tres siglos, desde 1893 hasta 2093. Sus historias exploran el amor, las clases sociales y el sueño americano.",
+    "confidence": "high"
+  },
+  {
+    "id": "1148622",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Empíreo",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Violet Sorrengail ingresa en una academia militar donde deberá formarse como jinete de dragones. Allí afronta pruebas peligrosas, rivalidades y vínculos inesperados.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194680",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Empíreo",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Alas de sangre"
+      ],
+      "note": null
+    },
+    "synopsis": "Tras superar su primer año en la academia de guerra de Basgiath, Violet descubre que el verdadero entrenamiento apenas comienza. Un vicecomandante está dispuesto a hacerla fracasar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194679",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Empíreo",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Alas de sangre",
+        "Alas de hierro"
+      ],
+      "note": null
+    },
+    "synopsis": "Mientras la guerra continúa, Violet está dispuesta a correr grandes riesgos para salvar a quien ama. Su búsqueda la enfrenta a nuevos desafíos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103100",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Desengañada del amor tras la infidelidad de su padre, Evie recibe de una desconocida un libro de baile y adquiere un poder insólito. A partir de entonces puede ver cómo se desarrollan las historias amorosas de otras personas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044391",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En el Berlín Este de 1975, Karin Müller y Wesner Tilsner investigan la muerte de una adolescente cerca del Muro. La versión inicial apunta a una patrulla fronteriza, pero el caso exige una investigación más profunda.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023414",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una crónica de aliento alquímico sigue a Zenón, médico y pensador, en una Europa atravesada por conflictos religiosos e intelectuales. La novela explora la búsqueda del conocimiento y los límites impuestos a la libertad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023430",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": "Este volumen reúne tres obras de Marguerite Yourcenar. En la primera, un joven escribe a su esposa para explicarle su partida tras luchar contra su homosexualidad; la tercera explora la relación entre tres personas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1054222",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Ziauddin Yousafzai relata cómo cuestionó las tradiciones patriarcales con las que creció en Pakistán. También cuenta su lucha por la igualdad y la educación de las niñas, incluida su hija Malala.",
+    "confidence": "high"
+  },
+  {
+    "id": "1146307",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Lea Ypi recuerda su infancia y juventud en Albania durante la caída del régimen comunista y la transición posterior. Desde su experiencia familiar reflexiona sobre los distintos significados de la libertad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1089998",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166362",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una vampira llega a Buenos Aires y atraviesa el tiempo entre deseo y soledad. Su historia se cruza con la de una mujer enfrentada a sus propias pérdidas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023411",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023426",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166335",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Aurora regresa a un pueblo de Colorado en busca de un nuevo comienzo. Allí su camino se cruza con el de Rhodes, un hombre reservado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050166",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1136337",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084056",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023478",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110658",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1040388",
+    "category": "idiomas",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1074614",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103118",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144587",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166366",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1194657",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181811",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1026861",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tras la muerte de su madre y el abandono de su padre, los cinco hermanos Dunbar quedan al cuidado del mayor, Matthew. Rodeados de animales y con pocas reglas, intentan salir adelante juntos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1198782",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En esta novela inacabada, una joven austríaca conoce en Suiza a un socialista francés de su edad. Su historia se sitúa en una Europa marcada por las guerras y los cambios de la primera mitad del siglo XX.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166403",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044799",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Dos más dos",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1163039",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023445",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  }
+]

@@ -1,0 +1,1525 @@
+[
+  {
+    "id": "1047690",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Ocho historias breves presentan a Touffik, un erizo a veces celoso, y a sus amigos. Entre ellos está Roberto, un simpático mono.",
+    "confidence": "high"
+  },
+  {
+    "id": "1157963",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Rebecca, una actriz, y Oscar, un escritor bloqueado, intercambian mensajes en los que también cobra protagonismo Zoé, una joven feminista. Sus voces se cruzan en una historia sobre amistad, redes sociales y violencia sexual.",
+    "confidence": "high"
+  },
+  {
+    "id": "1070411",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Auden decide pasar el verano con su padre, su nueva esposa y el bebé de ambos. La estancia le ofrece una oportunidad inesperada de vivir experiencias distintas a las que había planeado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099130",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Louna ha crecido viendo a su madre y a William organizar bodas para toda clase de parejas. Un trabajo de verano la acerca de nuevo al mundo del amor y las celebraciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194666",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Unos pies dentro de zapatillas aparecen flotando en el Sena frente al 36 del quai des Orfèvres. Un equipo policial, apoyado por una división especializada, investiga el macabro hallazgo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1024530",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023476",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "A principios del siglo XX, un tigre aterroriza a los campesinos de Siberia. El zar ofrece una recompensa que atrae a numerosos cazadores.",
+    "confidence": "high"
+  },
+  {
+    "id": "1013127",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En 1994, varios asesinatos sacuden una localidad costera de los Hamptons y dos jóvenes policías se hacen cargo de la investigación. Años después, la periodista Stephanie Mailer cuestiona lo ocurrido y desaparece.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074606",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un asesinato cometido en un hotel de los Alpes suizos permanece sin resolver durante años. Cuando un escritor se aloja allí, se ve arrastrado al misterio.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128250",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Marcus Goldman",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "La verdad sobre el caso Harry Quebert",
+        "El libro de los Baltimore"
+      ],
+      "note": null
+    },
+    "synopsis": "El hallazgo del cadáver de Alaska Sanders conmociona a una pequeña localidad de Nuevo Hampshire. Años después, el escritor Marcus Goldman y el sargento Perry Gahalowood vuelven a investigar el caso.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194682",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Joséphine participa en una excursión escolar al zoo pocos días antes de Navidad. La visita termina en una catástrofe cuyas circunstancias no están claras.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207540",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "humor",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Carl el Mazmorrero",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Carl el Mazmorrero"
+      ],
+      "note": null
+    },
+    "synopsis": "Carl y la princesa Donut continúan su avance por una mazmorra de dieciocho niveles. Al llegar al tercer nivel junto a Mongo, deben tomar nuevas decisiones para seguir adelante.",
+    "confidence": "high"
+  },
+  {
+    "id": "1200917",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "humor",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Carl el Mazmorrero",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Las construcciones humanas se derrumban y la Tierra se convierte en una gigantesca mazmorra llena de trampas y monstruos. Algunos supervivientes se aventuran en sus niveles para tratar de sobrevivir.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023554",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una hechicera debe elegir entre sus poderes y una vida corriente. En esa vida también podría encontrar el amor.",
+    "confidence": "high"
+  },
+  {
+    "id": "1009041",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Durante la Segunda Guerra Mundial, Marie-Laure huye de París con su padre y se refugia en Saint-Malo. Su padre lleva consigo un valioso diamante que debe proteger.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099067",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En la Constantinopla de 1453, la huérfana Anna vive mientras la ciudad se prepara para un asedio. Siglos después, en una biblioteca de Idaho, Zeno ensaya una obra con un grupo de actores.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074580",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Cici, un cuento de hada",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084032",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Cici, un cuento de hada",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Créele a tus ojos"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257189",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Stella Díaz",
+      "pos": 1,
+      "total": 5,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Stella Díaz quiere hacerse amiga de Stanley, un chico nuevo de su clase. Pero su timidez hace que acercarse a él no sea tan fácil como quisiera.",
+    "confidence": "high"
+  },
+  {
+    "id": "1116053",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Humberto Peñaloza, antiguo secretario de un senador, vive bajo una identidad falsa en una casa de reclusas. Allí se mezclan curanderas, alcahuetas y brujas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1116041",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181692",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110680",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un joven comete un asesinato y debe enfrentarse al peso de su conciencia. La novela explora la responsabilidad individual y la culpa.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099071",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un joven comete un asesinato y debe enfrentarse al peso de su conciencia. La novela explora la responsabilidad individual y la culpa.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181778",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Sor Holiday",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Un incendio provocado sacude la escuela católica de Saint-Sebastian. La tenaz sor Holiday decide descubrir al responsable y devolver la paz a la comunidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1039758",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos",
+      "relatos"
+    ],
+    "saga": {
+      "name": "Sherlock Holmes",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Estudio en escarlata",
+        "El signo de los cuatro"
+      ],
+      "note": "Cada relato presenta una investigación independiente."
+    },
+    "synopsis": "Doce relatos reúnen algunas de las investigaciones de Sherlock Holmes. El detective y su compañero Watson se enfrentan a casos diversos mediante la observación y la deducción.",
+    "confidence": "high"
+  },
+  {
+    "id": "1038718",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos"
+    ],
+    "saga": {
+      "name": "Sherlock Holmes",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "El volumen reúne las dos primeras novelas del detective."
+    },
+    "synopsis": "Este volumen reúne las dos primeras novelas de Sherlock Holmes. En ellas el detective y el doctor Watson investigan crímenes llenos de enigmas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1069107",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos",
+      "relatos"
+    ],
+    "saga": {
+      "name": "Sherlock Holmes",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Estudio en escarlata",
+        "El signo de los cuatro"
+      ],
+      "note": "Cada relato presenta una investigación independiente."
+    },
+    "synopsis": "Doce relatos reúnen algunas de las investigaciones de Sherlock Holmes. El detective y su compañero Watson se enfrentan a casos diversos mediante la observación y la deducción.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084195",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos",
+      "relatos"
+    ],
+    "saga": {
+      "name": "Sherlock Holmes",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Estudio en escarlata",
+        "El signo de los cuatro",
+        "Las aventuras de Sherlock Holmes"
+      ],
+      "note": "Cada relato presenta una investigación independiente."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086763",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Fionn es el nuevo guardián de las tormentas de Arranmore. Cuando monstruos sin alma llegan a la isla para resucitar a Morrigan, descubre que su magia lo ha abandonado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1012048",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Tras ser abandonada por su marido, Blanca acepta un puesto de archivista en una universidad de California. Allí conoce a Carter, un joven profesor involucrado en una causa local.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044170",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170098",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181775",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181774",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084192",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144651",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "clasicos",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Robin Hood vive en el bosque de Sherwood, donde combate las injusticias de la Inglaterra medieval. Su fama crece por arrebatar bienes a los ricos para ayudar a los pobres.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166346",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "clasicos",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Edmond Dantès es encarcelado injustamente por una conspiración de rivales celosos. Tras escapar y encontrar un tesoro, adopta la identidad del conde de Montecristo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181787",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128341",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Algo oscuro y sagrado",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061724",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tras mudarse a Brooklyn, Izzy siente que se aleja de su familia y de su hermano gemelo. Allí conoce a Tristan, un joven prodigio del ajedrez.",
+    "confidence": "high"
+  },
+  {
+    "id": "1031003",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140569",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un hombre acompaña a su padre durante sus últimos días en el hospital. Aprovecha para preguntarle por su cuaderno de recetas y por asuntos familiares que quedaron sin aclarar.",
+    "confidence": "high"
+  },
+  {
+    "id": "989566",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271296",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187552",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este poemario revisita la creación de la bomba atómica desde perspectivas femeninas. Entre sus voces aparecen mujeres vinculadas a quienes participaron en el proyecto.",
+    "confidence": "high"
+  },
+  {
+    "id": "1057289",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144599",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En los Estados Unidos de los años treinta, la crisis económica sacude al país. En ese contexto destaca un magnate de las finanzas y heredero de una familia de industriales.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023388",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Diez relatos recorren barrios de Santo Domingo y comunidades desfavorecidas de Nueva Jersey. Sus historias se asoman a la experiencia de una familia dominicana y a la vida entre ambos lugares.",
+    "confidence": "high"
+  },
+  {
+    "id": "1086736",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Indira Ramos",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En Madrid, Gustavo Fonseca es condenado por el asesinato de su esposa. Un año después, su padre Ramón secuestra a varias personas para exigir que se revise el caso.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181746",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116001",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Indira Ramos",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "El buen padre"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170085",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170092",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034693",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "En 1992, un grupo de periodistas de Milán prepara un periódico concebido para ejercer presión. Al investigar asuntos relacionados con Mussolini, los periodistas se ven envueltos en una trama peligrosa.",
+    "confidence": "high"
+  },
+  {
+    "id": "1038710",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103101",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089992",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099066",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034679",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El fin de los tiempos",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En un mundo devastado por ángeles, Penryn busca desesperadamente a su hermana pequeña, que ha sido secuestrada. Su recorrido la obliga a sobrevivir entre los peligros de una ciudad destruida.",
+    "confidence": "high"
+  },
+  {
+    "id": "1035879",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El fin de los tiempos",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Ángeles caídos"
+      ],
+      "note": null
+    },
+    "synopsis": "Penryn continúa su lucha por sobrevivir en un mundo asolado por los ángeles. Junto a su familia, deberá afrontar nuevas amenazas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1035882",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El fin de los tiempos",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Ángeles caídos",
+        "El mundo del mañana"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144627",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144583",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140481",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099126",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207507",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1014246",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En Los Ángeles, dos policías investigan el brutal asesinato de una joven conocida como la Dalia Negra. El caso los arrastra al lado más oscuro de la ciudad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194661",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En Los Ángeles, en 1962, la muerte de Marilyn Monroe coincide con el secuestro de una actriz de serie B. El jefe de policía pide ayuda para abordar lo sucedido.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181714",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Evie Porter trabaja para un misterioso empleador que le ha fabricado una identidad. Su misión consiste en infiltrarse en la vida de Ryan Sumner, pero una aparición inesperada complica sus planes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181748",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Para escapar de unos chicos que lo persiguen, Bastián descubre un libro fascinante. Su lectura lo conduce al reino de Fantasía, amenazado por la Nada.",
+    "confidence": "high"
+  },
+  {
+    "id": "1056885",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido fotográfico descubre la diversidad de paisajes y culturas de Guatemala. Entre los lugares retratados figuran Tikal y el lago de Atitlán.",
+    "confidence": "high"
+  },
+  {
+    "id": "988383",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057303",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1070381",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140508",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1077864",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Gaspar ha heredado un don que, como a su padre, lo vincula a una misteriosa sociedad secreta. Tras la extraña desaparición de su madre, padre e hijo afrontan la amenaza que los rodea.",
+    "confidence": "high"
+  },
+  {
+    "id": "1174014",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": "Esta colección reúne relatos de apariciones y sucesos inquietantes. Sus protagonistas se enfrentan a fantasmas y a fuerzas que irrumpen en su vida cotidiana.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181806",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170014",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044233",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074507",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116002",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095505",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116059",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170053",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1104840",
+    "category": "referencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una colección reúne 150 objetos curiosos que el autor llama «vistemboirs». Presentados como en un museo imaginario, estos utensilios testimonian distintas historias y formas de vida.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084209",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116048",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "788081",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Como agua para chocolate",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En el México de principios del siglo XX se desarrolla una intensa historia de amor. La narración entrelaza la vida familiar con la cocina y sus recetas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023407",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Como agua para chocolate",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Como agua para chocolate"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184476",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Como agua para chocolate",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Como agua para chocolate",
+        "El diario de Tita"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184623",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Como agua para chocolate",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Como agua para chocolate"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "706796",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Como agua para chocolate",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En el México de principios del siglo XX se desarrolla una intensa historia de amor. La narración entrelaza la vida familiar con la cocina y sus recetas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099062",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Regina está decidida a ser solo amiga de Tahoe, un conocido seductor que también la atrae. Al comenzar una relación con otra persona, espera dejar atrás ese sentimiento.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128342",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1003068",
+    "category": "idiomas",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una historia bilingüe propone a lectores jóvenes una inmersión gradual en el español. La trama combina suspense, viajes y amistad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181735",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153814",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084066",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1173999",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Patas",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1076775",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "872860",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044404",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "En la Granada de finales del siglo XVI se desarrolla una historia de amor. La novela retrata las tensiones de su época a través de una amplia trama histórica.",
+    "confidence": "high"
+  },
+  {
+    "id": "1034725",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": {
+      "name": "La catedral del mar",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En la Barcelona medieval, la construcción de Santa María del Mar acompaña el destino de dos amigos. Sus vidas transcurren en una época marcada por profundas dificultades.",
+    "confidence": "high"
+  },
+  {
+    "id": "1034695",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": {
+      "name": "La catedral del mar",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "La catedral del mar"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1031006",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "La catedral del mar",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Esta adaptación gráfica se sitúa en la Barcelona medieval, durante la construcción de Santa María del Mar. Dos amigos siguen caminos distintos en una época de grandes dificultades.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044379",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044806",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123145",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En 1856, cientos de mujeres y niñas africanas llegan a Cuba para trabajar en condiciones de esclavitud. Entre ellas está Kaweka, una niña de once años destinada a una plantación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190877",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1146308",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184497",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "La hermanita de las niñeras",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "La bruja de Karen",
+        "Los patines de Karen",
+        "El peor día de Karen",
+        "El club de los gatitos de Karen"
+      ],
+      "note": null
+    },
+    "synopsis": "Esta novela gráfica pertenece a una serie derivada de El club de las niñeras. En ella, Karen vive una aventura relacionada con la fotografía escolar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1076761",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "La hermanita de las niñeras",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La bruja de Karen"
+      ],
+      "note": null
+    },
+    "synopsis": "Esta novela gráfica pertenece a una serie derivada de El club de las niñeras. Karen vive una aventura en torno a sus patines.",
+    "confidence": "high"
+  },
+  {
+    "id": "1095515",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "La hermanita de las niñeras",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "La bruja de Karen",
+        "Los patines de Karen"
+      ],
+      "note": null
+    },
+    "synopsis": "Esta novela gráfica pertenece a una serie derivada de El club de las niñeras. Karen se enfrenta a un día especialmente difícil.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110685",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "La hermanita de las niñeras",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "La bruja de Karen",
+        "Los patines de Karen",
+        "El peor día de Karen"
+      ],
+      "note": null
+    },
+    "synopsis": "Esta novela gráfica pertenece a una serie derivada de El club de las niñeras. En esta entrega, Karen se interesa por los gatos y los clubes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1069092",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "La hermanita de las niñeras",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Esta novela gráfica pertenece a una serie derivada de El club de las niñeras. Karen sospecha que una de sus vecinas podría ser una bruja.",
+    "confidence": "high"
+  },
+  {
+    "id": "1069116",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una investigación periodística conduce a Ronan Farrow hasta las denuncias contra el productor Harvey Weinstein. El libro examina los esfuerzos por silenciar a las víctimas de acoso.",
+    "confidence": "high"
+  },
+  {
+    "id": "1007377",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1007378",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1002299",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170043",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166391",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1186999",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1064596",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044217",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Cangrejito es un crustáceo de mal humor que comparte aventuras con Plancton, una camarona entusiasta. Sus encuentros dan lugar a historias cómicas para primeros lectores.",
+    "confidence": "high"
+  },
+  {
+    "id": "1054156",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Cangrejito y la entusiasta Plancton protagonizan nuevas historias humorísticas. Esta vez, el juego forma parte de sus aventuras.",
+    "confidence": "high"
+  },
+  {
+    "id": "1047681",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054195",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044354",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  }
+]

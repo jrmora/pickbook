@@ -1,0 +1,1487 @@
+[
+  {
+    "id": "1023533",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En los años cincuenta, dos jóvenes falangistas viven una amistad marcada por la traición en el protectorado español de Tetuán. Su historia transcurre mientras Argelia se agita y Marruecos aspira a la independencia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140468",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En el Nápoles anterior a la Revolución francesa, las vidas de sir William Hamilton y Emma inspiran una crónica histórica. La novela entrelaza sus relaciones personales con el ambiente de la época.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1104915",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Cientos de fotografías muestran la diversidad de los paisajes de Irlanda. El recorrido abarca desde los pastos de Connemara hasta las islas de Arán.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1206388",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un panorama ilustrado recorre la vida y la obra del pintor Chaïm Soutine, emigrado a Francia. El libro comenta su pintura colorida y sus humildes orígenes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1004983",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Russell Green disfruta de su trabajo en publicidad y de su vida familiar en Charlotte. Cuando su matrimonio se rompe, debe afrontar una nueva etapa junto a su hija.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1057351",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Hope Anderson vuelve a la casa familiar de Sunset Beach tras conocer la enfermedad de su padre. Allí se cruza con Tru Walls, en un momento decisivo de su vida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1203485",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Tras la muerte de su hermana, el arquitecto Tate Donovan queda inquieto por una última confidencia. Ella le aseguró haberle transmitido su capacidad de ver a los muertos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1153800",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Britney Spears repasa su vida y reflexiona sobre la música, el amor y la libertad. Entre otros episodios, cuenta su lucha para liberarse de la tutela de su padre.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1197599",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En 1940, los padres de Beatrix la envían desde Londres a Estados Unidos para protegerla de los bombardeos. En Boston, una familia la acoge y comienza para ella una vida lejos de casa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1061762",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084218",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Binky",
+      "pos": 1,
+      "total": 5,
+      "before": [],
+      "note": "Las aventuras del gato Binky se pueden leer por separado."
+    },
+    "synopsis": "Binky es un gato intrépido que sueña con conquistar el espacio. Para lograrlo, construye una nave y se somete a un riguroso entrenamiento.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099059",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Binky",
+      "pos": 2,
+      "total": 5,
+      "before": [
+        "Binky, agente espacial"
+      ],
+      "note": "Las aventuras del gato Binky se pueden leer por separado."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144606",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "La llegada de una gatita obliga a Binky a compartir su hogar y su estación espacial. Desconcertado, se pregunta si la recién llegada tendrá una misión secreta.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1116060",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Enola Holmes",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada misterio es independiente, aunque la historia personal de Enola avanza."
+    },
+    "synopsis": "El día que cumple catorce años, Enola Holmes descubre que su madre ha desaparecido sin dejar explicaciones. Decidida a encontrar respuestas, inicia su propia investigación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1119045",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Enola Holmes",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El caso del marqués desaparecido",
+        "El caso de la dama zurda"
+      ],
+      "note": "Cada misterio es independiente, aunque la historia personal de Enola avanza."
+    },
+    "synopsis": "En el Londres de 1889, Enola Holmes sigue intentando desenvolverse sola tras la desaparición de su madre. Su ingenio detectivesco vuelve a ponerse a prueba ante un misterio relacionado con unos extraños ramos de flores.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1119026",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Enola Holmes",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "El caso del marqués desaparecido",
+        "El caso de la dama zurda",
+        "El caso de los extraños ramos de flores"
+      ],
+      "note": "Cada misterio es independiente, aunque la historia personal de Enola avanza."
+    },
+    "synopsis": "Enola dirige su propia agencia de detectives en el Londres de 1889. Mientras busca preservar su independencia frente a sus hermanos, se enfrenta a un nuevo caso.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1123170",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Enola Holmes",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "El caso del marqués desaparecido",
+        "El caso de la dama zurda",
+        "El caso de los extraños ramos de flores",
+        "El caso del abanico rosa"
+      ],
+      "note": "Cada misterio es independiente, aunque la historia personal de Enola avanza."
+    },
+    "synopsis": "En el Londres de 1889, Enola lleva casi un año al frente de su agencia de detectives. La joven sigue empeñada en mantenerse independiente de sus hermanos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1124375",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Enola Holmes",
+      "pos": 6,
+      "total": null,
+      "before": [
+        "El caso del marqués desaparecido",
+        "El caso de la dama zurda",
+        "El caso de los extraños ramos de flores",
+        "El caso del abanico rosa",
+        "El caso del pictograma"
+      ],
+      "note": "Cada misterio es independiente, aunque la historia personal de Enola avanza."
+    },
+    "synopsis": "Enola Holmes regresa para afrontar un nuevo misterio. Su inteligencia y su espíritu aventurero la ayudan a abrirse camino como detective.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1158003",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Para poner fin a una larga guerra, Isolde de Lara debe casarse con el rey vampiro Adrian y matarlo. Cuando su intento fracasa, queda atrapada en una peligrosa relación con él.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1116047",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074579",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En los Estados Unidos de los años sesenta, cuatro músicos fundan el grupo Redbone. Esta novela gráfica cuenta su trayectoria y su compromiso con las causas indígenas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1074615",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023494",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "La ruptura de un matrimonio deja heridas que persisten durante años. A través de distintas voces, la novela explora los lazos y resentimientos de una familia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023406",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034651",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034684",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Cuatro mujeres comparten un apartamento en Nueva York y afrontan sus respectivos desafíos personales y profesionales. La convivencia fortalece una amistad que las acompaña en los momentos difíciles.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095542",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Alexandra Wickham, una joven de la aristocracia inglesa, quiere ser útil ante la inminencia de una nueva guerra mundial. Enfermera voluntaria y políglota, se enfrenta a un futuro muy distinto del que esperaba.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110669",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128328",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Eleanor y Alexander se casan en 1929, poco antes de que el desplome bursátil altere sus vidas. La pareja conserva el vestido de novia, que pasa a formar parte de la historia familiar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1116035",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1146302",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166312",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Winona Farmington renuncia a sus estudios para cuidar de su madre enferma en Michigan. Años después, se encuentra atrapada en una vida muy distinta de la que había imaginado.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1190912",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166406",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "El lujoso hotel parisino Louis XVI reabre tras cuatro años de reformas. Una muerte y una urgencia médica empañan la celebración y alteran la estancia de sus huéspedes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181791",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Véronique, una cotizada modelo de 22 años, se dispone a viajar a Miami cuando unos terroristas atacan el aeropuerto de Bruselas. La tragedia sacude la vida que conocía.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1194676",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Desde la muerte de sus padres, Cosima Saverio se dedica al negocio familiar de marroquinería y cuida de su familia en Venecia. También debe atender las necesidades de su hermana Allegra y mantener el palacio familiar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1207483",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Preston y Constance Whittier viajan a los Alpes para su escapada anual de invierno. Una avalancha deja a sus hijos enfrentados al duelo y a la pérdida de sus padres.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1203519",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181729",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Nadia McCarthy disfruta de su vida familiar entre París y Normandía junto a su marido, un escritor de éxito, y sus hijos. La publicación de unas fotografías de Nicolas amenaza esa tranquilidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1144613",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128534",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038697",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un pescador pobre encuentra una perla extraordinaria que promete transformar la vida de su familia. La noticia despierta fuerzas peligrosas a su alrededor.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1084194",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Julien Sorel, joven ambicioso y preceptor de los hijos de los Rênal, busca ascender en la sociedad. Sus aspiraciones y su relación con la señora de Rênal lo sitúan ante decisiones difíciles.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099089",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1162979",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "humor",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Los Cunningham se reúnen en un hotel aislado en la montaña, aunque apenas se soportan y todos han matado alguna vez. Cuando una tormenta los deja allí, empiezan a sucederse muertes sospechosas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044368",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "El abogado Utterson intenta descubrir qué relación une a su amigo, el doctor Jekyll, con el inquietante señor Hyde. Su investigación lo conduce a un misterio de atmósfera sombría.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1163070",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Ravenhood",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Cecelia llega a Triple Falls para pasar un año que imagina tedioso, entre el trabajo y las cenas con un padre al que apenas conoce. Su estancia le abrirá las puertas a un entorno lleno de secretos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1163038",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Ravenhood",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Vuelo"
+      ],
+      "note": null
+    },
+    "synopsis": "Sin noticias de Sean y Dominic, Cecelia espera el final de su estancia en Triple Falls. Mientras tanto, no consigue dejar de pensar en el verano que compartieron.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1144639",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los soñadores",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144640",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los soñadores",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Llama al halcón"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1039766",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "El joven abogado Jonathan Harker viaja a Transilvania para conocer al conde Drácula. Pronto se ve envuelto en una amenaza que alcanza también a quienes ha dejado en Inglaterra.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181780",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "terror",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1148632",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En el Londres de 1799, Dora Blake sueña con ser joyera mientras lidia con su tío, que ronda la tienda de antigüedades de sus difuntos padres. La llegada de un misterioso cargamento despierta sus sospechas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099605",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En 1972, tres fareros desaparecen de un remoto faro de Cornualles. Veinte años después, sus parejas siguen intentando comprender lo sucedido cuando conocen a un escritor.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1207555",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023550",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023466",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Avery Dennis no entiende por qué sus relaciones con los chicos siempre terminan mal. Para averiguarlo, decide entrevistar a todos sus ex, incluso a los de la infancia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140527",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116058",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Lucy Barton",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Me llamo Lucy Barton",
+        "Todo es posible"
+      ],
+      "note": "Los libros comparten personajes y pueden leerse por separado."
+    },
+    "synopsis": "Lucy Barton y su exmarido William han mantenido un vínculo estrecho. Cuando él le propone investigar un secreto familiar, el viaje lleva a Lucy a reflexionar sobre su relación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1194671",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Lucy Barton",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Los libros comparten personajes y pueden leerse por separado."
+    },
+    "synopsis": "Durante una hospitalización, Lucy recibe la visita de su madre, a quien no veía desde hacía mucho tiempo. La conversación despierta recuerdos de pobreza y de su infancia familiar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1115997",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Olive Kitteridge",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Olive Kitteridge"
+      ],
+      "note": "Los libros comparten a la protagonista y el entorno de Crosby."
+    },
+    "synopsis": "En la localidad costera de Crosby, Olive Kitteridge comienza una nueva etapa como viuda y profesora jubilada. Sus relaciones con quienes la rodean siguen marcando la vida de la comunidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023537",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "Los Médici",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "Una dinastía al poder",
+        "Un hombre al poder"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170063",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023529",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "Los Médici",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023532",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "Los Médici",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "Una dinastía al poder"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1137217",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023441",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1016589",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1083966",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "912894",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181710",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099077",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Henry Page nunca se ha enamorado y Grace no se parece a la chica que imaginaba. A pesar de sus diferencias, siente una creciente atracción por ella.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103127",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144656",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un pintor relata en un monólogo intenso sus emociones y obsesiones. Su mirada sobre el mundo revela una inquietante forma de razonar y de vivir el amor.",
+    "confidence": "medium"
+  },
+  {
+    "id": "788072",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un pintor relata en un monólogo intenso sus emociones y obsesiones. Su mirada sobre el mundo revela una inquietante forma de razonar y de vivir el amor.",
+    "confidence": "medium"
+  },
+  {
+    "id": "271304",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un pintor relata en un monólogo intenso sus emociones y obsesiones. Su mirada sobre el mundo revela una inquietante forma de razonar y de vivir el amor.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1177290",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050201",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099057",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099075",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099052",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1090005",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1016415",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Julia y Olga, hijas de emigrantes mexicanos, sienten el peso de las expectativas familiares de formas distintas. Cuando Olga muere, Julia debe afrontar la pérdida mientras intenta encontrar su propio camino.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181759",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Séneca reflexiona sobre la clemencia como virtud del gobernante y sobre el ejercicio del poder. Dirigido a Nerón, el tratado plantea cuestiones de ética política.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110712",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084166",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050133",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061694",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "George Takei relata su infancia como estadounidense de ascendencia japonesa durante la Segunda Guerra Mundial. La novela gráfica aborda el internamiento forzoso de su familia y de miles de personas en Estados Unidos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181694",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181727",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Una niña de doce años desea vengar el asesinato de su hermano, ocurrido cuando ella era un bebé. Su búsqueda la enfrenta a una tragedia que aún pesa sobre su familia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1013133",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Raina viaja hacia Colorado con su madre, su hermana Amara y su hermano pequeño. Las vacaciones familiares ponen a prueba la convivencia entre las dos hermanas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1057294",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Después de sufrir una indigestión, Raina, de diez años, teme volver a vomitar. Esa preocupación empieza a interferir en su vida cotidiana y en su relación con la comida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1055710",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Kristy, Mary Anne, Claudia y sus amigas forman un club de cuidadoras en esta adaptación al cómic. Una discusión pone a prueba la amistad del grupo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1054213",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El club de las baby-sitters",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Adaptación al cómic de la serie sobre el club de cuidadoras."
+    },
+    "synopsis": "Kristy y sus amigas crean un club de cuidadoras para atender a niños de su comunidad. Esta adaptación al cómic sigue sus primeras aventuras juntas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1074602",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Claudia y sus amigas comparten las aventuras de un club de cuidadoras. El libro adapta sus historias a la novela gráfica.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1177304",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061684",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061682",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061683",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054167",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054168",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086740",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Beth Harmon descubre su extraordinario talento para el ajedrez mientras crece en un orfanato. Su ascenso en un mundo dominado por hombres convive con una difícil lucha contra sus adicciones.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1144609",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "Un visitante de otro planeta llega a la Tierra con una misión vital para su pueblo. Bajo una identidad humana, intenta reunir los recursos necesarios mientras conoce la sociedad terrestre.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1123182",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050485",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Bri, de dieciséis años, sueña con triunfar como rapera. Cuando su madre pierde el trabajo y la familia afronta la amenaza de desahucio, su sueño adquiere una nueva urgencia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1074627",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 8,
+      "total": 8,
+      "before": [
+        "Harry Potter y la piedra filosofal",
+        "Harry Potter y la cámara secreta",
+        "Harry Potter y el prisionero de Azkaban",
+        "Harry Potter y el cáliz de fuego",
+        "Harry Potter y la Orden del Fénix",
+        "Harry Potter y el misterio del príncipe",
+        "Harry Potter y las reliquias de la Muerte"
+      ],
+      "note": "Obra de teatro ambientada después de las siete novelas."
+    },
+    "synopsis": "Albus Potter comienza sus estudios en Hogwarts bajo el peso del célebre apellido familiar. El hijo de Harry teme no estar a la altura y se enfrenta a sus propias inseguridades.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1074573",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1194699",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "humor",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140532",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Más de cien expertos, escritores y activistas examinan la crisis ecológica. Sus textos abordan fenómenos extremos, subida del nivel del mar, contaminación y otros desafíos ambientales.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1000417",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1085265",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una refugiada vietnamita que llegó a Quebec de niña recuerda su vida a través de una serie de estampas. El relato combina memoria, desplazamiento y autoficción.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140471",
+    "category": "referencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1026793",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El agente de Interpol Chase Devineaux sigue la pista de Carmen Sandiego, una ladrona que viaja por el mundo. Su investigación tropieza con la dificultad de atraparla.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1076766",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Ruina",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1003673",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Reiniciados",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "A los doce años, Wren muere por tres disparos y despierta 178 minutos después convertida en una reiniciada. Su nueva condición la sitúa en un mundo donde quienes regresan de la muerte son temidos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1061714",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Ruina",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Ruina",
+        "Venganza"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1076767",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Ruina",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Ruina"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1055150",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una narradora viajera reúne historias y reflexiones sobre el movimiento, el cuerpo y la condición humana. Sus fragmentos enlazan destinos y épocas diferentes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1061727",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Anna Karenina se enamora del conde Vronski en una sociedad rusa regida por estrictas convenciones. En paralelo, la novela sigue a Levin en su búsqueda de sentido y felicidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1005621",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005603",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1007367",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1007372",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El pequeño Spirou",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Son álbumes de humor con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005532",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El pequeño Spirou",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "¡Di buenos días a la señora!"
+      ],
+      "note": "Son álbumes de humor con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005582",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El pequeño Spirou",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "¡Di buenos días a la señora!",
+        "¿Te ayudo con mi dedo?"
+      ],
+      "note": "Son álbumes de humor con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005619",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El pequeño Spirou",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "¡Di buenos días a la señora!",
+        "¿Te ayudo con mi dedo?",
+        "Pero, ¿qué estás haciendo?"
+      ],
+      "note": "Son álbumes de humor con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005526",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El pequeño Spirou",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "¡Di buenos días a la señora!",
+        "¿Te ayudo con mi dedo?",
+        "Pero, ¿qué estás haciendo?",
+        "¡Es por tu bien, cariño!"
+      ],
+      "note": "Son álbumes de humor con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005533",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El pequeño Spirou",
+      "pos": 6,
+      "total": null,
+      "before": [
+        "¡Di buenos días a la señora!",
+        "¿Te ayudo con mi dedo?",
+        "Pero, ¿qué estás haciendo?",
+        "¡Es por tu bien, cariño!",
+        "«Gracias», ¿de qué?"
+      ],
+      "note": "Son álbumes de humor con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005550",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El pequeño Spirou",
+      "pos": 7,
+      "total": null,
+      "before": [
+        "¡Di buenos días a la señora!",
+        "¿Te ayudo con mi dedo?",
+        "Pero, ¿qué estás haciendo?",
+        "¡Es por tu bien, cariño!",
+        "«Gracias», ¿de qué?",
+        "¡No olvides tu capucha!"
+      ],
+      "note": "Son álbumes de humor con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1007374",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  }
+]

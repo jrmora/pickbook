@@ -1,0 +1,1478 @@
+[
+  {
+    "id": "1170067",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "La guerra de los huracanes",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Talasyn y Alaric han crecido en bandos opuestos de una guerra entre la luz y la oscuridad. Su encuentro en el campo de batalla cambia sus vidas mientras surge una amenaza aún mayor.",
+    "confidence": "high"
+  },
+  {
+    "id": "1124377",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Dany empieza la secundaria y le cuesta adaptarse entre horarios exigentes, la falta de amigas cercanas y las burlas de otros alumnos. Un cuaderno mágico abre nuevas posibilidades en medio de su soledad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140535",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Seis generaciones de una familia de genios persiguen el poder transformador del arte, la ciencia y la política. La historia gira en torno a figuras vinculadas al pianista y compositor ruso Aleksandr Skriabin.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140483",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190897",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074609",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128276",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103172",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1158010",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1058883",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "254065",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054172",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1157960",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "En 1899, el escritor británico Martin Pearce y Rehana viven una relación escandalosa en Kenia. Décadas después, el amor de Amin y Jamila continúa la historia en Zanzíbar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103126",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184446",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Esqueletosaurios",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El misterio del dragón"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184447",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Esqueletosaurios",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1022068",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido ilustrado por tendencias de decoración y distribución de interiores pequeños. El libro reúne propuestas para aprovechar espacios reducidos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103089",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140550",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044376",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123142",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074576",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Reina Roja",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Reina roja"
+      ],
+      "note": null
+    },
+    "synopsis": "Antonia Scott forma parte de Reina Roja, un proyecto dedicado a resolver crímenes especialmente difíciles. Junto al policía Jon Gutiérrez, debe intervenir en un caso urgente.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190888",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Todo arde",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Aura Reyes es una madre cuya vida acomodada se tambalea al ser acusada injustamente de fraude. Su camino se cruza con el de Mari Paz, una exmilitar que vive en su coche y atraviesa una etapa difícil.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190885",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Todo arde",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Todo arde",
+        "Todo vuelve"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190887",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Todo arde",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Todo arde"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050172",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1063713",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095536",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099097",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Insatisfecha con su vida, Nora Seed llega a una biblioteca donde los libros le permiten explorar otras versiones de su existencia. Con ayuda de una vieja amiga, se enfrenta a sus decisiones y arrepentimientos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1162978",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": {
+      "name": "London Calling",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Luc O'Donnell, hijo de famosos, necesita mejorar su imagen pública y acuerda fingir una relación con Oliver, un abogado de apariencia intachable. Lo que empieza como un arreglo práctico los obliga a conocerse de verdad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128535",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184435",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Gyeongha viaja a la isla de Jeju para cuidar del pájaro de su amiga Inseon, hospitalizada en Seúl. Una tormenta de nieve dificulta su llegada a la casa y la enfrenta a un viaje incierto.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181733",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Yeonghye decide dejar de comer carne, una elección que altera la vida de quienes la rodean. La novela se cuenta en tres partes desde las perspectivas de personas cercanas a ella.",
+    "confidence": "high"
+  },
+  {
+    "id": "1021887",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153829",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "A lo largo de ocho décadas de cambios en Estados Unidos, una variopinta galería de personajes participa en la creación de una superproducción de superhéroes. La película tiene su origen en un modesto cómic.",
+    "confidence": "high"
+  },
+  {
+    "id": "1090009",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Durante la Gran Depresión y las tormentas de polvo, Elsa debe afrontar la devastación de su hogar en Texas. En busca de una vida mejor para sus hijos, considera un peligroso viaje hacia California.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194655",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una niña de seis años aparece en brazos con un cachorro de lobo. Una psiquiatra infantil intenta descubrir quién es y de dónde viene.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140554",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Al regresar de Vietnam, Ernt se muestra violento con su esposa Cora y pierde el trabajo. Su hija Leni observa cómo la guerra ha transformado a su padre y la vida familiar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1209018",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una presentación de la vida y la obra de la pintora estadounidense Mary Cassatt. El libro recorre su trayectoria artística mediante una selección ilustrada.",
+    "confidence": "high"
+  },
+  {
+    "id": "1011389",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Yuval Noah Harari examina cómo Homo sapiens logró sobrevivir y extenderse por el planeta. También analiza el nacimiento de ideas compartidas como la religión y las naciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "1130809",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este libro dirigido a jóvenes recorre la historia de la humanidad y el camino seguido por nuestra especie. También aborda las consecuencias de sus avances y transformaciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "1163069",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Harari repasa la historia de Homo sapiens desde sus orígenes hasta el presente. Explora las revoluciones y las ideas colectivas que han transformado las sociedades humanas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1011391",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Harari reflexiona sobre los posibles rumbos de la humanidad y el impacto de la ciencia y la tecnología. Examina las aspiraciones y los desafíos que podrían definir el futuro.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023405",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Harari reflexiona sobre algunos de los grandes temores del presente, desde la guerra nuclear y la crisis ecológica hasta la disrupción tecnológica y el terrorismo. Invita a pensar en la responsabilidad humana ante esos desafíos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050459",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Todas las almas",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El descubrimiento de las brujas",
+        "La sombra de la noche"
+      ],
+      "note": null
+    },
+    "synopsis": "De regreso al presente, Diana Bishop y Matthew Clairmont buscan las páginas que faltan del manuscrito Ashmole 782. Deben descubrir sus secretos antes de que caiga en malas manos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140460",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Todas las almas",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "El descubrimiento de las brujas",
+        "La sombra de la noche",
+        "El libro de la vida"
+      ],
+      "note": null
+    },
+    "synopsis": "Durante la guerra de Independencia estadounidense, Matthew de Clermont ofrece al joven cirujano Marcus McNeil la posibilidad de convertirse en vampiro. La transformación lo enfrenta a conflictos y tradiciones que desconoce.",
+    "confidence": "high"
+  },
+  {
+    "id": "1204044",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En Los Ángeles, Mae Pruett trabaja para proteger a los poderosos enterrando escándalos. Su vida da un vuelco cuando su jefe se ve envuelto en un episodio violento.",
+    "confidence": "high"
+  },
+  {
+    "id": "1137007",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Sookie Stackhouse",
+      "pos": 1,
+      "total": 13,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Sookie Stackhouse es una camarera capaz de leer los pensamientos de quienes la rodean. Su vida cambia cuando conoce a un vampiro que despierta su interés.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023524",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099140",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1026872",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Tras la muerte del papa, 118 cardenales se reúnen para elegir a su sucesor. A puerta cerrada, las ambiciones y rivalidades acompañan el desarrollo del cónclave.",
+    "confidence": "high"
+  },
+  {
+    "id": "1026873",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En vísperas de la Segunda Guerra Mundial, dos antiguos amigos se encuentran en Múnich durante las negociaciones sobre el futuro de Europa. Sus deberes diplomáticos los sitúan ante una crisis decisiva.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103076",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "El joven sacerdote Christopher Fairfax llega a un pueblo aislado para celebrar el funeral de su predecesor. La inquietud de los habitantes ante aquella muerte lo impulsa a investigar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1187000",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En el otoño de 1944, el ingeniero alemán Rudi Graf trabaja en el desarrollo de cohetes mientras la guerra transforma sus aspiraciones científicas. Al otro lado del conflicto, los servicios británicos intentan hacer frente a una nueva amenaza.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044344",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Hannibal Lecter",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "El dragón rojo",
+        "El silencio de los corderos"
+      ],
+      "note": null
+    },
+    "synopsis": "El doctor Hannibal Lecter reaparece tras años de fugitivo. Mientras otros intentan encontrarlo, una amenaza especialmente implacable se cierne sobre él.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050137",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Varias bandas compiten en Miami Beach por unos lingotes de oro ocultos bajo una antigua casa de Pablo Escobar. Cari Mora se encuentra entre ellas y el codiciado tesoro.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170037",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Tres novelas cortas exploran distintas formas de venganza. Sus historias llevan al lector desde un duelo con un millonario mexicano hasta los destinos de tres hermanos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084197",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "January descubre un libro que habla de puertas capaces de comunicar mundos distintos. Su lectura la impulsa a cuestionar su propia historia y el lugar que ocupa en ella.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140536",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "A punto de cumplir veintiún años, Zinnia vive con una enfermedad incurable. Un giro inesperado la lleva al universo de las bellas durmientes en esta reinterpretación del cuento clásico.",
+    "confidence": "high"
+  },
+  {
+    "id": "1177334",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1130806",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El príncipe Harry relata episodios de su vida como segundo hijo de Carlos III y Diana de Gales. Sus memorias recorren su experiencia personal y las lecciones que extrae de ella.",
+    "confidence": "high"
+  },
+  {
+    "id": "1007386",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1171394",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177811",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1093464",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1075781",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una introducción al art nouveau, movimiento surgido a finales del siglo XIX. El libro presenta artistas y obras de diversas ciudades a través de sus líneas ondulantes y formas decorativas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128336",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "George y la clave secreta del universo",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "George persigue a su cerdo Fred hasta la casa vecina y descubre un mundo nuevo relacionado con la ciencia. Allí comienza una aventura que lo acercará a los misterios del universo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128325",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "George y la clave secreta del universo",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "La clave secreta del universo",
+        "El tesoro cósmico"
+      ],
+      "note": null
+    },
+    "synopsis": "George y su amiga Annie vuelven a vivir una aventura científica junto a Eric Bellis, padre de Annie e investigador universitario. En esta ocasión, la historia se relaciona con los experimentos y el origen del universo.",
+    "confidence": "high"
+  },
+  {
+    "id": "953181",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Rachel viaja en tren a Londres y observa cada día a una pareja cuya vida imagina perfecta. Sus propias dificultades influyen en la forma en que mira a esas personas desde la ventanilla.",
+    "confidence": "high"
+  },
+  {
+    "id": "1030994",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En una pequeña localidad británica aparecen en el río los cuerpos de una madre y una adolescente con pocas semanas de diferencia. Las muertes reabren preguntas y secretos en la comunidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1148610",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1136368",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Para convencer a su mejor amiga de que es feliz en el amor, Olive, estudiante de doctorado en biología, besa al primer hombre que encuentra. Resulta ser Adam Carlsen, un profesor de carácter difícil.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044291",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Tras 84 días sin pescar nada, un viejo pescador cubano vuelve a hacerse a la mar. Cuando un enorme pez muerde el anzuelo, comienza una dura prueba de resistencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1197608",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Hemingway examina la tauromaquia española y reflexiona sobre sus tradiciones y su significado. El libro combina observación, historia y valoración personal.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203493",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un grupo de expatriados de la generación perdida viaja de París a España en la década de 1920. Entre fiestas y desencuentros, sus relaciones ponen de manifiesto el desencanto de la posguerra.",
+    "confidence": "high"
+  },
+  {
+    "id": "1058787",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Para ganar dinero, Jessica Farris acepta participar en un estudio psicológico dirigido por la enigmática doctora Shields. A medida que responde a sus preguntas, los límites del experimento se vuelven inquietantes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1130763",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177885",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Leyendas de Dune",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La yihad butleriana"
+      ],
+      "note": "Trilogía precuela ambientada en el universo de Dune."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177886",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Leyendas de Dune",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Trilogía precuela ambientada en el universo de Dune."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177274",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Leyendas de Dune",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "La yihad butleriana",
+        "La cruzada de las máquinas"
+      ],
+      "note": "Trilogía precuela ambientada en el universo de Dune."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074587",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Dune",
+      "pos": 1,
+      "total": 6,
+      "before": [],
+      "note": "La serie original de Frank Herbert continúa en otras novelas de sus sucesores."
+    },
+    "synopsis": "Paul Atreides llega con su familia a Arrakis, un planeta desértico del que depende una sustancia muy codiciada. Allí se ve envuelto en luchas políticas y conoce a los habitantes del desierto.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110623",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Dune",
+      "pos": 2,
+      "total": 6,
+      "before": [
+        "Dune"
+      ],
+      "note": "La serie original de Frank Herbert continúa en otras novelas de sus sucesores."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103088",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Dune",
+      "pos": 3,
+      "total": 6,
+      "before": [
+        "Dune",
+        "El mesías de Dune"
+      ],
+      "note": "La serie original de Frank Herbert continúa en otras novelas de sus sucesores."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103163",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Dune",
+      "pos": 4,
+      "total": 6,
+      "before": [
+        "Dune",
+        "El mesías de Dune",
+        "Hijos de Dune"
+      ],
+      "note": "La serie original de Frank Herbert continúa en otras novelas de sus sucesores."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103112",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Dune",
+      "pos": 5,
+      "total": 6,
+      "before": [
+        "Dune",
+        "El mesías de Dune",
+        "Hijos de Dune",
+        "Dios emperador de Dune"
+      ],
+      "note": "La serie original de Frank Herbert continúa en otras novelas de sus sucesores."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103802",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Dune",
+      "pos": 6,
+      "total": 6,
+      "before": [
+        "Dune",
+        "El mesías de Dune",
+        "Hijos de Dune",
+        "Dios emperador de Dune",
+        "Herejes de Dune"
+      ],
+      "note": "La serie original de Frank Herbert continúa en otras novelas de sus sucesores."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1013070",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1045263",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166400",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140565",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El gaucho Martín Fierro narra en verso su vida y las dificultades que afronta en la frontera argentina. Esta edición reúne el poema original y su continuación, La vuelta de Martín Fierro.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166395",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170105",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089977",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200930",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "978445",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "María Hesse recrea la vida de Frida Kahlo en un relato gráfico narrado con la voz de la pintora. La obra mezcla episodios biográficos con una mirada artística personal.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184442",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089954",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Noah intenta ayudar a su padre, encarcelado por hundir el barco casino de un empresario de los Cayos de Florida. Está convencido de que detrás del incidente hay un problema medioambiental que debe salir a la luz.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181743",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181738",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038736",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128274",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Petra sueña con contar historias como su abuela, pero la Tierra se enfrenta al impacto del cometa Halley. Su futuro queda ligado a un viaje que pondrá a prueba el valor de la memoria y los relatos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1177890",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Benjamin Winbury y Celeste Otis están a punto de casarse en Nantucket. Cuando una de las personas más cercanas a la novia aparece muerta, la celebración da paso a una investigación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1116011",
+    "category": "referencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095583",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023488",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1158019",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050370",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "En la Australia de los años sesenta, el granjero Tom acoge y cría como propio al hijo que su esposa espera de otro hombre. Las dificultades familiares marcan su búsqueda de una nueva oportunidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184475",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un gato entra en la vida de una joven pareja y transforma su rutina cotidiana. El relato observa la relación cambiante y caprichosa entre los tres.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207533",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177283",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1173979",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1020447",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido por algunos de los crímenes más conocidos de la historia y las personas relacionadas con ellos. El libro reúne casos diversos, desde Jack el Destripador hasta la fuga de Alcatraz.",
+    "confidence": "high"
+  },
+  {
+    "id": "1095548",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En 1933, Marion Crawford se convierte en institutriz de las princesas Isabel y Margarita. Durante años presencia de cerca la vida privada y los acontecimientos que rodean a la familia Windsor.",
+    "confidence": "high"
+  },
+  {
+    "id": "1116000",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "La escritora Verity Crawford queda incapacitada para trabajar después de un accidente. Su marido contrata a Lowen Ashleigh para que termine su exitosa serie de novelas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1119028",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": {
+      "name": "Romper el círculo",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Después de una infancia marcada por la violencia familiar, Lily se prepara para cumplir su sueño de abrir una floristería en Boston. Allí inicia una nueva etapa personal y sentimental.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194686",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Clara siente que tiene poco en común con su madre y se entiende mejor con su padre y su tía. Un acontecimiento inesperado sacude sus vínculos familiares.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128271",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Hopeless",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Sky fue adoptada de niña y lleva una vida feliz con Karen, su madre, aunque en casa no tienen acceso a la tecnología. Al acercarse el final de la secundaria, comienza a descubrir nuevas experiencias y relaciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110633",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Lucy es una profesora londinense divorciada y madre de dos hijos que se encuentra en una encrucijada. Al conocer a Joseph, un joven de 22 años, sus certezas comienzan a cambiar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1130785",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Susan Ryeland",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada misterio es independiente, con personajes recurrentes."
+    },
+    "synopsis": "Susan, editora de un exitoso autor de novela policial, recibe el manuscrito de su nuevo libro. La ausencia de las páginas finales la conduce a un misterio que va más allá de la ficción.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181724",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Dos mujeres afganas afrontan las consecuencias de la guerra y de una sociedad que limita sus vidas. Sus historias ofrecen una mirada íntima a décadas de cambios en Afganistán.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099143",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1169328",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En el París medieval, la bailarina Esmeralda despierta el interés de varios hombres, entre ellos el archidiácono Claude Frollo. La catedral de Notre-Dame es el centro de una historia de pasión y compasión.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166412",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Ally tiene doce años y ha logrado ocultar que no sabe leer, pues las letras parecen bailar ante sus ojos. La vergüenza la lleva a preferir un castigo antes que revelar sus dificultades.",
+    "confidence": "high"
+  },
+  {
+    "id": "1187025",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una familia judía polaca se enfrenta a la separación y al exilio durante la Segunda Guerra Mundial. Inspirada en hechos reales, la novela sigue sus esfuerzos por sobrevivir y volver a encontrarse.",
+    "confidence": "high"
+  },
+  {
+    "id": "1064634",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "En una sociedad futura, la estabilidad se mantiene mediante el condicionamiento y el control de la vida humana. Algunos de sus habitantes empiezan a cuestionar el precio de esa aparente felicidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "925116",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110627",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057377",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1197600",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Walter Isaacson recorre la vida del físico Albert Einstein y la evolución de sus ideas. La biografía aborda su personalidad y sus aportes científicos, incluida la teoría de la relatividad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1013126",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Walter Isaacson presenta la vida de Leonardo da Vinci como artista, investigador e inventor. La biografía explora los vínculos entre su curiosidad científica y su creatividad.",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,1533 @@
+[
+  {
+    "id": "1054221",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Renée Ballard",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "La inspectora Renée Ballard trabaja en el turno de noche de Hollywood y debe entregar cada mañana sus casos al equipo diurno. Frustrada por no poder investigarlos hasta el final, decide saltarse las normas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1034723",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Durante los disturbios de Los Ángeles de 1992, Harry Bosch encuentra el cadáver de la periodista danesa Anneke Jespersen. Veinte años después tiene ocasión de investigar su muerte.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099092",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En el funeral de su mentor, Harry Bosch descubre que este había sustraído un expediente policial. El caso sin resolver gira en torno al asesinato de un joven en un callejón.",
+    "confidence": "high"
+  },
+  {
+    "id": "1123103",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "El periodista Jack McEvoy trabaja para el sitio de defensa del consumidor Fair Warning. Dos inspectores lo acusan del asesinato de Tina Portrero, una mujer con la que pasó una noche.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1123111",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Tras celebrar un juicio ganado, el abogado Mickey Haller es detenido por una infracción relacionada con las placas de su coche. En el maletero, el policía descubre el cadáver de un antiguo cliente.",
+    "confidence": "medium"
+  },
+  {
+    "id": "822383",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Harry Bosch vuelve a investigar un caso relacionado con el secuestro de una adolescente. Se trata de su décima investigación según el catálogo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1137056",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Harry Bosch vuelve a investigar un caso relacionado con el secuestro de una adolescente. Se trata de su décima investigación según el catálogo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1123101",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Harry Bosch",
+      "pos": 7,
+      "total": null,
+      "before": [
+        "El eco negro",
+        "El hielo negro",
+        "La rubia de hormigón",
+        "El último coyote",
+        "Música de maletero",
+        "El vuelo del ángel"
+      ],
+      "note": "Cada caso se resuelve en el libro, pero la vida de Bosch avanza."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1123181",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Harry Bosch",
+      "pos": 6,
+      "total": null,
+      "before": [
+        "El eco negro",
+        "El hielo negro",
+        "La rubia de hormigón",
+        "El último coyote",
+        "Música de maletero"
+      ],
+      "note": "Cada caso se resuelve en el libro, pero la vida de Bosch avanza."
+    },
+    "synopsis": "Howard Elias se ha hecho conocido por llevar ante los tribunales a la policía de Los Ángeles en defensa de los derechos civiles. Cuando aparece asesinado, Harry Bosch se ocupa de la investigación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1123191",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Harry Bosch",
+      "pos": 8,
+      "total": null,
+      "before": [
+        "El eco negro",
+        "El hielo negro",
+        "La rubia de hormigón",
+        "El último coyote",
+        "Música de maletero",
+        "El vuelo del ángel",
+        "Más oscuro que la noche"
+      ],
+      "note": "Cada caso se resuelve en el libro, pero la vida de Bosch avanza."
+    },
+    "synopsis": "En Los Ángeles aparece un hueso humano que pertenece a un niño desaparecido años atrás. Harry Bosch se propone descubrir qué ocurrió y darle un nombre a la víctima.",
+    "confidence": "high"
+  },
+  {
+    "id": "1174008",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Harry Bosch retoma una investigación que quedó sin resolver trece años antes. El caso lo lleva de nuevo a Echo Park.",
+    "confidence": "high"
+  },
+  {
+    "id": "1174035",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Harry Bosch investiga una presunta amenaza islamista. Para esclarecer el caso vuelve a trabajar con su compañera de Echo Park.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099150",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166318",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Un magnate ruso dispuesto a restaurar la grandeza de su país amenaza con sumir al mundo en el caos. La agente de la CIA Frances Coffey intenta detenerlo con la ayuda de Argylle, un joven atormentado.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1050158",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": {
+      "name": "La compañía negra",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Una compañía de mercenarios acepta servir a una poderosa hechicera en un mundo marcado por la guerra y la magia. El médico y cronista Matasanos relata sus campañas y las decisiones de sus compañeros.",
+    "confidence": "high"
+  },
+  {
+    "id": "1003323",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "Carl, el novio de la estudiante de medicina Lynn Pierce, ingresa en el hospital para una operación aparentemente sencilla. Cuando no despierta y se confirma su muerte cerebral, Lynn sospecha que no le cuentan toda la verdad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1197605",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1157959",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Tres adolescentes católicas llamadas María quedan embarazadas en distintos lugares del mundo pese a afirmar que son vírgenes. El Vaticano encarga al profesor de Harvard Cal Donovan investigar el misterio.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1144589",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023485",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "fantasia",
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Condenados",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En 2015, el exmilitar John Camp dirige la seguridad de un acelerador de partículas bajo Londres. Durante una prueba desaparece Emily, una científica escocesa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095585",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123190",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Bitmax & Co",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Las aventuras comparten protagonistas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123128",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Bitmax & Co",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El robot del bosque"
+      ],
+      "note": "Las aventuras comparten protagonistas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123120",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Bitmax & Co",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El robot del bosque",
+        "Supercerdo"
+      ],
+      "note": "Las aventuras comparten protagonistas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123184",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Bitmax & Co",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "El robot del bosque",
+        "Supercerdo",
+        "El dragón de oro"
+      ],
+      "note": "Las aventuras comparten protagonistas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190880",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Bitmax & Co",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "El robot del bosque",
+        "Supercerdo",
+        "El dragón de oro",
+        "Paolo, el perro pastor"
+      ],
+      "note": "Las aventuras comparten protagonistas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1130761",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Bitmax & Co",
+      "pos": 6,
+      "total": null,
+      "before": [
+        "El robot del bosque",
+        "Supercerdo",
+        "El dragón de oro",
+        "Paolo, el perro pastor",
+        "¡Salvemos a Evo!"
+      ],
+      "note": "Las aventuras comparten protagonistas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1186984",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Bitmax & Co",
+      "pos": 7,
+      "total": null,
+      "before": [
+        "El robot del bosque",
+        "Supercerdo",
+        "El dragón de oro",
+        "Paolo, el perro pastor",
+        "¡Salvemos a Evo!",
+        "La fiesta de Areta"
+      ],
+      "note": "Las aventuras comparten protagonistas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1186983",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Bitmax & Co",
+      "pos": 8,
+      "total": null,
+      "before": [
+        "El robot del bosque",
+        "Supercerdo",
+        "El dragón de oro",
+        "Paolo, el perro pastor",
+        "¡Salvemos a Evo!",
+        "La fiesta de Areta",
+        "¡Garfunkel en directo!"
+      ],
+      "note": "Las aventuras comparten protagonistas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1186981",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Bitmax & Co",
+      "pos": 9,
+      "total": null,
+      "before": [
+        "El robot del bosque",
+        "Supercerdo",
+        "El dragón de oro",
+        "Paolo, el perro pastor",
+        "¡Salvemos a Evo!",
+        "La fiesta de Areta",
+        "¡Garfunkel en directo!",
+        "La guerra de las hormigas"
+      ],
+      "note": "Las aventuras comparten protagonistas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190879",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Bitmax & Co",
+      "pos": 10,
+      "total": null,
+      "before": [
+        "El robot del bosque",
+        "Supercerdo",
+        "El dragón de oro",
+        "Paolo, el perro pastor",
+        "¡Salvemos a Evo!",
+        "La fiesta de Areta",
+        "¡Garfunkel en directo!",
+        "La guerra de las hormigas",
+        "Las primas de Mus"
+      ],
+      "note": "Las aventuras comparten protagonistas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190906",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Bitmax & Co",
+      "pos": 11,
+      "total": null,
+      "before": [
+        "El robot del bosque",
+        "Supercerdo",
+        "El dragón de oro",
+        "Paolo, el perro pastor",
+        "¡Salvemos a Evo!",
+        "La fiesta de Areta",
+        "¡Garfunkel en directo!",
+        "La guerra de las hormigas",
+        "Las primas de Mus",
+        "¿Dónde está Ravel?"
+      ],
+      "note": "Las aventuras comparten protagonistas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187018",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Bitmax & Co",
+      "pos": 12,
+      "total": null,
+      "before": [
+        "El robot del bosque",
+        "Supercerdo",
+        "El dragón de oro",
+        "Paolo, el perro pastor",
+        "¡Salvemos a Evo!",
+        "La fiesta de Areta",
+        "¡Garfunkel en directo!",
+        "La guerra de las hormigas",
+        "Las primas de Mus",
+        "¿Dónde está Ravel?",
+        "¿Tienes miedo, Iverson?"
+      ],
+      "note": "Las aventuras comparten protagonistas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187017",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Bitmax & Co",
+      "pos": 13,
+      "total": null,
+      "before": [
+        "El robot del bosque",
+        "Supercerdo",
+        "El dragón de oro",
+        "Paolo, el perro pastor",
+        "¡Salvemos a Evo!",
+        "La fiesta de Areta",
+        "¡Garfunkel en directo!",
+        "La guerra de las hormigas",
+        "Las primas de Mus",
+        "¿Dónde está Ravel?",
+        "¿Tienes miedo, Iverson?",
+        "Wagner y familia"
+      ],
+      "note": "Las aventuras comparten protagonistas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116061",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1169312",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "aventura"
+    ],
+    "saga": {
+      "name": "The Expanse",
+      "pos": 1,
+      "total": 9,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "La humanidad ha colonizado el sistema solar y Jim Holden trabaja en un carguero que transporta hielo a las estaciones del cinturón de asteroides. Durante una travesía, su camino se cruza con el de la nave Scopuli.",
+    "confidence": "high"
+  },
+  {
+    "id": "1083977",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023542",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Kay Scarpetta",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "La doctora Kay Scarpetta trabaja como forense en una ciudad estadounidense. Su primera investigación la enfrenta a un asesino en serie.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044377",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034709",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034710",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034711",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034712",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034713",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023553",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "La forense Kay Scarpetta vuelve a investigar los crímenes de un asesino en serie. En el caso intervienen también sus allegados y su sobrina Lucy.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1190905",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Kay Scarpetta",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "La doctora Kay Scarpetta trabaja como forense en una ciudad estadounidense. Su primera investigación la enfrenta a un asesino en serie.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184433",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Kay Scarpetta descubre indicios sospechosos al examinar el lugar donde ha muerto una ciclista. Su marido, el agente del FBI Benton Wesley, también recibe una llamada sobre el caso.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023571",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038701",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1163032",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023508",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Horacio Oliveira busca sentido a su vida entre el jazz, la amistad y el amor. La novela explora sus relaciones y su manera de afrontar el mundo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1054215",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Horacio Oliveira busca sentido a su vida entre el jazz, la amistad y el amor. Esta novela de Julio Cortázar propone distintos recorridos de lectura.",
+    "confidence": "high"
+  },
+  {
+    "id": "1136363",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Esta selección de cuentos de Julio Cortázar reúne textos en los que los animales ocupan un lugar destacado. Entre ellos figuran «Axolotl» y «Discurso del oso».",
+    "confidence": "high"
+  },
+  {
+    "id": "1130888",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1194681",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170038",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1169325",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1171356",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": "Una serie de textos breves presenta a Lucas y sus particulares maneras de mirar el mundo. Cortázar combina humor y reflexión en este retrato fragmentario.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099663",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1069095",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El ciclo de la luna roja",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1083981",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El ciclo de la luna roja",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La cosecha de Samhein"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1092559",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una monografía recorre la obra del prolífico pintor Gustave Courbet. Sus cuadros, algunos escandalosos para sus contemporáneos, anticipan corrientes modernistas posteriores.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1031077",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181818",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103108",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Durante un verano en Cape Cod, Elle se enfrenta a una decisión que afecta a su matrimonio y a un antiguo amor. Sus recuerdos revelan las tensiones y secretos de su familia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181760",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "892748",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "El detective Elvis Cole recibe el encargo de encontrar a una pareja secuestrada por los bajadores. Para seguirles la pista se infiltra entre traficantes y queda atrapado en una guerra entre mafias.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023448",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En 1875, el joven William Johnson pierde una apuesta y se ve obligado a viajar al Lejano Oeste. En Wyoming se une a una expedición en busca de fósiles prehistóricos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023521",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "aventura",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Parque Jurásico",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Jurassic Park"
+      ],
+      "note": null
+    },
+    "synopsis": "Una expedición se dirige a una isla remota donde sobreviven dinosaurios creados por ingeniería genética. Allí sus integrantes deberán enfrentarse a peligros que escapan a sus previsiones.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023403",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "aventura",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Parque Jurásico",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Un experimento genético permite recrear dinosaurios y reunirlos en un parque zoológico. Un accidente convierte la visita en una lucha por sobrevivir.",
+    "confidence": "high"
+  },
+  {
+    "id": "1182617",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta edición bilingüe reúne poemas de la escritora mexicana Elsa Cross. Los textos se presentan en español y francés.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1184443",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "La novela gráfica cuenta la historia de Louise Landy y Paul Grappe. Para eludir una condena por deserción durante la Primera Guerra Mundial, Paul vive bajo la identidad femenina de Suzanne Landgard.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1137321",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta selección de textos de Stéphane Crête reúne crónicas, poemas y piezas breves de distintas épocas. Entre sus personajes aparece la primera persona que descendió con éxito las cataratas del Niágara en un barril.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1054202",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Lydia y su hijo Luca huyen de Acapulco tras un ataque que destruye su vida familiar. Juntos emprenden un peligroso viaje hacia la frontera de Estados Unidos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1187606",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "El 5 de abril de 2019, una familia de Brooklyn afronta tensiones cotidianas. Dan e Isabel se distancian mientras Robbie, hermano de Isabel, vive en parte a través de su identidad en línea.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044347",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023443",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023516",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166388",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023458",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038699",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1126892",
+    "category": "idiomas",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un método para germanohablantes presenta los rudimentos del español en treinta lecciones progresivas. Incluye ejercicios con soluciones y diálogos disponibles en plataformas de audio.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110684",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Marlene huye de su temido marido con un gran tesoro y abandona el Tirol del Sur. Tras un accidente de coche, un campesino de montaña la acoge mientras un asesino sigue su pista.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1141870",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Émile, de 26 años, recibe un diagnóstico de alzhéimer precoz y decide emprender un viaje. Joanne responde a su anuncio y lo acompaña en la carretera.",
+    "confidence": "high"
+  },
+  {
+    "id": "1061448",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido ilustrado presenta más de cien villas modernas de arquitectos europeos y americanos. Las casas se encuentran en entornos que van de la ciudad a la montaña y las orillas de lagos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1172165",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184478",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184479",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1115987",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038734",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "ciencia-ficcion",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un gobierno fundamentalista aparta a las mujeres de la vida social y limita su expresión a cien palabras diarias. En esa sociedad, la libertad de hablar se convierte en una cuestión decisiva.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044143",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En un suburbio de Brisbane en 1985, Eli crece rodeado de una familia marcada por las adicciones y el silencio. Entre las personas que influyen en su vida está Slim Halliday, un antiguo preso.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1119038",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200707",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido por la historia del arte de Roma desde la Antigüedad. El libro aborda, entre otras disciplinas, la arquitectura, la escultura y la pintura.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1050190",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Connie y Ness son amigas desde la infancia, y Connie acoge a Ness cuando esta se divorcia. Poco a poco, la convivencia se vuelve asfixiante y Connie pierde el control de su vida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023460",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "564775",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084191",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123153",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Maze Runner",
+      "pos": 6,
+      "total": null,
+      "before": [
+        "El corredor del laberinto",
+        "Las pruebas",
+        "La cura mortal",
+        "El destello",
+        "El código de CRUEL"
+      ],
+      "note": "Novela corta centrada en Newt; se recomienda leerla después de la trilogía principal."
+    },
+    "synopsis": "Newt narra esta historia del universo de Maze Runner desde su propio punto de vista. Afectado por la Braise, un virus peligroso, se separa de Thomas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044394",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089960",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Kyle y Kimberly parecen una pareja perfecta en el instituto, hasta que ella decide romper. Tras un accidente de coche, Kyle despierta en el hospital.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1083972",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144611",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005625",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005539",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038730",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005537",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005606",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1005517",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181767",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181765",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086843",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Nicholas Dawson y Karine Rosso entablan una correspondencia tras encontrarse a partir de su lectura de Gloria Anzaldúa. Sus cartas dialogan con las ideas de la teórica chicana.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1184167",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Nicholas Dawson reflexiona sobre la memoria y el exilio a través de los sentidos de la palabra «vueltas». El libro regresa a Chile, país que dejó con su familia durante la infancia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1050369",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110665",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177271",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un niño aparece desnudo y desorientado durante la noche en una pequeña ciudad de la Toscana. La joven comisaria Valentina De Medici se hace cargo de la investigación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1070412",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123186",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123171",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095507",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1076751",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1162981",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140525",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En Estados Unidos, en 1988, Maren tiene dieciséis años y no puede evitar devorar a quienes se acercan demasiado a ella. Abandonada por su madre, emprende la búsqueda de su padre.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1007405",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099104",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Betty tiene 47 años y se da cuenta de que su cuerpo no parece envejecer: no tiene arrugas ni canas. La novela explora el miedo al paso del tiempo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099103",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Jocelyne lleva una mercería y una vida sencilla cuando gana una gran suma en la lotería. Antes de decidir qué hacer con el dinero, reflexiona sobre sus deseos y lo que podría perder.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050189",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Jane tiene la oportunidad de mudarse a la casa de sus sueños, diseñada por el enigmático Edward Monkford. Pronto descubre que Emma, la anterior inquilina, desapareció prematuramente.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181761",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1047684",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Inspirada en hechos reales, esta novela gráfica narra el secuestro de un cooperante en el Cáucaso en 1997. Relata también los meses de cautiverio que siguieron.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1154627",
+    "category": "novela",
+    "subgenres": [
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Tras quedar huérfano, Patrick se instala con su excéntrica tía Mame en Nueva York. A su lado descubre un mundo de aventuras, personajes extravagantes y situaciones disparatadas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1047656",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Roberto y sus amigos",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Ocho historias breves presentan a Roberto, un simpático mono, y a su grupo de amigos. Entre ellos están Touffik, un erizo celoso, y Camille, una ardilla vanidosa.",
+    "confidence": "medium"
+  }
+]

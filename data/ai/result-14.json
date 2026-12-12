@@ -1,0 +1,1546 @@
+[
+  {
+    "id": "1016506",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1064632",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1075793",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un panorama mundial del arte gráfico callejero reúne murales, firmas, plantillas y pegatinas. La introducción reflexiona sobre los límites de clasificar una expresión artística tan diversa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1153781",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181817",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "855824",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1063748",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "La ingeniosa Sherezade relata historias noche tras noche para aplazar su destino. Sus cuentos reúnen viajes, aventuras y personajes extraordinarios.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1004435",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166371",
+    "category": "idiomas",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200908",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En la ciudad imaginaria de Angosta, las divisiones económicas organizan la vida de sus habitantes. La novela presenta una distopía cruel que refleja problemas cercanos a la realidad colombiana.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1200960",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "El padre Luis Córdoba se enfrenta a una enfermedad del corazón mientras reflexiona sobre su vida y su vocación. A su alrededor, familiares y amigos acompañan sus dudas y esperanzas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1060308",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una monografía recorre el estilo industrial y su influencia en la decoración de interiores. La madera y el metal protagonizan los espacios presentados en el libro.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1057366",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "clasicos",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Un cuadrado vive en un mundo plano habitado por figuras geométricas con costumbres y creencias arraigadas. El encuentro con una tercera dimensión transforma su manera de entender la realidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1116039",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Emoni tiene diecisiete años y sueña con convertirse en chef. Entre la crianza de su hija, las clases y un trabajo nocturno, intenta encontrar espacio para su pasión por la cocina.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1074607",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "literaria"
+    ],
+    "saga": {
+      "name": "Llámame por tu nombre",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Llámame por tu nombre"
+      ],
+      "note": null
+    },
+    "synopsis": "Samuel viaja en tren a Roma para visitar a su hijo Elio y conoce a la joven Miranda. El encuentro abre nuevas posibilidades mientras el recuerdo de Elio y Oliver sigue presente.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1070563",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181768",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144597",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181730",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Durante la guerra entre Nigeria y Biafra, varias vidas se entrecruzan en medio del conflicto. La novela combina las experiencias personales de sus protagonistas con la historia de una nación dividida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110632",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116043",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1173969",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177340",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054205",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128353",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123131",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Enclave",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En un futuro en el que la superficie terrestre es inhabitable, los supervivientes viven en enclaves subterráneos conectados por túneles. Una joven ha crecido obedeciendo las estrictas leyes de su comunidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1123456",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Enclave",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Enclave"
+      ],
+      "note": null
+    },
+    "synopsis": "Tras llegar a Salvation, una joven y sus compañeros intentan adaptarse a una comunidad muy distinta de su enclave. Las nuevas costumbres ponen a prueba su forma de vivir.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1027759",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054208",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1013135",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Desencantado con el lado comercial de su profesión, un célebre autor de novelas góticas decide dejar de escribir. Su búsqueda de opio lo lleva a recorrer Buenos Aires en busca de un personaje enigmático.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044373",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110692",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177325",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023497",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095575",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Entre la ficción y la realidad, la novela sigue a una familia estadounidense de origen pakistaní. Su historia íntima se entrelaza con los cambios políticos y sociales de Estados Unidos entre el 11 de septiembre y la elección de Donald Trump.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103168",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una familia pasa sus vacaciones en una casa aislada cuando la llegada inesperada de sus propietarios altera sus planes. Sin noticias fiables del exterior, todos intentan comprender qué está ocurriendo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023481",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1096087",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1157972",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta adaptación gráfica recorre la historia de la escritura y sus soportes en el mundo antiguo. El viaje pasa por los papiros del Nilo, las campañas de Alejandro y la corte de Cleopatra.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1089993",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103106",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1148638",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Treinta años después de una tragedia familiar, una narradora investiga la historia de Griselda, exiliada en Francia, y su hija Flavia. A través de la memoria intenta comprender lo sucedido y sus consecuencias.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1086785",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184450",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Mujercitas",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Mujercitas",
+        "Hombrecitos"
+      ],
+      "note": null
+    },
+    "synopsis": "Diez años después de los acontecimientos de la historia anterior, Jo Bhaer es una escritora reconocida. La novela vuelve a reunirla con los jóvenes cuyas vidas ha acompañado.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181771",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044155",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Josh y Jordan Bell son gemelos de catorce años unidos por la familia y el baloncesto. Aunque tienen personalidades y estilos de juego distintos, comparten la cancha y los desafíos de crecer.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1136369",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144625",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Los Greenwood",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Te odio con todo mi amor",
+        "Secretos compartidos",
+        "Todos tus besos"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144626",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Los Greenwood",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Te odio con todo mi amor",
+        "Secretos compartidos"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116049",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Los Greenwood",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116050",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Los Greenwood",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Te odio con todo mi amor"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123112",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1119060",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Jeremy Malcolm busca una esposa que cumpla sus exigencias. Molesta por haber sido descartada, Julia convence a una amiga para que lo seduzca y después lo rechace.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1203486",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762697",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023387",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "997927",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "La casa de los espíritus",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "La historia de una familia chilena se despliega a lo largo de un siglo. Cuatro generaciones de mujeres sostienen una crónica íntima atravesada por la vida del país.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1079127",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Lucía Maraz arrastra las huellas de su exilio durante la dictadura chilena. Como profesora invitada en Nueva York, se instala en casa de su colega Richard Bowmaster.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1013034",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "La historia celebra el arte de contar y reúne experiencias de personajes marcados por el amor y la vida cotidiana. La narración recupera la voz imaginativa característica de Isabel Allende.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1013866",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Lucía Maraz arrastra las huellas de su exilio durante la dictadura chilena. Como profesora invitada en Nueva York, se instala en casa de su colega Richard Bowmaster.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1038708",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Al final de la guerra civil española, dos jóvenes buscan refugio lejos de su país. Su viaje los lleva a Chile, donde intentan construir una nueva vida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1083970",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128248",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "La casa de los espíritus",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "La historia de una familia chilena se despliega a lo largo de un siglo. Cuatro generaciones de mujeres sostienen una crónica íntima atravesada por la vida del país.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103169",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Violeta cuenta su vida a través de una carta que recorre cien años de cambios. Su historia personal se entrelaza con las transformaciones y convulsiones de su tiempo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1144668",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un niño judío huye de la Europa nazi mientras, décadas después, una niña busca refugio en Estados Unidos. Sus historias exploran el desarraigo y los vínculos que ayudan a sobrevivir.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1050202",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Rob Coates vive entre el alcohol y encuentros pasajeros, lejos de la vida que compartió con su esposa Anna y su hijo Jack. Al fotografiar lugares ligados a su hijo, vuelve sobre sus recuerdos familiares.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1174032",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En el norte argentino, el reverendo Pearson y su hija Leni esperan la reparación de su coche en un taller. Allí se encuentran con el mecánico Brauer y su joven protegido Tapioca.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1089999",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Pajarito Tamai y Marciano Miranda crecieron juntos y fueron inseparables. Un malentendido los convierte en enemigos y marca la relación entre sus familias.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1174029",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En una isla del río, tres hombres se enfrentan a una raya gigante bajo la mirada de los habitantes del lugar. La historia explora la naturaleza y las tensiones de la amistad masculina.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1174043",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Doce textos escritos a lo largo de varias décadas reúnen ficción, autoficción, recuerdos y reflexiones. El conjunto dibuja una autobiografía fragmentaria del cineasta Pedro Almodóvar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1045264",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123144",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Androma",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En la galaxia Mirabel, Andi, conocida como la Baronesa Sangrienta, forma parte de una banda de jóvenes que transporta mercancías ilegales. Viajan a bordo de una nave llamada la Merodeadora.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099125",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Androma",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Zénit"
+      ],
+      "note": null
+    },
+    "synopsis": "En la galaxia Mirabel, Andi y su banda de jóvenes viajan a bordo de la Merodeadora. Sus actividades las sitúan en un universo de peligros y rivalidades.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1070408",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Antonia, escritora y profesora recién jubilada, acaba de perder a su marido. Mientras intenta afrontar el duelo, una de sus hermanas desaparece misteriosamente.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1144667",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170050",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177358",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177827",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1054467",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1052071",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido por el uso de la madera en espacios residenciales y profesionales. El libro destaca su versatilidad arquitectónica, sus cualidades ecológicas y su capacidad aislante.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1123180",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095533",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057287",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023565",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1201468",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095590",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En una sociedad aislada y en guerra, cada familia debe entregar a su hijo mayor al ejército. En ese mundo de normas estrictas, los hermanos y sus amistades se enfrentan a sus propias preguntas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1076768",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El único e incomparable Iván",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El único e incomparable Iván"
+      ],
+      "note": null
+    },
+    "synopsis": "Bob es un perro que vive con su dueña Julia cerca del zoológico donde están sus amigos Iván y Ruby. Una tormenta altera la tranquilidad del lugar y pone en marcha una nueva aventura.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1136020",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Dos familias del País Vasco, antes muy unidas, quedan enfrentadas por el conflicto separatista. Su historia se extiende desde los años posteriores al franquismo hasta el abandono de las armas por ETA.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1169996",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023545",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044380",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1171236",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una obra ilustrada presenta la trayectoria y la producción del pintor italiano Giuseppe Arcimboldo. El recorrido va desde sus comienzos en Milán hasta su etapa en la corte de Praga.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110710",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una introducción accesible a las grandes ideas de la biología explica conceptos sin recurrir a la jerga especializada. El texto se acompaña de esquemas y citas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1170364",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170082",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "El gato Nana viaja por Japón con Satoru, quien busca una familia que pueda acogerlo. Durante el recorrido, Nana hace lo posible por prolongar su aventura juntos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1084226",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1098590",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1173981",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "El príncipe",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1173992",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "El príncipe",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "El príncipe"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1173974",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "El príncipe",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "El príncipe",
+        "El rey"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153802",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "De carne y fuego",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Seraphena Mierel ha sido preparada en secreto para asesinar al Primigenio de la Muerte. El destino de su reino depende de su misión, pero el encuentro con su objetivo complica sus certezas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1153810",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "De carne y fuego",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "Una sombra en la brasa"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166327",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "De carne y fuego",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "Una sombra en la brasa",
+        "Una luz en la llama"
+      ],
+      "note": null
+    },
+    "synopsis": "Sera y Nyktos se encuentran prisioneros del falso rey de los dioses. Ante el peligro, ambos deben afrontar el futuro de las Tierras de la Sombra.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1153815",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "De sangre y cenizas",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Elegida desde su nacimiento para inaugurar una nueva era, Poppy vive aislada y vigilada mientras espera su Ascensión. La llegada del guardia Hawke altera la rutina que le han impuesto.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1153803",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "De sangre y cenizas",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "De sangre y cenizas"
+      ],
+      "note": null
+    },
+    "synopsis": "Tras sentirse traicionada, Poppy se pregunta quién es y cómo afrontar su relación con Casteel, príncipe de Atlantia. Sus destinos siguen unidos en medio de un mundo peligroso.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099596",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El heraldo",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Furia y tormenta"
+      ],
+      "note": null
+    },
+    "synopsis": "Trinity y Zayne buscan al Heraldo mientras una poderosa fuerza invisible intenta controlar a la joven. Ambos deberán enfrentarse a amenazas que no comprenden del todo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1128044",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El heraldo",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181715",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Te esperaré",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En la universidad, Avery Morgansten conoce al atractivo Cameron Hamilton. Una llamada inesperada la devuelve a un episodio del pasado que intentaba olvidar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181713",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Te esperaré",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Te esperaré"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166307",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Te esperaré",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Te esperaré",
+        "Quédate a mi lado"
+      ],
+      "note": null
+    },
+    "synopsis": "Calla, de veintiún años, carga con los recuerdos de una relación difícil con su madre. Cuando descubre que esta ha desaparecido con sus ahorros, regresa a su ciudad natal para resolver el problema.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1061712",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110653",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200928",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140556",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044255",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207532",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1136330",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Fundación",
+      "pos": 4,
+      "total": 7,
+      "before": [
+        "Fundación",
+        "Fundación e imperio",
+        "Segunda Fundación"
+      ],
+      "note": null
+    },
+    "synopsis": "La Primera Fundación se enfrenta a la posibilidad de que exista una fuerza rival. La búsqueda de respuestas lleva a sus protagonistas a explorar el legado de Hari Seldon y su plan.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1136346",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Fundación",
+      "pos": 7,
+      "total": 7,
+      "before": [
+        "Fundación",
+        "Fundación e imperio",
+        "Segunda Fundación",
+        "Los límites de la Fundación",
+        "Fundación y Tierra",
+        "Preludio a la Fundación"
+      ],
+      "note": "Es una precuela publicada después de las novelas anteriores."
+    },
+    "synopsis": "El Imperio galáctico se desmorona y Hari Seldon contempla un futuro de caos. Cansado, reflexiona sobre el alcance de su trabajo y los desafíos que enfrenta.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1136389",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Fundación",
+      "pos": 6,
+      "total": 7,
+      "before": [
+        "Fundación",
+        "Fundación e imperio",
+        "Segunda Fundación",
+        "Los límites de la Fundación",
+        "Fundación y Tierra"
+      ],
+      "note": "Es una precuela publicada después de las novelas anteriores."
+    },
+    "synopsis": "Hari Seldon ha concebido la psicohistoria como una teoría sin aplicaciones prácticas inmediatas. Sin embargo, los dirigentes políticos se interesan por su posible capacidad para anticipar el futuro.",
+    "confidence": "medium"
+  },
+  {
+    "id": "589162",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Fundación",
+      "pos": 3,
+      "total": 7,
+      "before": [
+        "Fundación",
+        "Fundación e imperio"
+      ],
+      "note": null
+    },
+    "synopsis": "El Mulo busca la Segunda Fundación, cuya ubicación permanece en secreto. Los herederos del plan de Hari Seldon también intentan comprender el papel de esa comunidad misteriosa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1137057",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Fundación",
+      "pos": 3,
+      "total": 7,
+      "before": [
+        "Fundación",
+        "Fundación e imperio"
+      ],
+      "note": null
+    },
+    "synopsis": "El Mulo busca la Segunda Fundación, cuya ubicación permanece en secreto. Los herederos del plan de Hari Seldon también intentan comprender el papel de esa comunidad misteriosa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1128310",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Fundación",
+      "pos": 2,
+      "total": 7,
+      "before": [
+        "Fundación"
+      ],
+      "note": null
+    },
+    "synopsis": "Las dos fundaciones creadas a partir de las ideas de Hari Seldon buscan influir en el curso de la historia. La aparición de un conquistador llamado el Mulo plantea una nueva amenaza.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1166374",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Lightlark",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Cada cien años aparece la isla de Lightlark y acoge el Centenario, una competición mortal entre seis reinos. Sus participantes esperan romper las maldiciones que los persiguen desde hace siglos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1177355",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Lightlark",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Lightlark"
+      ],
+      "note": null
+    },
+    "synopsis": "Isla Calys debe afrontar las responsabilidades de gobernar dos reinos tras el Centenario. Mientras intenta recuperarse de una traición, una rebelión amenaza la isla de Lightlark.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1064504",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En una república centroamericana sometida a un dictador, el miedo y la arbitrariedad dominan la vida cotidiana. Una muerte desencadena intrigas que alcanzan a quienes rodean al presidente.",
+    "confidence": "high"
+  },
+  {
+    "id": "266757",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Esta edición bilingüe reúne leyendas guatemaltecas recreadas por Miguel Ángel Asturias. La traducción francesa procede de una edición revisada de la obra.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023490",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Elizabeth y Nate mantienen una apariencia de convivencia pacífica. La novela explora las tensiones y los vínculos que unen y separan a la pareja.",
+    "confidence": "medium"
+  },
+  {
+    "id": "950650",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Inspirada en un crimen y un juicio que conmocionaron al Canadá victoriano, la novela sigue a Grace Marks. Tras librarse de la pena capital, Grace cuenta progresivamente su historia a un médico.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1024596",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un director de teatro apartado de su puesto encuentra una nueva oportunidad trabajando con presos. Allí prepara una versión de La tempestad mientras lidia con su pasado.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1038744",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Nueve relatos combinan motivos góticos, poesía y sátira. Entre sus personajes aparecen una escritora viuda y una mujer que pasa por vampira.",
+    "confidence": "medium"
+  }
+]

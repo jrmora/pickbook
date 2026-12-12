@@ -1,0 +1,1243 @@
+[
+  {
+    "id": "967900",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Vega Jane continúa su huida de Wormwood junto a Delph y su perro Harry. Para alcanzar la libertad deberán atravesar un territorio lleno de peligros y magia.",
+    "confidence": "high"
+  },
+  {
+    "id": "978534",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "988419",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "897981",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "Sean King y Michelle Maxwell",
+      "pos": 1,
+      "total": 6,
+      "before": [],
+      "note": "Cada caso es independiente, aunque los protagonistas reaparecen."
+    },
+    "synopsis": "Dos agentes del Servicio Secreto se enfrentan a sendos fracasos mientras protegen a candidatos presidenciales: uno presencia un asesinato y al otro se le escapa un secuestro. Ambos buscan respuestas a lo ocurrido.",
+    "confidence": "high"
+  },
+  {
+    "id": "552190",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "967807",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "916851",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Rendición",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "917307",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Rendición",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Déjate llevar"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "934660",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "707418",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "889849",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "237996",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762246",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "Andrés Hurtado estudia medicina en una España marcada por las desigualdades y el desencanto. Sus experiencias profesionales y personales alimentan su búsqueda de sentido.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257170",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Esta primera entrega de una serie de misterio francesa está dedicada a los amantes de los libros. Es una novela de intriga acogedora en la que amar la lectura puede resultar peligroso.",
+    "confidence": "medium"
+  },
+  {
+    "id": "536762",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "671027",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762476",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "283572",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "671480",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "654674",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este poemario bilingüe propone una lectura del litoral mediante imágenes marinas y un lirismo sereno. Sus versos, accesibles y rítmicos, invitan al lector a dejarse llevar por el paisaje.",
+    "confidence": "high"
+  },
+  {
+    "id": "259755",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El poeta se presenta como un viajero que trata de comprender el vacío, el rechazo y la existencia. Su recorrido despliega una mirada amplia sobre el lenguaje y la creación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1254473",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta selección reúne versos sobre el amor, la soledad, la naturaleza y lo sobrenatural. Sus leyendas evocan imágenes inquietantes, como unos ojos verdes junto al agua y un órgano que suena solo.",
+    "confidence": "high"
+  },
+  {
+    "id": "762311",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1257203",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una niña pide perdón a su amiga y otras personas acompañan, ayudan o dan una segunda oportunidad. Estas escenas exploran el poder de la bondad en la vida cotidiana.",
+    "confidence": "high"
+  },
+  {
+    "id": "275955",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "258001",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este poemario de haikus y tankas recorre estados de ánimo tanto carnales como espirituales. Sus versos exploran la sensualidad y el erotismo entre emociones dulces, tristes o crueles.",
+    "confidence": "high"
+  },
+  {
+    "id": "271092",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "557851",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "889696",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1254514",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271090",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762162",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "275956",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Martín Santomé, un viudo próximo a jubilarse, narra su vida cotidiana en un diario. La llegada de una joven compañera de trabajo altera su rutina y abre la posibilidad de un nuevo amor.",
+    "confidence": "high"
+  },
+  {
+    "id": "537681",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "561206",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "778904",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762232",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762275",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Tras cinco años de prisión política, un hombre queda en libertad y regresa junto a los suyos. El reencuentro lo enfrenta a los cambios que la separación ha dejado en su familia.",
+    "confidence": "high"
+  },
+  {
+    "id": "238803",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "550458",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "802805",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "557631",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "537662",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "977987",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Ted Kramer descubre que su esposa Joanna se marcha y le deja al cuidado de Billy, el hijo de ambos. El publicista debe afrontar una nueva relación con el niño tras años centrado en su trabajo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1215195",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "671488",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "589203",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Durante la Revolución francesa, una joven ingresa en un convento de carmelitas. Las religiosas deben enfrentarse juntas al clima de persecución y violencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "950294",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Benoît tiene doce años y protagoniza una aventura con suspense durante sus vacaciones. El relato bilingüe introduce progresivamente la lengua española a lectores jóvenes.",
+    "confidence": "high"
+  },
+  {
+    "id": "238769",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1254512",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238804",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238745",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "Un fugitivo llega a una isla aparentemente desierta donde observa a un grupo de personas que no parecen advertir su presencia. Intrigado por sus extraños hábitos, intenta comprender qué ocurre.",
+    "confidence": "high"
+  },
+  {
+    "id": "238723",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238779",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257202",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "La familia Exploragómez participa en una carrera televisiva alrededor del mundo en caravana. Su siguiente parada es una isla, donde deberán seguir superando pruebas para llegar a la meta.",
+    "confidence": "medium"
+  },
+  {
+    "id": "283431",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762137",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "274875",
+    "category": "idiomas",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "548657",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "547420",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "539916",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1215207",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "283442",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "978515",
+    "category": "novela",
+    "subgenres": [
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "978517",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "589084",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "896832",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de 32 poemas y siete textos breves en prosa explora el amor en la obra de Borges. Los textos indagan en el vínculo paradójico entre la felicidad y el sufrimiento.",
+    "confidence": "high"
+  },
+  {
+    "id": "762142",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762126",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "589129",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "834180",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "777509",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1197819",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "María vive en Maracaibo y se pregunta por qué no se parece a nadie de su entorno. Un día descubre que sus padres la adoptaron en un orfanato de Montreal en 1969.",
+    "confidence": "medium"
+  },
+  {
+    "id": "726204",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una treintena de poemas aborda asuntos como la farmacia, el invierno, el crepúsculo y el dolor. La edición presenta una traducción al español junto a los textos originales.",
+    "confidence": "high"
+  },
+  {
+    "id": "283444",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "983624",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "299510",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "726195",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "954680",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tras la muerte de su madre, el joven Pierrot se traslada a Alemania para vivir con su tía. La casa donde trabaja ella es Berghof, la residencia de montaña de Adolf Hitler.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257224",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "En un futuro opresivo, Montag trabaja como bombero en una brigada que quema libros en vez de apagar incendios. En su mundo la lectura está prohibida.",
+    "confidence": "high"
+  },
+  {
+    "id": "550464",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "240068",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1215188",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una introducción a la creación artística y a los elementos que dan vida y sentido a las obras. El libro explica cómo observar pinturas y comprender aspectos esenciales de su composición.",
+    "confidence": "high"
+  },
+  {
+    "id": "283570",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "300824",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un poemario amoroso explora el deseo y las relaciones mediante afirmaciones a veces sorprendentes. Sus versos presentan distintas imágenes de la mujer y del amor.",
+    "confidence": "high"
+  },
+  {
+    "id": "779765",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "532192",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "978529",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Hélène sufre las burlas que Geneviève escribe en las paredes y puertas de la escuela y se siente insegura por su aspecto. La lectura de Jane Eyre le ofrece una vía de escape.",
+    "confidence": "high"
+  },
+  {
+    "id": "978539",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Jane Eyre, una joven huérfana, trabaja como institutriz y se enamora del señor Rochester. Sus sentimientos y sus principios se ponen a prueba en la mansión donde vive.",
+    "confidence": "high"
+  },
+  {
+    "id": "651558",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una serie de poemas breves recorre lugares desde Tucson hasta Trieste, pasando por Venecia, París y Montreal. Escritos a lo largo de una década, los textos convierten el viaje en materia poética.",
+    "confidence": "high"
+  },
+  {
+    "id": "106836",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "974147",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de 300 objetos diseñados para niños presenta tendencias recientes del diseño infantil. El autor aborda innovaciones relacionadas con la producción y el uso de materiales.",
+    "confidence": "high"
+  },
+  {
+    "id": "974154",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Quince proyectos de paisajismo muestran soluciones imaginativas e innovadoras respetuosas con el medio ambiente. Las propuestas se presentan a diferentes escalas y en contextos diversos.",
+    "confidence": "high"
+  },
+  {
+    "id": "908570",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "El descubrimiento de un meteorito bajo el hielo del círculo polar desencadena una intriga de alcance mundial. Sus consecuencias pueden resultar peligrosas.",
+    "confidence": "high"
+  },
+  {
+    "id": "874013",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "Robert Langdon",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Ángeles y demonios",
+        "El código Da Vinci",
+        "El símbolo perdido"
+      ],
+      "note": "Cada aventura puede leerse de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "992072",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "Robert Langdon",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "Ángeles y demonios",
+        "El código Da Vinci",
+        "El símbolo perdido",
+        "Inferno"
+      ],
+      "note": "Cada aventura puede leerse de forma independiente."
+    },
+    "synopsis": "Robert Langdon viaja a Bilbao para asistir a una presentación organizada por Edmond Kirsch, un antiguo alumno. Allí Kirsch se dispone a revelar los resultados de sus investigaciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "555730",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "531265",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762143",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "275963",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "283538",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "919950",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "553468",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "589239",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257198",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Dos hermanas celebran el cumpleaños de su abuela en una casa junto al desierto. Han preparado la mesa, pero se preguntan dónde están los invitados.",
+    "confidence": "high"
+  },
+  {
+    "id": "238777",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271269",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "904910",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "904909",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762297",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "760347",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1257216",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Hercule Poirot visita a su dentista y poco después debe investigar una muerte relacionada con la consulta. El caso lo lleva a examinar las vidas de quienes pasaron por allí.",
+    "confidence": "high"
+  },
+  {
+    "id": "671486",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238740",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238012",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762161",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "271292",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "271298",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762223",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238807",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1254451",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238758",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "763468",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Segismundo vive encerrado por orden de su padre, el rey de Polonia, debido a una profecía. Una oportunidad de conocer el mundo pone a prueba las ideas de destino, libertad y poder.",
+    "confidence": "high"
+  },
+  {
+    "id": "561432",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Segismundo vive encerrado por orden de su padre, el rey de Polonia, debido a una profecía. Una oportunidad de conocer el mundo pone a prueba las ideas de destino, libertad y poder.",
+    "confidence": "high"
+  },
+  {
+    "id": "763547",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "978451",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "969783",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "La razón de estar contigo",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Bailey es un perro cuya historia pasa por distintas vidas y vínculos con los humanos. Tras sus primeras experiencias, vuelve a nacer como golden retriever.",
+    "confidence": "high"
+  },
+  {
+    "id": "911155",
+    "category": "idiomas",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "276546",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283441",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  }
+]

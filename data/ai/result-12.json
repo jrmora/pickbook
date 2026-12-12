@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "916852",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Tras el divorcio de sus padres, una joven de diecisiete años debe afrontar la nueva situación familiar. Sus sentimientos y su resignación acompañan la búsqueda de una posible reconciliación.",
+    "confidence": "high"
+  },
+  {
+    "id": "916853",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "John, un soldado estadounidense, y Savannah se enamoran durante un permiso. La distancia y las obligaciones militares ponen a prueba su relación.",
+    "confidence": "high"
+  },
+  {
+    "id": "948763",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Colin y Maria se conocen en Carolina del Norte y empiezan una relación pese a sus diferentes pasados. Cuando aparecen amenazas inquietantes, ambos deben afrontar lo que han dejado atrás.",
+    "confidence": "high"
+  },
+  {
+    "id": "978531",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Dawson y Amanda fueron el primer amor el uno del otro antes de que sus caminos se separaran. Años después, un regreso a su ciudad natal los reúne de nuevo.",
+    "confidence": "high"
+  },
+  {
+    "id": "975724",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Russell Green vive en Charlotte con su esposa Vivian y su hija de seis años, y disfruta de una brillante carrera publicitaria. Su vida aparentemente perfecta se tambalea cuando Vivian se marcha de repente.",
+    "confidence": "high"
+  },
+  {
+    "id": "889847",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Dawson y Amanda fueron el primer amor el uno del otro antes de que sus caminos se separaran. Años después, un regreso a su ciudad natal los reúne de nuevo.",
+    "confidence": "high"
+  },
+  {
+    "id": "238823",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": {
+      "name": "La costumbre del poder",
+      "pos": 4,
+      "total": 6,
+      "before": [
+        "Retrato hablado",
+        "Palabras mayores",
+        "Sobre la marcha"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "960062",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Bruce Springsteen cuenta su vida y su trayectoria musical en estas memorias. El relato recorre sus orígenes, su carrera y las experiencias que marcaron al músico.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257172",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Hades",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "La historia se narra desde el punto de vista de Hades."
+    },
+    "synopsis": "Hades gobierna el Inframundo, dirige lujosos clubes nocturnos y acostumbra a cerrar tratos imposibles. Aunque está habituado a mantener el control, deberá afrontar un destino tejido por las Moiras.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257217",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Sylvester Stallone relata su camino hacia el estrellato y la creación de Rocky. Sus memorias repasan las experiencias que marcaron su carrera cinematográfica.",
+    "confidence": "high"
+  },
+  {
+    "id": "766060",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una joven desatendida se vuelca en sus hijos y mantiene una relación platónica con un amigo estadounidense. Sus sentimientos y su vida familiar están en el centro de esta historia.",
+    "confidence": "high"
+  },
+  {
+    "id": "775461",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "La viuda de un magnate de la electrónica debe afrontar el secuestro de su hijo pequeño. Tras el suicidio de su marido y el descubrimiento de su ruina, solo le quedan deudas y un policía de San Francisco investiga el caso.",
+    "confidence": "high"
+  },
+  {
+    "id": "775465",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una princesa desea escapar de las obligaciones mundanas de la corte. Decidida a elegir su propio camino, emprende una vida alejada de lo que se espera de ella.",
+    "confidence": "high"
+  },
+  {
+    "id": "776766",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una princesa desea escapar de las obligaciones mundanas de la corte. Decidida a elegir su propio camino, emprende una vida alejada de lo que se espera de ella.",
+    "confidence": "high"
+  },
+  {
+    "id": "775450",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Las cuatro hermanas Adams tienen vidas y edades muy diferentes y viven en distintos rincones del mundo. Sin embargo, las une un vínculo que nada parece capaz de romper.",
+    "confidence": "high"
+  },
+  {
+    "id": "822381",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una abogada recibe una herencia de uno de sus clientes. La casa vinculada al legado abre una nueva etapa en su vida.",
+    "confidence": "high"
+  },
+  {
+    "id": "822384",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un terremoto sacude San Francisco y altera la vida de sus habitantes. En medio de la catástrofe, encuentros imprevistos entrelazan varios destinos.",
+    "confidence": "high"
+  },
+  {
+    "id": "967861",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Una investigación genealógica lleva a una mujer a descubrir secretos de su familia. La búsqueda la conecta con una antepasada indígena del siglo XVIII.",
+    "confidence": "high"
+  },
+  {
+    "id": "967863",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una mujer que trabaja en el mundo del arte busca compañeros de piso para su casa de Greenwich Village. La convivencia reúne a personas con historias y necesidades diferentes.",
+    "confidence": "high"
+  },
+  {
+    "id": "967864",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "El día que cumple treinta años, April, dueña de un restaurante de moda en Nueva York, recibe un regalo que puede cambiar su vida. Su madre Valerie es una estrella de la televisión.",
+    "confidence": "high"
+  },
+  {
+    "id": "967907",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Hugues dirige un hotel neoyorquino frecuentado por celebridades y es padre de la pequeña Héloïse. Cuando su esposa lo abandona, debe compaginar la crianza de su hija con sus responsabilidades profesionales.",
+    "confidence": "high"
+  },
+  {
+    "id": "986260",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "993946",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238715",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "715527",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "Jim Hawkins se embarca en la Hispaniola en busca de un tesoro escondido. El viaje lo lleva a una isla y lo enfrenta a los piratas vinculados al capitán Flint.",
+    "confidence": "high"
+  },
+  {
+    "id": "967871",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "769749",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "El joven Jonathan Harker viaja a Transilvania para tratar con el conde Drácula. Una serie de sucesos inquietantes extiende la amenaza del vampiro hasta Inglaterra.",
+    "confidence": "high"
+  },
+  {
+    "id": "271262",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257228",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Una mañana de octubre, la policía descubre el cuerpo de una joven asesinada en un parque infantil de las afueras de Copenhague. La investigación debe esclarecer las circunstancias de un crimen especialmente inquietante.",
+    "confidence": "high"
+  },
+  {
+    "id": "762209",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En Buenos Aires, Martín conoce a Alejandra y se adentra en el mundo de su familia. La relación se entrelaza con una exploración de la historia y las tensiones argentinas.",
+    "confidence": "high"
+  },
+  {
+    "id": "772063",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "763514",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762768",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283433",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "960297",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283562",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "544020",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Ruth intenta comprender mejor a su madre, LuLing, y la historia que esta dejó atrás en China. Un manuscrito familiar abre una ventana a recuerdos y relaciones entre generaciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "1254509",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "671477",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254462",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Max Rosen y su hermana Zena viven en un gueto de Polonia después de la invasión nazi. Esta novela gráfica sigue su experiencia en un mundo transformado por la persecución.",
+    "confidence": "high"
+  },
+  {
+    "id": "537218",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "Esta selección reúne cuentos de Antón Chéjov, entre ellos «La corista» y «La señora del perrito». Sus relatos exploran las relaciones y contradicciones de la vida cotidiana.",
+    "confidence": "high"
+  },
+  {
+    "id": "897303",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762110",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "770587",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254517",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta antología reúne escritos de Luis Tejada, figura renovadora de la literatura colombiana del siglo XX. Su obra enlaza el periodismo con una sensibilidad poética.",
+    "confidence": "high"
+  },
+  {
+    "id": "967881",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una caída hace que Raina pierda dos dientes. Los tratamientos dentales que siguen marcan su experiencia adolescente.",
+    "confidence": "high"
+  },
+  {
+    "id": "970316",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "La familia de Cat se muda al norte de California por el nuevo trabajo de su padre y para que el aire marino ayude a su hermana, que tiene fibrosis quística. En su nueva localidad, las hermanas deben adaptarse a un entorno desconocido.",
+    "confidence": "high"
+  },
+  {
+    "id": "719124",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "719189",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257199",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "A la fiera de Zoe le encanta saltar, bailar y jugar, y no puede estarse quieta. Bajo toda esa energía se esconde una manera intensa y sabia de sentir el mundo.",
+    "confidence": "high"
+  },
+  {
+    "id": "962621",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 8,
+      "total": 8,
+      "before": [
+        "Harry Potter y la piedra filosofal",
+        "Harry Potter y la cámara secreta",
+        "Harry Potter y el prisionero de Azkaban",
+        "Harry Potter y el cáliz de fuego",
+        "Harry Potter y la Orden del Fénix",
+        "Harry Potter y el misterio del príncipe",
+        "Harry Potter y las reliquias de la Muerte"
+      ],
+      "note": "Obra teatral que continúa la historia después de las siete novelas."
+    },
+    "synopsis": "Albus Potter comienza sus estudios en Hogwarts con el temor de no estar a la altura de su familia. También le inquieta la posibilidad de ser destinado a Slytherin.",
+    "confidence": "high"
+  },
+  {
+    "id": "1211613",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Layne Green, cocinero estrella de las redes sociales, es elegido para competir en un concurso televisivo de cocina. El programa pone a prueba tanto las habilidades como la amistad de los adolescentes participantes.",
+    "confidence": "high"
+  },
+  {
+    "id": "762763",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una adolescente crece en una comunidad menonita de Manitoba y se siente dividida entre su seguridad y sus propios deseos. Su mirada expresa las tensiones de pertenecer a un mundo del que también quiere escapar.",
+    "confidence": "high"
+  },
+  {
+    "id": "903230",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "Anna Karenina se enamora del conde Vronski en la Rusia del siglo XIX. Su historia se entrelaza con otras vidas y con una mirada a las convenciones de la sociedad rusa.",
+    "confidence": "high"
+  },
+  {
+    "id": "589111",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "243155",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "763460",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238783",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "555247",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283428",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Jaime Torres Bodet evoca sus primeros años en este volumen de memorias. El relato reconstruye el ambiente familiar y cultural en el que se formó.",
+    "confidence": "high"
+  },
+  {
+    "id": "238709",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238690",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238795",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762092",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un grupo de mujeres de clase trabajadora del este de Montreal se reúne en una cocina para una pequeña fiesta. Una de ellas ha ganado un millón de estampillas de premio.",
+    "confidence": "high"
+  },
+  {
+    "id": "679813",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Julio Trujillo explora en sus poemas la imagen de la sangre como savia de la vida. El símbolo enlaza la existencia con la muerte.",
+    "confidence": "high"
+  },
+  {
+    "id": "724182",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este volumen póstumo reúne poesía de la autora de origen colombiano Yvonne América Truque. Sus textos se distinguen por una escritura lírica.",
+    "confidence": "high"
+  },
+  {
+    "id": "933587",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254520",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El Tao Te Ching presenta una serie de reflexiones sobre el Tao y la manera de vivir. Sus breves enseñanzas abordan la acción, la armonía y el gobierno.",
+    "confidence": "high"
+  },
+  {
+    "id": "671487",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "248059",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este poemario de Élise Turcotte aparece en edición bilingüe, con el original y la traducción en páginas enfrentadas. Sus versos exploran la memoria y la pasión mediante una escritura lírica.",
+    "confidence": "high"
+  },
+  {
+    "id": "502538",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "986634",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de obras del paisajista inglés J. M. W. Turner presenta acuarelas, vistas topográficas y marinas románticas. El libro destaca su tratamiento de la luz y de las atmósferas del paisaje.",
+    "confidence": "high"
+  },
+  {
+    "id": "852991",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Liam Pennywell, un profesor de mediana edad, busca reconstruir lo que ocurrió durante una noche que no recuerda. La búsqueda lo lleva a reconsiderar su vida y sus relaciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "273607",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "532315",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 28,
+      "total": null,
+      "before": [
+        "Astérix el galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega",
+        "El regalo del César",
+        "La gran travesía",
+        "Obélix y compañía",
+        "Astérix en Bélgica",
+        "La gran zanja",
+        "La odisea de Astérix",
+        "El hijo de Astérix"
+      ],
+      "note": "Cada aventura puede leerse de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292063",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 25,
+      "total": null,
+      "before": [
+        "Astérix el galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega",
+        "El regalo del César",
+        "La gran travesía",
+        "Obélix y compañía",
+        "Astérix en Bélgica"
+      ],
+      "note": "Cada aventura puede leerse de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292031",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 26,
+      "total": null,
+      "before": [
+        "Astérix el galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega",
+        "El regalo del César",
+        "La gran travesía",
+        "Obélix y compañía",
+        "Astérix en Bélgica",
+        "La gran zanja"
+      ],
+      "note": "Cada aventura puede leerse de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292022",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 27,
+      "total": null,
+      "before": [
+        "Astérix el galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega",
+        "El regalo del César",
+        "La gran travesía",
+        "Obélix y compañía",
+        "Astérix en Bélgica",
+        "La gran zanja",
+        "La odisea de Astérix"
+      ],
+      "note": "Cada aventura puede leerse de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292016",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 28,
+      "total": null,
+      "before": [
+        "Astérix el galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega",
+        "El regalo del César",
+        "La gran travesía",
+        "Obélix y compañía",
+        "Astérix en Bélgica",
+        "La gran zanja",
+        "La odisea de Astérix",
+        "El hijo de Astérix"
+      ],
+      "note": "Cada aventura puede leerse de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292029",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 29,
+      "total": null,
+      "before": [
+        "Astérix el galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega",
+        "El regalo del César",
+        "La gran travesía",
+        "Obélix y compañía",
+        "Astérix en Bélgica",
+        "La gran zanja",
+        "La odisea de Astérix",
+        "El hijo de Astérix",
+        "Astérix en la India"
+      ],
+      "note": "Cada aventura puede leerse de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292035",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 30,
+      "total": null,
+      "before": [
+        "Astérix el galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega",
+        "El regalo del César",
+        "La gran travesía",
+        "Obélix y compañía",
+        "Astérix en Bélgica",
+        "La gran zanja",
+        "La odisea de Astérix",
+        "El hijo de Astérix",
+        "Astérix en la India",
+        "La rosa y la espada"
+      ],
+      "note": "Cada aventura puede leerse de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292052",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 31,
+      "total": null,
+      "before": [
+        "Astérix el galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega",
+        "El regalo del César",
+        "La gran travesía",
+        "Obélix y compañía",
+        "Astérix en Bélgica",
+        "La gran zanja",
+        "La odisea de Astérix",
+        "El hijo de Astérix",
+        "Astérix en la India",
+        "La rosa y la espada",
+        "El mal trago de Obélix"
+      ],
+      "note": "Cada aventura puede leerse de forma independiente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1207542",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762791",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Unamuno reflexiona sobre la cultura española y la idea de tradición. Sus ensayos exploran la relación de España con su historia y con Europa.",
+    "confidence": "high"
+  },
+  {
+    "id": "239278",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762313",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Unamuno reflexiona sobre la mortalidad y el deseo humano de trascendencia. El ensayo examina la tensión entre la razón y la fe.",
+    "confidence": "high"
+  },
+  {
+    "id": "267501",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "550457",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238785",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "545451",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "852992",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762291",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762295",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762298",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238834",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238792",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762281",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123125",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En el París ocupado, tres jóvenes modistas intentan abrirse camino en tiempos de guerra. Décadas después, una descendiente busca comprender los secretos de su familia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1254492",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Fallen Gods",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Los dioses duermen encerrados en cuerpos mortales y dispersos por el mundo, a la espera de despertar. La narradora vive bajo la autoridad de su padre, el más despiadado de ellos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1254522",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "537141",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una larga conversación en una taberna peruana da pie a una narración de recuerdos, diálogos y reflexiones. Las historias se entrecruzan sin seguir un orden lineal.",
+    "confidence": "high"
+  },
+  {
+    "id": "543477",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En el Brasil de finales del siglo XIX, una comunidad se congrega en torno a un predicador en Canudos. Su desafío al nuevo orden republicano desemboca en un conflicto de gran escala.",
+    "confidence": "high"
+  },
+  {
+    "id": "478681",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "humor"
+    ],
+    "saga": {
+      "name": "Don Rigoberto",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": "La historia continúa en Los cuadernos de don Rigoberto."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "795353",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "humor"
+    ],
+    "saga": {
+      "name": "Don Rigoberto",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Elogio de la madrastra"
+      ],
+      "note": "Retoma a los personajes de la novela anterior."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "541690",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "La novela explora la dictadura de Rafael Leónidas Trujillo en la República Dominicana. A través de distintas perspectivas, se acerca a la vida bajo su poder y a su caída.",
+    "confidence": "high"
+  },
+  {
+    "id": "852973",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "La novela entrelaza las vidas de la utopista Flora Tristán y su nieto, el pintor Paul Gauguin. Sus trayectorias se reconstruyen mediante fragmentos biográficos novelados.",
+    "confidence": "high"
+  },
+  {
+    "id": "812234",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Ricardo, un joven peruano sentimental y francófilo, mantiene una relación intermitente con una mujer ambiciosa y seductora. Sus encuentros y separaciones se prolongan a lo largo de los años.",
+    "confidence": "high"
+  },
+  {
+    "id": "944593",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Vargas Llosa reflexiona sobre la cultura contemporánea y el lugar que ocupa el entretenimiento. Examina las consecuencias sociales e intelectuales de convertir el espectáculo en valor central.",
+    "confidence": "high"
+  },
+  {
+    "id": "967873",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En la Lima de los años noventa, un periodista publica fotografías comprometedoras de un hombre de negocios. Las historias se entrecruzan cuando este último es acusado de la muerte del periodista.",
+    "confidence": "high"
+  },
+  {
+    "id": "970795",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una larga conversación en una taberna peruana da pie a una narración de recuerdos, diálogos y reflexiones. Las historias se entrecruzan sin seguir un orden lineal.",
+    "confidence": "high"
+  },
+  {
+    "id": "852990",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "La novela expresa la preocupación del autor por el destino de los pueblos amazónicos, especialmente los machiguengas. Su relato se acerca a una comunidad amenazada y dispersa.",
+    "confidence": "high"
+  },
+  {
+    "id": "539935",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "536268",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un grupo de cadetes vive bajo la disciplina y la violencia de un colegio militar limeño. Sus experiencias revelan conflictos de poder y lealtad entre compañeros.",
+    "confidence": "high"
+  },
+  {
+    "id": "271260",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Vargas Llosa reflexiona sobre Madame Bovary y la obra de Gustave Flaubert. El ensayo combina lectura crítica y admiración personal por la novela.",
+    "confidence": "high"
+  },
+  {
+    "id": "682349",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "559247",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Un joven aspirante a escritor se enamora de una pariente política mayor que él. Paralelamente, trabaja en una emisora donde conoce a un prolífico autor de radionovelas.",
+    "confidence": "high"
+  },
+  {
+    "id": "762806",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "humor"
+    ],
+    "saga": {
+      "name": "Don Rigoberto",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": "La historia continúa en Los cuadernos de don Rigoberto."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "275960",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "790555",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "La novela entrelaza las vidas de la utopista Flora Tristán y su nieto, el pintor Paul Gauguin. Sus trayectorias se reconstruyen mediante fragmentos biográficos novelados.",
+    "confidence": "high"
+  },
+  {
+    "id": "238824",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una larga conversación en una taberna peruana da pie a una narración de recuerdos, diálogos y reflexiones. Las historias se entrecruzan sin seguir un orden lineal.",
+    "confidence": "high"
+  },
+  {
+    "id": "559246",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Un joven aspirante a escritor se enamora de una pariente política mayor que él. Paralelamente, trabaja en una emisora donde conoce a un prolífico autor de radionovelas.",
+    "confidence": "high"
+  },
+  {
+    "id": "547517",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "humor"
+    ],
+    "saga": {
+      "name": "Don Rigoberto",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Elogio de la madrastra"
+      ],
+      "note": "Retoma a los personajes de la novela anterior."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "862991",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una larga conversación en una taberna peruana da pie a una narración de recuerdos, diálogos y reflexiones. Las historias se entrecruzan sin seguir un orden lineal.",
+    "confidence": "high"
+  },
+  {
+    "id": "762600",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "La novela explora la dictadura de Rafael Leónidas Trujillo en la República Dominicana. A través de distintas perspectivas, se acerca a la vida bajo su poder y a su caída.",
+    "confidence": "high"
+  },
+  {
+    "id": "762317",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762788",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "273706",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762804",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En la villa de Fuente Ovejuna, los vecinos sufren los abusos del comendador. La obra dramática enfrenta la autoridad del poderoso con la dignidad de la comunidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "283563",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "670972",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  }
+]

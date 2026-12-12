@@ -1,0 +1,1467 @@
+[
+  {
+    "id": "1184452",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084039",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177272",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095588",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1186985",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023486",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074608",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140495",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Graceling",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Katsa posee una habilidad extraordinaria para matar y se ve obligada a utilizarla al servicio de su tío, el rey. Cuando conoce al príncipe Po, empieza a cuestionar su destino y descubre una amenaza que afecta a los reinos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140487",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Graceling",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La asesina y el príncipe"
+      ],
+      "note": "Una nueva protagonista amplía el mundo de la primera novela."
+    },
+    "synopsis": "En el reino de los Dells, la joven Fuego es el último monstruo humano y posee una belleza y una capacidad de controlar mentes que despiertan temor y celos. Sus dones la sitúan en el centro de las tensiones del reino.",
+    "confidence": "high"
+  },
+  {
+    "id": "1163021",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181737",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103141",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110708",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1070385",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La prometida",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Lady Hollis Brite ha crecido en la corte de Coroa soñando con conquistar al joven rey Jameson. Sus aspiraciones y su lugar en la corte se ponen a prueba cuando debe elegir qué futuro desea.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099148",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La prometida",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "La prometida"
+      ],
+      "note": null
+    },
+    "synopsis": "Lady Hollis Brite ha crecido en la corte de Coroa y ha soñado con el favor del joven rey Jameson. En esta segunda parte, afronta las consecuencias de sus decisiones y un futuro incierto.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023397",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Relatos de un nuevo mundo",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Tras la destrucción causada por los seres humanos, el sol ha arrasado las ciudades y distintas tribus luchan por sobrevivir. En ese mundo hostil, la magia y las alianzas pueden cambiar su destino.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1057331",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1024552",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Después de dieciocho años en Canadá, un salvadoreño vuelve a su país y comparte con un conocido el profundo rechazo que le provoca lo que encuentra. Su diatriba alcanza desde la cultura y el paisaje hasta los hábitos cotidianos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166293",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099053",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103162",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1194690",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1011156",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Bilogía Cordura",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "El día que se perdió la cordura"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038703",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140537",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099085",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103161",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144624",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Escalofríos de Fazbear",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada volumen reúne relatos de terror ambientados en el universo de Five Nights at Freddy’s."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144610",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Escalofríos de Fazbear",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El parque de bolas"
+      ],
+      "note": "Cada volumen reúne relatos de terror ambientados en el universo de Five Nights at Freddy’s."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200947",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200957",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116046",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128354",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166326",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Hannah Brooks es una guardaespaldas de élite contratada para proteger a Jack Stapleton, una estrella de Hollywood que ha recibido amenazas. Cuando el actor vuelve a casa por la enfermedad de su madre, Hannah debe acompañarlo sin revelar su verdadera misión.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194689",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023523",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Javier Cercas reconstruye la historia de su tío abuelo Manuel Mena, que murió en la batalla del Ebro en 1938. Su investigación familiar se enfrenta a la memoria de un joven que combatió por el bando franquista.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050728",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Terra Alta",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Melchor Marín, antiguo presidiario convertido en policía y lector apasionado de Los miserables, investiga un crimen en la Terra Alta. El caso lo enfrenta a la violencia y a las tensiones de una comunidad del sur de Cataluña.",
+    "confidence": "high"
+  },
+  {
+    "id": "1054868",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Javier Cercas reconstruye la historia de su tío abuelo Manuel Mena, que murió en la batalla del Ebro en 1938. Su investigación familiar se enfrenta a la memoria de un joven que combatió por el bando franquista.",
+    "confidence": "high"
+  },
+  {
+    "id": "1054150",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Un escritor investiga un episodio de la Guerra Civil: la huida del falangista Rafael Sánchez Mazas de un fusilamiento y su encuentro con un miliciano. La búsqueda lo lleva a explorar la memoria de la guerra y a las personas que la vivieron.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203506",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En 2023 Javier Cercas acompaña al papa Francisco en un viaje oficial a Mongolia. A partir de esa experiencia, el escritor reflexiona sobre el Vaticano, la fe y su propio viaje.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1200935",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Fénix y dragón",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050454",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "En esta novela ejemplar de Cervantes, dos jóvenes enamorados afrontan las separaciones y los peligros que les impone el destino. La historia combina aventuras marítimas y conflictos bélicos con una visión idealizada del amor.",
+    "confidence": "high"
+  },
+  {
+    "id": "72779",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170073",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170064",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "A partir de testimonios reales, la novela retrata a mujeres españolas encarceladas por razones políticas durante la Guerra Civil y el franquismo. Sus vidas muestran los vínculos y las dificultades que comparten dentro y fuera de la prisión.",
+    "confidence": "high"
+  },
+  {
+    "id": "1163027",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1163012",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023509",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": "Una selección de relatos policiales de los inicios de Raymond Chandler. El autor recuperó y reelaboró parte de estos textos en novelas posteriores.",
+    "confidence": "high"
+  },
+  {
+    "id": "1200961",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110674",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1096018",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La prueba",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La prueba"
+      ],
+      "note": null
+    },
+    "synopsis": "Cia ha superado la Prueba y comienza sus estudios universitarios en un mundo marcado por la selección y la manipulación. Allí descubre la existencia de una rebelión y se enfrenta a nuevas decisiones peligrosas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1095556",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La prueba",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Tras unas guerras devastadoras, la sociedad se ha reorganizado bajo la Comunidad Unificada. Cia sueña con estudiar en la universidad, pero antes deberá superar un exigente proceso de selección.",
+    "confidence": "high"
+  },
+  {
+    "id": "1095557",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La prueba",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "La prueba",
+        "La iniciación"
+      ],
+      "note": null
+    },
+    "synopsis": "Cia afronta nuevas pruebas en un mundo hostil donde la lucha por sobrevivir pone a prueba su humanidad. Es la tercera entrega de la trilogía distópica La prueba.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044290",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187605",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1119048",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En la costa inglesa de Dorset, la joven Mary Anning descubre fósiles que despiertan su pasión por unas criaturas extraordinarias. Sus hallazgos desafían las ideas científicas de principios del siglo XIX.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099122",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1130845",
+    "category": "novela",
+    "subgenres": [
+      "terror"
+    ],
+    "saga": {
+      "name": "Gwendy",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La caja de botones de Gwendy"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103143",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099055",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "999032",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023551",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Tras la desaparición de su tía, la hermana Margaret, Mare acude al convento para recoger sus pertenencias. Entre ellas encuentra un misterioso relicario dorado que despierta su curiosidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1083967",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Deepak Chopra propone prácticas de meditación orientadas a cultivar la conciencia y el bienestar. El libro incluye ejercicios sencillos, un programa de siete días y 52 mantras.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194684",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un programa de treinta días propone explorar el yoga como camino de transformación y autoconocimiento. Incluye 55 posturas ilustradas y ejercicios para cultivar la conciencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1215219",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Deepak Chopra explora la relación entre la inteligencia artificial y el crecimiento personal. El libro aborda sus posibles usos para el bienestar y la vida espiritual.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1070402",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1056884",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido fotográfico por prácticas y objetos rituales del vudú africano. El autor se basa en sus investigaciones en Camerún y entre comunidades de la diáspora camerunesa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1050171",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "En Hawkins, durante las fiestas de 1984, Once pregunta a su padre adoptivo, el sheriff Hopper, por sus años como policía en Nueva York. Él comienza a contarle una investigación de aquel tiempo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1187034",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1090011",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "La monja budista Pema Chödrön reflexiona sobre cómo afrontar la vulnerabilidad y las dificultades de la vida. Propone abrirse a la incomodidad en lugar de huir de ella.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1166329",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110660",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1047634",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Narval y Medu",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Las aventuras de los amigos pueden leerse por separado."
+    },
+    "synopsis": "Narval es un entusiasta amante de los gofres y Medu es una medusa más escéptica. Los dos amigos comparten aventuras en una serie de divertidas historias breves en cómic.",
+    "confidence": "high"
+  },
+  {
+    "id": "1047635",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Narval y Medu",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Narval, unicornio marino"
+      ],
+      "note": "Las aventuras de los amigos pueden leerse por separado."
+    },
+    "synopsis": "Narval y su amigo Medu protagonizan historias breves llenas de humor. En esta entrega imaginan aventuras de superhéroes bajo el mar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1047677",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Narval y Medu",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Narval, unicornio marino",
+        "Super-Narval y Medu Shock",
+        "Crema de Cacahuete y Medu"
+      ],
+      "note": "Las aventuras de los amigos pueden leerse por separado."
+    },
+    "synopsis": "El entusiasta Narval y su amigo Medu, una medusa más escéptica, viven aventuras submarinas. El libro reúne historias breves en cómic sobre su amistad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1084219",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Narval y Medu",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Narval, unicornio marino",
+        "Super-Narval y Medu Shock"
+      ],
+      "note": "Las aventuras de los amigos pueden leerse por separado."
+    },
+    "synopsis": "Narval y Medu regresan con nuevas historias breves en cómic. Sus distintas maneras de ver el mundo dan pie a aventuras y situaciones divertidas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1086755",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Narval y Medu",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "Narval, unicornio marino",
+        "Super-Narval y Medu Shock",
+        "Crema de Cacahuete y Medu",
+        "Narval y nutry"
+      ],
+      "note": "Las aventuras de los amigos pueden leerse por separado."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110654",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Narval y Medu",
+      "pos": 6,
+      "total": null,
+      "before": [
+        "Narval, unicornio marino",
+        "Super-Narval y Medu Shock",
+        "Crema de Cacahuete y Medu",
+        "Narval y nutry",
+        "¡Feliz Narvidad!"
+      ],
+      "note": "Las aventuras de los amigos pueden leerse por separado."
+    },
+    "synopsis": "Narval y su amigo Medu comparten nuevas aventuras submarinas en historias breves en cómic. El entusiasmo de uno contrasta con el carácter más cauteloso del otro.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023517",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "Bajo sospecha",
+      "pos": 2,
+      "total": 7,
+      "before": [
+        "Bajo sospecha"
+      ],
+      "note": "Cada entrega investiga un caso distinto con Laurie Moran."
+    },
+    "synopsis": "Amanda Pearce desaparece misteriosamente la víspera de su boda en Palm Beach. Cinco años después, la productora de televisión Laurie Moran se interesa por el caso sin resolver.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170039",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "La productora Laurie Moran prepara su boda con Alex cuando Johnny, el sobrino de siete años de este, desaparece en la playa. Mientras pasa el tiempo, la familia y los investigadores tratan de encontrarlo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023520",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Odisea espacial",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": "Esta edición reúne las cuatro novelas de la serie."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184434",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "En la Inglaterra de comienzos del siglo XIX, dos magos emprenden el regreso de la magia a la vida pública. Sus ambiciones y sus distintas ideas sobre ese arte los llevan por caminos inesperados.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103107",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Piranesi vive en una inmensa casa de salas y pasillos adornados con miles de estatuas. Mientras explora su mundo, donde también irrumpe el océano, trata de comprender sus misterios.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044387",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1064635",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181726",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Hacia 1600, el marino inglés John Blackthorne naufraga en las costas de Japón y cae en manos de samuráis. En un país desconocido para él, debe aprender a moverse entre costumbres y poderes que apenas comprende.",
+    "confidence": "high"
+  },
+  {
+    "id": "1153785",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Georgie ha dedicado su vida a trabajar como asistente personal en Los Ángeles. Al regresar a su ciudad natal y reencontrar su diario, empieza a preguntarse qué quiere hacer con su propia vida.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084265",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099082",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una historia de amor, valentía y lealtad conecta la Habana de la Revolución con el exilio cubano en Miami. Entre ambas épocas se despliegan vínculos y secretos familiares.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128308",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1011151",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Ready Player One",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1026878",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Zack Lightman es un adolescente aficionado a los videojuegos que sueña con escapar de la monotonía. Su vida cambia cuando cree ver una nave salida de Armada, su juego favorito.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110642",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Una secretaria de Estado estadounidense debe afrontar una crisis internacional de consecuencias imprevisibles. Este thriller político sigue las decisiones y maniobras que se suceden entre bastidores.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1069111",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034704",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1157968",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Mickey Bolitar",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Tras la muerte de su padre, Mickey Bolitar se muda con su tío Myron mientras su madre sigue un tratamiento de desintoxicación. Adaptarse a un nuevo instituto ya es difícil antes de que tenga que enfrentarse a una inquietante desaparición.",
+    "confidence": "high"
+  },
+  {
+    "id": "668550",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un extraño llega a un pequeño pueblo con once lingotes de oro y plantea a sus habitantes una inquietante propuesta. La visita pone a prueba sus ideas sobre el bien y el mal.",
+    "confidence": "high"
+  },
+  {
+    "id": "881121",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Paulo Coelho narra un viaje iniciático por el Camino de Santiago. Su peregrinación combina experiencias personales con reflexiones espirituales.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1016416",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En este relato parcialmente autobiográfico, un joven Paulo Coelho viaja después de recorrer América Latina. Su búsqueda personal se desarrolla en el ambiente de la generación hippie.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074510",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un joven arquero desafía al maestro Tetsuya, conocido por su destreza. El encuentro da paso a enseñanzas sobre la concentración, las decisiones y el camino personal.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128259",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Paulo Coelho relata una peregrinación de carácter iniciático. A través del viaje, reflexiona sobre la búsqueda espiritual y el sentido de la experiencia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1136021",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "En la oscuridad",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089968",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023502",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Durante unas vacaciones en el valle de Aosta, Pietro conoce a Bruno, un muchacho de la montaña. Juntos recorren el paisaje alpino e inician una amistad que marcará sus vidas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1045246",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1096040",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061733",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061734",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061735",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050284",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103170",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103144",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095564",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140557",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1119057",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084038",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1096074",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En Londres, en 1826, la criada Frannie Langton es juzgada por el asesinato de sus empleadores. Ante el tribunal cuenta su vida, desde su juventud en una plantación jamaicana hasta su llegada a Inglaterra.",
+    "confidence": "high"
+  },
+  {
+    "id": "1086775",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los juegos del hambre",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Los juegos del hambre",
+        "En llamas",
+        "Sinsajo"
+      ],
+      "note": "Es una precuela de la trilogía original."
+    },
+    "synopsis": "A los dieciocho años, Coriolanus Snow espera recuperar las oportunidades que su familia perdió tras la guerra. Convertirse en mentor de los Juegos del Hambre podría abrirle las puertas de la universidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1169345",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los juegos del hambre",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Los juegos del hambre",
+        "En llamas",
+        "Sinsajo"
+      ],
+      "note": "Es una precuela de la trilogía original."
+    },
+    "synopsis": "A los dieciocho años, Coriolanus Snow espera recuperar las oportunidades que su familia perdió tras la guerra. Convertirse en mentor de los Juegos del Hambre podría abrirle las puertas de la universidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190876",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los juegos del hambre",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "Los juegos del hambre",
+        "En llamas",
+        "Sinsajo",
+        "Balada de pájaros cantores y serpientes"
+      ],
+      "note": "Es una precuela de la trilogía original."
+    },
+    "synopsis": "Haymitch Abernathy desea pasar su decimosexto cumpleaños con su novia, Lenore Dove. Pero ese día coincide con la cosecha de los quincuagésimos Juegos del Hambre.",
+    "confidence": "high"
+  },
+  {
+    "id": "921020",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los juegos del hambre",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En Panem, un territorio surgido tras la devastación de Norteamérica, el poder obliga a los distritos a enviar jóvenes a un brutal espectáculo televisado. Katniss Everdeen se enfrenta a los Juegos del Hambre y a las reglas impuestas por el Capitolio.",
+    "confidence": "high"
+  },
+  {
+    "id": "967884",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los juegos del hambre",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En Panem, un territorio surgido tras la devastación de Norteamérica, el poder obliga a los distritos a enviar jóvenes a un brutal espectáculo televisado. Katniss Everdeen se enfrenta a los Juegos del Hambre y a las reglas impuestas por el Capitolio.",
+    "confidence": "high"
+  },
+  {
+    "id": "967885",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los juegos del hambre",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Los juegos del hambre"
+      ],
+      "note": null
+    },
+    "synopsis": "Tras desafiar al Capitolio, Katniss descubre que sus actos han adquirido un significado inesperado para los distritos de Panem. Mientras crece la tensión política, debe afrontar nuevas amenazas.",
+    "confidence": "high"
+  },
+  {
+    "id": "967886",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los juegos del hambre",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Los juegos del hambre",
+        "En llamas"
+      ],
+      "note": null
+    },
+    "synopsis": "Katniss vive ahora en el distrito 13 mientras la rebelión contra el Capitolio se extiende. Los rebeldes quieren que se convierta en el símbolo de su causa.",
+    "confidence": "high"
+  },
+  {
+    "id": "1057316",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050191",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1169313",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095587",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "822369",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un periodista investiga la aparente muerte por suicidio de su hermano gemelo, que era policía. Al profundizar en el caso, descubre otras muertes similares que también podrían ocultar algo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1054219",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Cuando un hombre muere por las complicaciones de un disparo recibido diez años antes, Harry Bosch reabre el caso. Junto a la joven detective Lucía Soto, descubre que la investigación tiene implicaciones más amplias.",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "549707",
+    "category": "novela",
+    "subgenres": [
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "El escritor Thad Beaumont decide abandonar el seudónimo con el que publica novelas violentas. Pero su identidad literaria parece cobrar vida y amenaza con destruir la suya.",
+    "confidence": "high"
+  },
+  {
+    "id": "538703",
+    "category": "novela",
+    "subgenres": [
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "En una carretera de Nevada, varios viajeros caen en manos de un agente de policía aterrador. La pequeña localidad de Desesperación oculta una fuerza mucho más antigua y peligrosa.",
+    "confidence": "high"
+  },
+  {
+    "id": "874016",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Poppy pierde su anillo de compromiso y encuentra un teléfono móvil que decide utilizar. Su dueño, el empresario Sam, reclama sus mensajes y ambos comienzan una inesperada relación.",
+    "confidence": "high"
+  },
+  {
+    "id": "954678",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Audrey, de catorce años, lleva meses recluida en casa de sus padres. Con ayuda de su psiquiatra, intenta superar la ansiedad y recuperar una vida normal.",
+    "confidence": "high"
+  },
+  {
+    "id": "978526",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Los Ravenel",
+      "pos": 1,
+      "total": 7,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Devon Ravenel hereda el título de conde y una propiedad arruinada de su primo. Al decidir venderlo todo, apenas considera el futuro de las tres hermanas del difunto.",
+    "confidence": "medium"
+  },
+  {
+    "id": "880404",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "883132",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Los Hathaway",
+      "pos": 3,
+      "total": 5,
+      "before": [
+        "Tuya a medianoche",
+        "Seducción al amanecer"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "983613",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Los Ravenel",
+      "pos": 2,
+      "total": 7,
+      "before": [
+        "Un seductor sin corazón"
+      ],
+      "note": null
+    },
+    "synopsis": "Helen Ravenel desafía las convenciones para reunirse con Rhys Winterborne, tras romper su compromiso. Decide entregarse a él para obligar a su primo Devon a aceptar la unión.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103138",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Los Ravenel",
+      "pos": 6,
+      "total": 7,
+      "before": [
+        "Un seductor sin corazón",
+        "Casarse con él",
+        "El diablo en primavera",
+        "Hola, extraño",
+        "La hija del diablo"
+      ],
+      "note": null
+    },
+    "synopsis": "Cassandra Ravenel sueña con casarse por amor. Aunque se siente atraída por el magnate ferroviario Tom Severin, se aleja de él cuando le confiesa que es incapaz de amar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "983617",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Las Florero",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "962620",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Tifani Fanelli parece llevar una vida ideal. Sin embargo, un episodio traumático de sus años en la escuela Bradley vuelve a perseguirla.",
+    "confidence": "high"
+  },
+  {
+    "id": "293011",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "541338",
+    "category": "novela",
+    "subgenres": [
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Dos hermanas llegan a un pueblo de montaña y descubren que sus habitantes han desaparecido o muerto misteriosamente. La investigación las enfrenta a una presencia inexplicable.",
+    "confidence": "high"
+  },
+  {
+    "id": "978537",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un joven recorre Estados Unidos en busca de aventura. Sus viajes lo llevan especialmente a Alaska.",
+    "confidence": "high"
+  },
+  {
+    "id": "283419",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "989560",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Mia, Oliver y Jorge recorren las islas tropicales de Poptropica. Allí encuentran criaturas desaparecidas hace mucho tiempo y se orientan con un mapa interactivo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762122",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En la Praga marcada por la invasión soviética, Tomás, Teresa, Sabina y Franz viven relaciones atravesadas por el deseo y la política. Sus historias exploran el peso de las decisiones y la fragilidad de la vida.",
+    "confidence": "high"
+  },
+  {
+    "id": "735713",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "978516",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El quinteto del tiempo",
+      "pos": 1,
+      "total": 5,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Tres ancianas conducen a Meg y a su hermano Charles a otro planeta para buscar a su padre desaparecido. Los jóvenes deben afrontar terribles pruebas para intentar salvarlo.",
+    "confidence": "high"
+  },
+  {
+    "id": "283440",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762128",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Andrea llega a Barcelona para estudiar y se instala en casa de sus familiares. Allí descubre un ambiente asfixiante y conflictivo en la posguerra española.",
+    "confidence": "high"
+  },
+  {
+    "id": "945800",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Jhumpa Lahiri relata su relación con el italiano y su experiencia de vivir y escribir en Italia. El libro reflexiona sobre el aprendizaje de una lengua y la identidad de la escritora.",
+    "confidence": "high"
+  },
+  {
+    "id": "986196",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Solomon, un niño etíope de once años, sueña con convertirse en corredor profesional. Para entrenarse, recorre corriendo los ocho kilómetros que separan su casa de la escuela.",
+    "confidence": "high"
+  },
+  {
+    "id": "271313",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "248074",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un poemario atento al despertar de la naturaleza y de los seres humanos. Celebra el desorden de la vida y los amores edénicos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "803757",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "863981",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238733",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "287041",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta edición bilingüe reúne poemas de Gilbert Langevin, entre ellos un manuscrito preparado por el autor hacia 1994. Sus versos ofrecen una mirada crítica sobre el mundo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "810519",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "669469",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta edición bilingüe presenta el poemario publicado en 1963 por Gatien Lapointe. El epílogo lo sitúa como una obra fundamental de la literatura nacional quebequense.",
+    "confidence": "medium"
+  },
+  {
+    "id": "535581",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283536",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "275949",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207509",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "788070",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Millennium",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "El periodista Mikael Blomkvist investiga la desaparición de una joven ocurrida décadas atrás. En su búsqueda recibe la ayuda de Lisbeth Salander, una investigadora de métodos poco convencionales.",
+    "confidence": "high"
+  },
+  {
+    "id": "986380",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Pax",
+      "pos": 1,
+      "total": 10,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Los hermanos Alrik y Viggo viven con una familia de acogida porque su madre no puede cuidarlos. Su aventura abre una serie fantástica con elementos de terror.",
+    "confidence": "medium"
+  },
+  {
+    "id": "986382",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Pax",
+      "pos": 2,
+      "total": 10,
+      "before": [
+        "El bastón maldito"
+      ],
+      "note": null
+    },
+    "synopsis": "Alrik y Viggo viven con una familia de acogida mientras su madre no puede hacerse cargo de ellos. En esta segunda entrega continúa su aventura fantástica y de terror.",
+    "confidence": "medium"
+  },
+  {
+    "id": "986381",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Pax",
+      "pos": 3,
+      "total": 10,
+      "before": [
+        "El bastón maldito",
+        "El perro diabólico"
+      ],
+      "note": null
+    },
+    "synopsis": "Alrik y Viggo siguen viviendo con una familia de acogida porque su madre no puede cuidar de ellos. La tercera entrega continúa su aventura fantástica con elementos de terror.",
+    "confidence": "medium"
+  },
+  {
+    "id": "283830",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tras la muerte de su padre, Dominique Lauzon evoca su juventud en el suroeste obrero de Montreal durante los años cincuenta. El poemario explora la memoria familiar y personal.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1203476",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "539913",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238846",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "922666",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Matar a un ruiseñor",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En una pequeña ciudad de Alabama durante los años treinta, Scout observa la vida de sus vecinos. Su padre, abogado, acepta defender a un hombre negro acusado de violar a una mujer blanca.",
+    "confidence": "high"
+  },
+  {
+    "id": "928322",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Matar a un ruiseñor",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Matar un ruiseñor"
+      ],
+      "note": "Publicada después, aunque fue escrita antes que la primera novela."
+    },
+    "synopsis": "Scout regresa a Maycomb, Alabama, para visitar a su padre, Atticus, veinte años después. El reencuentro la enfrenta a la sociedad en la que creció y de la que se había alejado al mudarse a Nueva York.",
+    "confidence": "high"
+  },
+  {
+    "id": "983623",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Coughlin",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Cualquier otro día",
+        "Vivir de noche"
+      ],
+      "note": null
+    },
+    "synopsis": "En 1943, mientras el mundo está en guerra, la mafia prospera en Estados Unidos. Joe Coughlin ha cedido el control de sus negocios en Florida y actúa como consejero en la sombra.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1215220",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Una historia de fantasía que combina aventura, magia y una relación que se desarrolla lentamente. Sus protagonistas deben decidir si pueden confiar el uno en el otro.",
+    "confidence": "medium"
+  },
+  {
+    "id": "561562",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1211614",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Moana navega por el océano con su tripulación, Pua y Heihei, siguiendo los pasos de sus antepasados. Juntos buscan nuevas islas y viven aventuras en el mar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "802828",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "946995",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "terror",
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "Joanna se muda con su familia a la tranquila localidad de Stepford. Allí empieza a inquietarla el comportamiento aparentemente perfecto de las mujeres del lugar.",
+    "confidence": "high"
+  },
+  {
+    "id": "986294",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El libro reconstruye la operación Dinamo, ordenada para evacuar a Inglaterra al cuerpo expedicionario británico y a soldados franceses cercados por las tropas alemanas. La evacuación se desarrolló entre finales de mayo y principios de junio de 1940.",
+    "confidence": "high"
+  },
+  {
+    "id": "914991",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762314",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "José Cemí crece en Cuba rodeado de su familia y se adentra en el mundo de la poesía y el conocimiento. Su formación se despliega en una novela de lenguaje exuberante.",
+    "confidence": "high"
+  },
+  {
+    "id": "238737",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "238738",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238753",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283413",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762318",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207498",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254465",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Janie siente que su grupo de amigas la deja de lado y se burla de sus gustos y de su forma de vestir. En medio de esa situación, cuenta con el apoyo de su mejor amiga, Maya.",
+    "confidence": "medium"
+  },
+  {
+    "id": "672907",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este poemario de Diana Lichy explora la memoria, el olvido y la experiencia de la ciudad. Sus versos se detienen en lo que tienen en común distintos lugares.",
+    "confidence": "medium"
+  },
+  {
+    "id": "558339",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "Estos relatos retratan la vida y el trabajo de los mineros del carbón en Chile. Sus personajes enfrentan la dureza de las faenas y las desigualdades sociales.",
+    "confidence": "high"
+  },
+  {
+    "id": "238026",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "870420",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Dexter",
+      "pos": 5,
+      "total": 8,
+      "before": [
+        "El oscuro pasajero",
+        "Querido Dexter",
+        "Dexter en la oscuridad",
+        "Dexter por decisión propia"
+      ],
+      "note": null
+    },
+    "synopsis": "Dexter, el célebre asesino en serie, regresa en una quinta entrega de sus aventuras. La novela retoma al personaje popularizado también por la televisión.",
+    "confidence": "medium"
+  },
+  {
+    "id": "539952",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "770609",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762696",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Magasin général",
+      "pos": 1,
+      "total": 9,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En el Quebec rural de los años veinte, Marie es una joven viuda que dirige el almacén general de su pueblo. La llegada de un forastero altera su rutina y la vida de la comunidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "928951",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Magasin général",
+      "pos": 2,
+      "total": 9,
+      "before": [
+        "Marie"
+      ],
+      "note": null
+    },
+    "synopsis": "La vida de Marie, joven viuda y dueña del almacén general, continúa en el Quebec rural de los años veinte. La llegada de un forastero anima la vida del pueblo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "906856",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Magasin général",
+      "pos": 3,
+      "total": 9,
+      "before": [
+        "Marie",
+        "Serge"
+      ],
+      "note": null
+    },
+    "synopsis": "En el Quebec rural de los años veinte, Marie lleva el almacén general de su pueblo. La llegada de un forastero la saca de la monotonía y transforma la vida cotidiana de la comunidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "881398",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "971737",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "914997",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "818388",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "723355",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "978546",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238702",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "770586",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257178",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Mágicas",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Cuatro princesas nacidas el mismo año están conectadas por la magia de sus estaciones. Alaska Winter, la princesa del Invierno, vive en las Montañas de Nieve y disfruta paseando por su reino.",
+    "confidence": "medium"
+  },
+  {
+    "id": "237986",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "763509",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762133",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Jason Bourne",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El caso Bourne"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "868081",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Hal Ambler, un espía encerrado en un centro psiquiátrico ultrasecreto de Virginia, consigue escapar. Al salir descubre que, oficialmente, parece no existir.",
+    "confidence": "medium"
+  },
+  {
+    "id": "891906",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238747",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283432",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "942299",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Los crímenes de Fjällbacka",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "La princesa de hielo",
+        "Los gritos del pasado",
+        "Las hijas del frío",
+        "Crimen en directo"
+      ],
+      "note": "Cada investigación es independiente, pero la vida de los protagonistas avanza."
+    },
+    "synopsis": "El inspector Patrik Hedström investiga un caso relacionado con un diario escrito durante la Segunda Guerra Mundial. Lo acompaña Erica Falck, ahora su esposa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "283540",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "870421",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "935173",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238685",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "283435",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "770603",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1211605",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271288",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181728",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Ffion Morgan",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En Nochevieja, Rhys Lloyd celebra con sus invitados el éxito de un proyecto inmobiliario de lujo a orillas de un lago galés. Durante la noche encuentran su cuerpo en el agua y comienza la investigación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "710981",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257181",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Zoe tiene cinco años y trata de entender y expresar lo que siente. En estos cuentos la acompaña Alfred, su querido peluche.",
+    "confidence": "medium"
+  },
+  {
+    "id": "770593",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283423",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "238763",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238698",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238701",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "238782",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238734",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "852994",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762293",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254508",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El libro presenta a más de cuarenta mujeres destacadas en ámbitos como el activismo, los negocios, la política y las artes. Combina sus perfiles con recetas de cocina.",
+    "confidence": "medium"
+  },
+  {
+    "id": "238849",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254464",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Mika y Kuro viven con su abuela Clotilde, una artista que ha perdido la inspiración. Cuando ella se va de viaje, encuentran un pincel misterioso.",
+    "confidence": "medium"
+  },
+  {
+    "id": "558987",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "985588",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "963921",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110673",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762716",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762117",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762118",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "216554",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una mirada histórica y crítica a diversas prácticas artísticas realizadas generalmente en directo. La obra aborda el arte de acción y la performance.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762131",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Piscine Molitor Patel es un adolescente indio e hijo del dueño de un zoológico de Pondicherry. Un naufragio en el Pacífico lo enfrenta a una experiencia extraordinaria de supervivencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "738971",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El autor invita a recorrer el libro como si fuera una casa o un conjunto de cartas. Sus poemas hablan de la infancia, la vida cotidiana y pasiones como la música y la pintura.",
+    "confidence": "medium"
+  },
+  {
+    "id": "854709",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Canción de hielo y fuego",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Juego de tronos"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "854710",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Canción de hielo y fuego",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Varias familias nobles luchan por el poder en los Siete Reinos. Mientras tanto, al norte del reino despiertan amenazas antiguas.",
+    "confidence": "high"
+  },
+  {
+    "id": "854711",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Canción de hielo y fuego",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Juego de tronos",
+        "Choque de reyes"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "854713",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Canción de hielo y fuego",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Juego de tronos",
+        "Choque de reyes",
+        "Tormenta de espadas"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "857036",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Canción de hielo y fuego",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "Juego de tronos",
+        "Choque de reyes",
+        "Tormenta de espadas",
+        "Festín de cuervos"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "907127",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "relatos"
+    ],
+    "saga": {
+      "name": "Wild Cards",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El comienzo",
+        "Ases en lo alto"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "907128",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "relatos"
+    ],
+    "saga": {
+      "name": "Wild Cards",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El comienzo"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "955948",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura",
+      "relatos"
+    ],
+    "saga": {
+      "name": "Dunk y Egg",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Reúne las tres novelas cortas publicadas de Dunk y Egg."
+    },
+    "synopsis": "El caballero errante Dunk y su joven escudero Egg recorren Poniente antes de los acontecimientos de Canción de hielo y fuego. Este volumen reúne tres de sus aventuras.",
+    "confidence": "high"
+  },
+  {
+    "id": "995052",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "relatos"
+    ],
+    "saga": {
+      "name": "Wild Cards",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "843685",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  }
+]

@@ -1,0 +1,1411 @@
+[
+  {
+    "id": "271271",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283453",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "852513",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762805",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En la Cuba revolucionaria, tres jóvenes y una mujer afrontan sus ilusiones amorosas y vitales. La Habana del racionamiento sirve de escenario a sus desencantos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257222",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Jotadé",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Una noche de julio, dos hombres son asesinados y arrojados desde un puente de la M-30 en Madrid. El caso apunta inicialmente a un ajuste de cuentas entre clanes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257233",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Jotadé",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Jotadé"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "968669",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección reúne obras destacadas de la pintura francesa de distintas épocas. Incluye artistas como Monet, Delacroix, Renoir y Cézanne.",
+    "confidence": "high"
+  },
+  {
+    "id": "536173",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "825907",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En la Europa del siglo XIX, un falsificador se mueve entre conspiraciones y redes de espionaje. La novela explora la fabricación y difusión de mitos antisemitas.",
+    "confidence": "high"
+  },
+  {
+    "id": "845156",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "926694",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En Milán, un grupo de periodistas prepara un periódico concebido para ejercer presiones. Sus pesquisas sobre asuntos silenciados relacionados con Mussolini los ponen en peligro.",
+    "confidence": "high"
+  },
+  {
+    "id": "530661",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238796",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238669",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "995053",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238831",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "283436",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283434",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "283410",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1215200",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En Los Ángeles de 1981, Bret comienza su último curso de secundaria junto a un exclusivo grupo de amigos. Su vida adolescente transcurre bajo la sombra de un asesino en serie.",
+    "confidence": "high"
+  },
+  {
+    "id": "1254454",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283545",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "763440",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254513",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762270",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "709883",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este libro bilingüe reúne textos entre la prosa y la poesía de Jorge Esquinca. La obra recibió el Premio Nacional de Poesía Aguascalientes en 1990.",
+    "confidence": "high"
+  },
+  {
+    "id": "802806",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "La novela recrea la vida de Malinalli, conocida como Malinche, en el contexto de la conquista de México. Su voz y su relación con Hernán Cortés ofrecen una mirada sobre el encuentro entre dos mundos.",
+    "confidence": "high"
+  },
+  {
+    "id": "762212",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762091",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una joven acompaña a su padre moribundo y reflexiona sobre el don que este poseía. Era capaz de percibir los pensamientos de otras personas.",
+    "confidence": "high"
+  },
+  {
+    "id": "852989",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "La novela recrea la vida de Malinalli, conocida como Malinche, en el contexto de la conquista de México. Su voz y su relación con Hernán Cortés ofrecen una mirada sobre el encuentro entre dos mundos.",
+    "confidence": "high"
+  },
+  {
+    "id": "283437",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271300",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762132",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Tres hermanas cuentan sus vidas mediante monólogos entrelazados. Sus historias se despliegan en veintiséis capítulos ordenados alfabéticamente.",
+    "confidence": "high"
+  },
+  {
+    "id": "762709",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Una directora de cine y un poeta forman una célebre pareja en la España contemporánea. Sus vidas permiten retratar un mundo de vanidades entre la comedia y el drama.",
+    "confidence": "high"
+  },
+  {
+    "id": "762206",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una mujer de treinta y tantos años relata en forma de diario su experiencia al convertirse en madre. Su testimonio combina reflexión y amor.",
+    "confidence": "high"
+  },
+  {
+    "id": "1169985",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "973717",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "970116",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de fotografías comentadas presenta el patrimonio de Honduras. Las imágenes proceden de expediciones de un equipo de reporteros, fotógrafos, dibujantes y científicos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "889846",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "La familia Corleone busca abrirse camino en el Nueva York de la Gran Depresión. La novela se adentra en los orígenes del poder de Vito y de su entorno.",
+    "confidence": "high"
+  },
+  {
+    "id": "783058",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "La catedral del mar",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En la Barcelona medieval, la construcción de Santa María del Mar enmarca el destino de dos amigos. Sus caminos los llevan hacia la vida militar y la religiosa.",
+    "confidence": "high"
+  },
+  {
+    "id": "271314",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1203496",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238766",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "273709",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "554172",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "763465",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Más allá de las tres dunas",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Más allá de las tres dunas"
+      ],
+      "note": null
+    },
+    "synopsis": "Un espejo del antiguo Egipto vuelve a manos de unos jóvenes tras años desaparecido. Los jeroglíficos ocultos en sus vendas plantean un enigma difícil de descifrar.",
+    "confidence": "high"
+  },
+  {
+    "id": "770606",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "539943",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Las peripecias de Periquillo ofrecen un retrato satírico de la sociedad mexicana. Su vida lo lleva a pasar por diversos oficios y ambientes.",
+    "confidence": "high"
+  },
+  {
+    "id": "238739",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238822",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254518",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "948761",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Dos amigas",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "La amiga estupenda"
+      ],
+      "note": null
+    },
+    "synopsis": "En el Nápoles de los años sesenta, Lila trabaja en el negocio de la familia de su marido mientras Elena continúa estudiando. La amistad entre ambas sigue marcada por sus caminos diferentes.",
+    "confidence": "high"
+  },
+  {
+    "id": "955679",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Dos amigas",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "La amiga estupenda",
+        "Un mal nombre"
+      ],
+      "note": null
+    },
+    "synopsis": "A finales de los años sesenta, Elena acaba sus estudios en Pisa mientras se extienden los movimientos feministas y de protesta. Su amistad con Lila sigue acompañando sus distintas trayectorias.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023477",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "El señor Machi, un empresario sin escrúpulos, descubre un cadáver en el maletero de su BMW. Durante las horas siguientes intenta encontrar una salida a la situación.",
+    "confidence": "high"
+  },
+  {
+    "id": "762098",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "539920",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Bridget Jones",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Bridget Jones relata en su diario sus tropiezos amorosos y laborales. Con ironía, intenta dar sentido a las expectativas que pesan sobre su vida.",
+    "confidence": "high"
+  },
+  {
+    "id": "243156",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "950447",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762241",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Emma Bovary sueña con una vida más apasionada que su matrimonio y su rutina provinciana. Sus deseos chocan con las convenciones y las limitaciones de su entorno.",
+    "confidence": "high"
+  },
+  {
+    "id": "762203",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "790551",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Una joven estudiosa del arte busca un cuadro perdido de Modigliani. Su investigación se cruza con una trama de negocios y falsificaciones en el mercado artístico.",
+    "confidence": "high"
+  },
+  {
+    "id": "788069",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Antonia Gallo dirige la seguridad de un laboratorio escocés. El robo de muestras de un virus mortal coincide con la toma de rehenes de la familia de su empleador.",
+    "confidence": "high"
+  },
+  {
+    "id": "799238",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "Kingsbridge",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Las novelas recorren distintas épocas de Kingsbridge."
+    },
+    "synopsis": "En la Inglaterra del siglo XII, la construcción de una catedral transforma la vida de una comunidad. Alrededor de la obra se entrecruzan ambiciones, conflictos y esperanzas.",
+    "confidence": "high"
+  },
+  {
+    "id": "799258",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "Kingsbridge",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Los pilares de la Tierra"
+      ],
+      "note": "Las novelas recorren distintas épocas de Kingsbridge."
+    },
+    "synopsis": "En el siglo XIV, cuatro niños son testigos de una persecución mortal. Sus vidas quedan entrelazadas mientras Kingsbridge afronta grandes cambios y la peste.",
+    "confidence": "high"
+  },
+  {
+    "id": "809752",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "The Century",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Las vidas de cinco familias se entrelazan durante la Primera Guerra Mundial y la Revolución rusa. La lucha por el sufragio femenino también forma parte de este retrato de comienzos del siglo XX.",
+    "confidence": "high"
+  },
+  {
+    "id": "854731",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "The Century",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La caída de los gigantes"
+      ],
+      "note": null
+    },
+    "synopsis": "La nueva generación de varias familias atraviesa los años de ascenso del nazismo y la Segunda Guerra Mundial. Sus destinos se entrecruzan en medio de los grandes conflictos del siglo XX.",
+    "confidence": "high"
+  },
+  {
+    "id": "907949",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "The Century",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "La caída de los gigantes",
+        "El invierno del mundo"
+      ],
+      "note": null
+    },
+    "synopsis": "Las familias protagonistas afrontan las convulsiones sociales y políticas de las décadas de 1960 a 1990. Sus historias transcurren entre la lucha por los derechos civiles, Vietnam y el muro de Berlín.",
+    "confidence": "high"
+  },
+  {
+    "id": "989468",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Kingsbridge",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Los pilares de la Tierra",
+        "Un mundo sin fin"
+      ],
+      "note": "Las novelas recorren distintas épocas de Kingsbridge."
+    },
+    "synopsis": "En la Inglaterra isabelina, Ned Willard se ve envuelto en el espionaje y los conflictos religiosos europeos. Sus lealtades y su amor por Margery Fitzgerald se ponen a prueba.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203502",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Durante la Segunda Guerra Mundial, un espía alemán opera en Egipto y transmite información cifrada a sus superiores. Un oficial británico intenta detenerlo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1254569",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Los poemas de Natalie Fontalvo exploran la experiencia del desarraigo y la nostalgia del país natal. Su escritura nace de aquello que duele y desborda.",
+    "confidence": "high"
+  },
+  {
+    "id": "929354",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Si decido quedarme",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Una adolescente queda en coma tras un accidente, pero sigue percibiendo lo que ocurre a su alrededor. En esa extraña situación debe elegir entre vivir o morir.",
+    "confidence": "high"
+  },
+  {
+    "id": "947534",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tras el suicidio de Meg, una joven de dieciocho años, quienes la conocían intentan afrontar su pérdida. La muerte deja preguntas sobre lo que estaba viviendo.",
+    "confidence": "high"
+  },
+  {
+    "id": "775449",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1211606",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "876387",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En estas conversaciones, Jorge Bergoglio recuerda episodios de su vida y sus luchas. El papa reflexiona también sobre su relación con los más vulnerables.",
+    "confidence": "high"
+  },
+  {
+    "id": "550461",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "544018",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "795351",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En su lecho de muerte, Artemio Cruz repasa episodios de su vida. Sus recuerdos recorren la Revolución mexicana y el poder que acumuló después.",
+    "confidence": "high"
+  },
+  {
+    "id": "788067",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Josué y Jericó, dos jóvenes huérfanos de la alta sociedad mexicana, se conocen en la escuela y se vuelven inseparables. Su amistad crece bajo la protección de un misterioso abogado.",
+    "confidence": "high"
+  },
+  {
+    "id": "793070",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Carlos Fuentes expone sus ideas en un abecedario de temas diversos. Reflexiona sobre cuestiones como el amor, la educación, México y la libertad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203530",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "952012",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En 2020, México pierde sus telecomunicaciones tras un conflicto con Estados Unidos. Mientras tanto, en los pasillos del poder se maniobra contra el presidente.",
+    "confidence": "high"
+  },
+  {
+    "id": "683425",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "242837",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238757",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "265413",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un mosaico de personajes de distintas clases sociales retrata la Ciudad de México. Sus vidas y conversaciones dibujan las tensiones de una sociedad en transformación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203532",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un poderoso empresario emprende su propia lucha en el México contemporáneo. La narración combina personajes simbólicos con una reflexión sobre la sociedad mexicana.",
+    "confidence": "high"
+  },
+  {
+    "id": "240925",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un mosaico de personajes de distintas clases sociales retrata la Ciudad de México. Sus vidas y conversaciones dibujan las tensiones de una sociedad en transformación.",
+    "confidence": "high"
+  },
+  {
+    "id": "560691",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un arqueólogo mexicano y su hijo descubren cerca de París a una familia que comparte su apellido. El encuentro abre una exploración de los vínculos familiares.",
+    "confidence": "high"
+  },
+  {
+    "id": "547515",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "La vida de Laura Díaz recorre buena parte del siglo XX mexicano. Su historia personal se entrelaza con los cambios políticos y culturales del país.",
+    "confidence": "high"
+  },
+  {
+    "id": "762732",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Un escritor mexicano recuerda su relación amorosa con la actriz Jean Seberg en 1970. La novela examina esa breve historia y sus resonancias.",
+    "confidence": "high"
+  },
+  {
+    "id": "543394",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un viejo estadounidense viaja a México durante la Revolución. Allí su destino se cruza con el de una maestra y un general revolucionario.",
+    "confidence": "high"
+  },
+  {
+    "id": "271268",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762597",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Mundo de tinta",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Meggie descubre que su padre, encuadernador, tiene un don extraordinario cuando lee en voz alta. Ambos se ven arrastrados a una aventura en la que los personajes de un libro cobran vida.",
+    "confidence": "high"
+  },
+  {
+    "id": "970793",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tras la muerte de sus padres, Prosper y Bo huyen a Venecia para evitar que los separen. Allí buscan una forma de sobrevivir lejos de su tía.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257215",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "977584",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Forastera",
+      "pos": 8,
+      "total": null,
+      "before": [
+        "Forastera",
+        "Atrapada en el tiempo",
+        "Viajera",
+        "Tambores de otoño",
+        "La cruz ardiente",
+        "Viento y ceniza",
+        "Ecos del pasado"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "935897",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tres enanos viajan hacia el castillo de una reina para llevarle un regalo de boda. En el camino se enteran de que una epidemia de sueño se está extendiendo.",
+    "confidence": "high"
+  },
+  {
+    "id": "946486",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Bajo el Londres cotidiano existe otra ciudad extraña y oculta. La novela sigue el encuentro con ese mundo invisible y sus habitantes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203498",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "933588",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Cormoran Strike",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El canto del cuco"
+      ],
+      "note": "Cada caso se resuelve en el libro, pero la vida de los protagonistas avanza."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "977583",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Cormoran Strike",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El canto del cuco",
+        "El gusano de seda"
+      ],
+      "note": "Cada caso se resuelve en el libro, pero la vida de los protagonistas avanza."
+    },
+    "synopsis": "Robin Ellacott, ayudante del detective Cormoran Strike, recibe un paquete que contiene una pierna amputada. Strike sospecha de cuatro personas de su pasado y ambos comienzan a investigar.",
+    "confidence": "high"
+  },
+  {
+    "id": "762284",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Eduardo Galeano recorre la historia del fútbol a través de hechos y anécdotas. También recuerda a numerosas figuras de este deporte.",
+    "confidence": "high"
+  },
+  {
+    "id": "710977",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El poeta Juan Carlos Galeano revisita el imaginario de la Amazonía. Sus poemas desmontan el mito y lo traen al presente.",
+    "confidence": "high"
+  },
+  {
+    "id": "238752",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1215209",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762792",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En los llanos venezolanos se enfrentan Doña Bárbara y Santos Luzardo. El conflicto opone distintas maneras de ejercer el poder y entender la justicia.",
+    "confidence": "high"
+  },
+  {
+    "id": "968631",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido reúne obras orientalistas europeas dedicadas al harén. Examina cómo este tema permitió representar cuerpos femeninos desnudos.",
+    "confidence": "high"
+  },
+  {
+    "id": "702448",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un joven escritor colombiano intenta encontrar su voz. A su alrededor se despliega una galería de personajes.",
+    "confidence": "high"
+  },
+  {
+    "id": "275968",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1254510",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "240923",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762735",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "848425",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "770613",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "603346",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "La novela evoca el poder y la soledad de un dictador caribeño. Su relato fragmentario dibuja un mundo dominado por la arbitrariedad.",
+    "confidence": "high"
+  },
+  {
+    "id": "539942",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "La novela evoca el poder y la soledad de un dictador caribeño. Su relato fragmentario dibuja un mundo dominado por la arbitrariedad.",
+    "confidence": "high"
+  },
+  {
+    "id": "478621",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Simón Bolívar desciende el río Magdalena acompañado de un pequeño grupo de fieles. Durante el viaje, la enfermedad y los recuerdos lo acompañan.",
+    "confidence": "high"
+  },
+  {
+    "id": "531285",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Florentino Ariza y Fermina Daza viven una historia de amor y espera a lo largo de décadas. La novela transcurre en una ciudad caribeña entre finales del siglo XIX y comienzos del XX.",
+    "confidence": "high"
+  },
+  {
+    "id": "538363",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En una ciudad colonial caribeña, una niña es mordida por un perro y su caso despierta temores de posesión. Un sacerdote recibe el encargo de atenderla.",
+    "confidence": "high"
+  },
+  {
+    "id": "271091",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "898794",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Gabriel García Márquez reconstruye el secuestro de varios rehenes por narcotraficantes del cartel de Medellín. El libro combina investigación periodística y relato narrativo.",
+    "confidence": "high"
+  },
+  {
+    "id": "822386",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Ocho relatos escritos entre 1948 y 1962 reúnen algunas de las primeras ficciones de García Márquez. Sus historias mezclan ambientes tropicales y elementos fantásticos.",
+    "confidence": "high"
+  },
+  {
+    "id": "551169",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Gabriel García Márquez reconstruye el secuestro de varios rehenes por narcotraficantes del cartel de Medellín. El libro combina investigación periodística y relato narrativo.",
+    "confidence": "high"
+  },
+  {
+    "id": "551687",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "539275",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "242846",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En una ciudad del Caribe, una historia de amor se prolonga a lo largo de más de medio siglo. El relato se extiende desde finales del siglo XIX hasta la década de 1920.",
+    "confidence": "high"
+  },
+  {
+    "id": "242844",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En una ciudad colonial caribeña, una niña es mordida por un perro y su caso despierta temores de posesión. Un sacerdote recibe el encargo de atenderla.",
+    "confidence": "high"
+  },
+  {
+    "id": "952757",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En la Colombia de los años cincuenta, un hombre de noventa años experimenta emociones amorosas inesperadas. El relato acompaña sus reflexiones y deseos.",
+    "confidence": "high"
+  },
+  {
+    "id": "863670",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "La familia Buendía protagoniza varias generaciones de la historia de Macondo. Su crónica mezcla la vida cotidiana con acontecimientos extraordinarios.",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,1838 @@
+[
+  {
+    "id": "1095580",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Klara es una amiga artificial diseñada para acompañar a niños y adolescentes. Desde el escaparate de una tienda observa a los transeúntes mientras espera que alguien la elija.",
+    "confidence": "high"
+  },
+  {
+    "id": "1200939",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257179",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En New Manhattan, la obediencia es una condición para sobrevivir. Poet Graves desafía un mundo donde los rumores y la magia pueden ser armas devastadoras.",
+    "confidence": "high"
+  },
+  {
+    "id": "1163023",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1136376",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "Café del Ángel",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En Wiesbaden, en 1945, Hilde descubre que el Café Engel ha sobrevivido a la guerra. Sueña con devolver al negocio familiar su antiguo prestigio en una ciudad que comienza a reconstruirse.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166369",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "Café del Ángel",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Un tiempo nuevo"
+      ],
+      "note": null
+    },
+    "synopsis": "En 1951, Wiesbaden empieza a levantarse de las ruinas. La familia Koch intenta renovar el Café Engel mientras un nuevo competidor amenaza su negocio.",
+    "confidence": "high"
+  },
+  {
+    "id": "1177310",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "Café del Ángel",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Un tiempo nuevo",
+        "Años turbulentos"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1103078",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "La villa de las telas",
+      "pos": 1,
+      "total": 6,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "La joven Marie consigue trabajo en la villa de los Melzer, una rica familia alemana dedicada a la industria textil. Allí se cruza con los habitantes de una casa marcada por las diferencias sociales.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103097",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "La villa de las telas",
+      "pos": 2,
+      "total": 6,
+      "before": [
+        "La villa de las telas"
+      ],
+      "note": null
+    },
+    "synopsis": "En Augsburgo, en 1916, la villa de los Melzer se ha convertido en hospital y las mujeres de la familia atienden a los heridos. Marie, casada con Paul, dirige la fábrica textil en tiempos de guerra.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103154",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "La villa de las telas",
+      "pos": 3,
+      "total": 6,
+      "before": [
+        "La villa de las telas",
+        "Las hijas de la villa de las telas"
+      ],
+      "note": null
+    },
+    "synopsis": "En 1920, la paz devuelve la esperanza a la villa de los Melzer tras años de privaciones. Pero la posguerra trae nuevas ambiciones y dificultades para la familia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103111",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "La villa de las telas",
+      "pos": 4,
+      "total": 6,
+      "before": [
+        "La villa de las telas",
+        "Las hijas de la villa de las telas",
+        "El legado de la villa de las telas"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "997930",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Cincuenta sombras",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Cincuenta sombras de Grey",
+        "Cincuenta sombras más oscuras"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1038709",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Maxim Trevelyan hereda un título nobiliario, una fortuna y responsabilidades que cambian su vida en Londres. Mientras intenta adaptarse, no deja de pensar en Alessia Demachi.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181769",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181764",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Connor Lawton, conocido por sus escritos mordaces, llega a la universidad de Athena como escritor residente. El bibliotecario Charlie Harris no siente simpatía por él.",
+    "confidence": "high"
+  },
+  {
+    "id": "1011155",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Esta continuación policíaca de «Orgullo y prejuicio» lleva el misterio a Pemberley. Los personajes de Jane Austen se enfrentan a una investigación criminal.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023440",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "El inspector Adam Dalgliesh investiga una muerte relacionada con un laboratorio médico. La investigación lo lleva a examinar el entorno y a quienes trabajan allí.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023547",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "En una Inglaterra autoritaria, la humanidad lleva un cuarto de siglo sumida en la esterilidad. El primo del gobernante narra en su diario unos acontecimientos que alteran ese horizonte desolador.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074610",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089994",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023534",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": {
+      "name": "La Tierra fragmentada",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La quinta estación"
+      ],
+      "note": null
+    },
+    "synopsis": "Essun ha encontrado refugio, pero sigue buscando a su hija Nassun. Su encuentro con Alabastro la enfrenta a una petición cuyas consecuencias podrían ser devastadoras.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074601",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Las ciudades grandiosas",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Un estudiante llega a Manhattan sin recordar quién es, pero siente latir dentro de sí el corazón de Nueva York. En el Bronx, una galerista hace un descubrimiento igualmente extraño.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194647",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Las ciudades grandiosas",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "La ciudad que nos unió"
+      ],
+      "note": null
+    },
+    "synopsis": "Un candidato a la alcaldía amenaza Nueva York con un proyecto marcado por la xenofobia y la gentrificación. Los avatares de la ciudad buscan aliados para enfrentarse a sus planes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128255",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123106",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Tras la Segunda Guerra Mundial, un grupo de vecinos ingleses se une para preservar la casa y el legado de Jane Austen. Su amor por los libros los ayuda a afrontar sus propias pérdidas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074624",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En la Nueva York de posguerra, Grace encuentra una maleta con fotografías de mujeres desconocidas. Su búsqueda la conduce a la historia de unas agentes que trabajaron para la resistencia durante la Segunda Guerra Mundial.",
+    "confidence": "high"
+  },
+  {
+    "id": "1144632",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "¿Qué le pasa a la secretaria Kim?",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Lee Yeongjun dirige su empresa con mano firme. Cuando su secretaria Kim Miso anuncia que va a dimitir para buscar pareja, él intenta por todos los medios retenerla.",
+    "confidence": "high"
+  },
+  {
+    "id": "1146777",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "¿Qué le pasa a la secretaria Kim?",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "¿Qué le pasa a la secretaria Kim? 1"
+      ],
+      "note": null
+    },
+    "synopsis": "Kim Miso quiere dejar su trabajo como secretaria para buscar pareja. Su jefe, Lee Yeongjun, está decidido a convencerla de que se quede.",
+    "confidence": "high"
+  },
+  {
+    "id": "1144631",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "¿Qué le pasa a la secretaria Kim?",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "¿Qué le pasa a la secretaria Kim? 1",
+        "¿Qué le pasa a la secretaria Kim? 2"
+      ],
+      "note": null
+    },
+    "synopsis": "Continúa la historia de Kim Miso, decidida a dejar su empleo para buscar pareja. Su jefe, Lee Yeongjun, hace todo lo posible para evitar su marcha.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170034",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Parte de tu mundo",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Cada novela sigue a personajes relacionados y puede leerse por separado."
+    },
+    "synopsis": "La vida de la médica Alexis cambia al conocer a Daniel, un carpintero más joven que ella. Aunque sienten una atracción evidente, proceden de mundos muy distintos y deben afrontar la presión de su entorno.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181753",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Parte de tu mundo",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Parte de tu mundo"
+      ],
+      "note": "Cada novela sigue a personajes relacionados y puede leerse por separado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1194668",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Parte de tu mundo",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Parte de tu mundo",
+        "Siempre tuyo"
+      ],
+      "note": "Cada novela sigue a personajes relacionados y puede leerse por separado."
+    },
+    "synopsis": "Justin y Emma creen compartir una maldición: sus exparejas encuentran el amor justo después de romper con ellos. Para intentar conjurarla, deciden salir juntos y después separarse.",
+    "confidence": "high"
+  },
+  {
+    "id": "1163056",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Años después de la desaparición de Ruthy Ramírez, sus hermanas creen reconocerla en un programa de televisión. La familia emprende una búsqueda que reabre preguntas y heridas del pasado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1054207",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074514",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1174042",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1006035",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "240358",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1064637",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "aventura"
+    ],
+    "saga": {
+      "name": "El abuelo que saltó por la ventana y se largó",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "El abuelo que saltó por la ventana y se largó"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1181721",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "aventura"
+    ],
+    "saga": {
+      "name": "El abuelo que saltó por la ventana y se largó",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "El centenario Allan Karlsson se escapa de la residencia donde vive antes de su fiesta de cumpleaños. Su huida da inicio a una serie de aventuras mientras recuerda una vida llena de encuentros inesperados.",
+    "confidence": "high"
+  },
+  {
+    "id": "1095508",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1195743",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "La Rueda del Tiempo",
+      "pos": 1,
+      "total": 14,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1103799",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Durante un solo día en Dublín, Leopold Bloom recorre la ciudad mientras sus pensamientos y encuentros componen un retrato de la vida cotidiana. Stephen Dedalus y Molly Bloom aportan otras perspectivas a la narración.",
+    "confidence": "high"
+  },
+  {
+    "id": "863135",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1163051",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1007391",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1039786",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Mientras conduce de nuevo a los Dalton a prisión, Lucky Luke se cruza con el escultor francés Auguste Bartholdi. El artista está iniciando una gira por Estados Unidos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1153816",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Nico y los dinos",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1166297",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Nico y los dinos",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Nico y los dinos. 1"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1207518",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099061",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un asesinato sacude la isla sueca de Gotland y desencadena una investigación policial. El caso obliga a examinar las vidas y los secretos de quienes rodean a la víctima.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128288",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095571",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "relatos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Gregor Samsa despierta convertido en un insecto monstruoso y debe afrontar la reacción de su familia. El volumen reúne «La metamorfosis», «La condena» y «Carta al padre».",
+    "confidence": "high"
+  },
+  {
+    "id": "1044351",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La sombra del zorro",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1123114",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La sombra del zorro",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La sombra del zorro"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1099127",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La sombra del zorro",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "La sombra del zorro",
+        "El alma de la espada"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1053696",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido fotográfico descubre la diversidad de China, desde sus modernas metrópolis hasta su patrimonio histórico. El libro invita a conocer distintos aspectos del país.",
+    "confidence": "high"
+  },
+  {
+    "id": "1035208",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Águilas de Roma",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1140469",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Ajay, un empleado que desea ascender socialmente, Sunny, un heredero con grandes ambiciones, y Neda, una periodista dividida entre sus principios y sus deseos, ven cruzarse sus destinos. Sus historias retratan un mundo atravesado por la riqueza y las diferencias de clase en la India.",
+    "confidence": "high"
+  },
+  {
+    "id": "1154640",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Nagare Kamogawa y su hija Koishi regentan un pequeño restaurante en Kioto. Además de servir comida, intentan recrear platos que sus clientes recuerdan con nostalgia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023544",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110672",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023399",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "El psicoanalista",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Un psicoanalista recibe una amenaza de muerte de alguien vinculado a su pasado profesional. Tiene dos semanas para descubrir quién lo amenaza.",
+    "confidence": "high"
+  },
+  {
+    "id": "1163050",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "El psicoanalista",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "El psicoanalista",
+        "Jaque al psicoanalista"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1089975",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "literaria"
+    ],
+    "saga": {
+      "name": "Antes de que se enfríe el café",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En un café de Tokio se dice que los clientes pueden viajar en el tiempo. Cuatro mujeres acuden allí con la esperanza de reencontrarse con personas importantes de su pasado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140470",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "literaria"
+    ],
+    "saga": {
+      "name": "Antes de que se enfríe el café",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Antes de que se enfríe el café"
+      ],
+      "note": null
+    },
+    "synopsis": "Cuatro personas acuden al café Funiculi Funicula con la esperanza de viajar al pasado. Cada una busca un encuentro o una oportunidad de expresar lo que quedó pendiente.",
+    "confidence": "high"
+  },
+  {
+    "id": "1169321",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "literaria"
+    ],
+    "saga": {
+      "name": "Antes de que se enfríe el café",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Antes de que se enfríe el café",
+        "La felicidad cabe en una taza de café"
+      ],
+      "note": null
+    },
+    "synopsis": "En Hakodate, el café Donna Donna ofrece a sus clientes la posibilidad de viajar en el tiempo. Entre quienes se acercan a él hay una hija que guarda resentimiento hacia sus padres.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023473",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Tsukiko se reencuentra por casualidad con un antiguo profesor en un bar de Tokio. Entre comidas y conversaciones nace una relación singular que desafía la distancia de edad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103109",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057301",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Mary Mallon, cocinera inmigrante en Nueva York, descubre que está vinculada a brotes de fiebre tifoidea. La novela recrea su lucha frente al aislamiento y las decisiones de las autoridades sanitarias.",
+    "confidence": "high"
+  },
+  {
+    "id": "1057376",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Durante un eclipse, Laura y Kit presencian una violación y deciden declarar. La víctima, Beth, entra poco a poco en sus vidas mientras el agresor busca venganza.",
+    "confidence": "high"
+  },
+  {
+    "id": "1089982",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187013",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Campus diaries",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada novela se centra en una pareja distinta."
+    },
+    "synopsis": "Gigi Graham quiere formar parte de la selección nacional de hockey y ganar el oro olímpico. Para lograrlo necesita mejorar su juego y salir de la sombra de su célebre padre.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181782",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Kiss me",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada novela se centra en una pareja distinta."
+    },
+    "synopsis": "Hannah destaca en sus estudios y en el canto, pero es tímida con los hombres. Garrett, estrella del hockey universitario, necesita mejorar sus notas para seguir en el equipo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181781",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Kiss me",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Prohibido enamorarse"
+      ],
+      "note": "Cada novela se centra en una pareja distinta."
+    },
+    "synopsis": "John Logan es una estrella del hockey universitario acostumbrada al éxito con las chicas. Cuando conoce a Grace, una estudiante de primer año, cree que ella puede ayudarlo a distraerse.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203516",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "La prisionera de oro",
+      "pos": 2,
+      "total": 6,
+      "before": [
+        "La prisionera de oro"
+      ],
+      "note": null
+    },
+    "synopsis": "Auren se encuentra prisionera del ejército del Cuarto Reino después de años encerrada en el castillo de Midas. Su destino se convierte en una pieza de intercambio en un conflicto incierto.",
+    "confidence": "high"
+  },
+  {
+    "id": "1204051",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "La prisionera de oro",
+      "pos": 3,
+      "total": 6,
+      "before": [
+        "La prisionera de oro",
+        "Destello"
+      ],
+      "note": null
+    },
+    "synopsis": "Tras sentirse traicionada por Midas, Auren está decidida a actuar. En su camino se encuentra el poderoso rey Ravinger, cuya presencia no la deja indiferente.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203518",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "La prisionera de oro",
+      "pos": 4,
+      "total": 6,
+      "before": [
+        "La prisionera de oro",
+        "Destello",
+        "Brillo"
+      ],
+      "note": null
+    },
+    "synopsis": "Auren intenta construir una vida propia lejos de la influencia de Midas. Los demás monarcas de Orea se oponen a sus planes, aunque cuenta con el apoyo de Ravinger.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203479",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "La prisionera de oro",
+      "pos": 5,
+      "total": 6,
+      "before": [
+        "La prisionera de oro",
+        "Destello",
+        "Brillo",
+        "Fulgor"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1207541",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "La prisionera de oro",
+      "pos": 6,
+      "total": 6,
+      "before": [
+        "La prisionera de oro",
+        "Destello",
+        "Brillo",
+        "Fulgor",
+        "Oro"
+      ],
+      "note": null
+    },
+    "synopsis": "La guerra enfrenta a Annwyn y Orea mientras Auren se convierte en objetivo del rey de los faes. Una antigua magia y su vínculo con Slade cobran importancia en el conflicto.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203515",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "La prisionera de oro",
+      "pos": 1,
+      "total": 6,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "El rey Midas acogió a Auren cuando era adolescente y la mantiene protegida en su castillo dorado. Pero una nueva amenaza de guerra se cierne sobre el reino de Highbell.",
+    "confidence": "high"
+  },
+  {
+    "id": "1089981",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Entre Oslo y Rostock, el inspector Joona Linna investiga una serie de asesinatos rituales. El caso lo lleva a un mundo de profanadores de tumbas y coleccionistas de recuerdos funerarios.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166414",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190873",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Antes de cada desaparición de alguien cercano a ella, la investigadora Saga Bauer recibe una figura de estaño y pistas sobre el próximo crimen. El asesino anuncia nueve víctimas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023424",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207520",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044345",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Ronce es un joven campesino que se cruza con Lilith Ombreuse, heredera del reino de Gehenna. Mientras ella debe asumir el gobierno tras la muerte de sus padres, una conspiración amenaza el reino.",
+    "confidence": "high"
+  },
+  {
+    "id": "1116029",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Amulet",
+      "pos": 1,
+      "total": 9,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Dos años después de perder a su padre, Emily y Navin se mudan con su madre a la casa de su bisabuelo. En la biblioteca, Emily encuentra un extraño medallón.",
+    "confidence": "high"
+  },
+  {
+    "id": "1199962",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un panorama de la pintura rusa entre 1800 y 1945 recorre el realismo social, el simbolismo y el impresionismo. También presenta la vanguardia en torno a artistas como Malévich y Kandinski.",
+    "confidence": "high"
+  },
+  {
+    "id": "1075782",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1194697",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086734",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Casey, una aspirante a escritora, trabaja como camarera mientras intenta terminar su novela. El duelo, las dificultades económicas y el amor se entrecruzan en su búsqueda de una vida propia.",
+    "confidence": "high"
+  },
+  {
+    "id": "799232",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "Una barrera invisible e indestructible encierra de pronto a una pequeña localidad estadounidense. Sus habitantes deben afrontar las tensiones y consecuencias de quedar aislados.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023412",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "terror",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1034669",
+    "category": "novela",
+    "subgenres": [
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Louis Creed y su familia se instalan cerca de un cementerio de animales en Maine. Un antiguo lugar oculto en el bosque encierra una amenaza que pondrá a prueba a la familia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050368",
+    "category": "novela",
+    "subgenres": [
+      "terror"
+    ],
+    "saga": {
+      "name": "El resplandor",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "El resplandor"
+      ],
+      "note": null
+    },
+    "synopsis": "Danny Torrance es ahora adulto y trata de rehacer su vida lejos de los horrores de su infancia. Cuando conoce a una niña con un don extraordinario, ambos se enfrentan a una peligrosa amenaza.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050375",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Una novela de terror que explora la relación entre un escritor y las criaturas de su imaginación. La narración juega con los límites entre la ficción y quien la lee.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050149",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Bill Hodges",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En 2009, un conductor atropella a una multitud que espera ante una feria de empleo y huye. La investigación del crimen continúa cuando ha pasado un año.",
+    "confidence": "high"
+  },
+  {
+    "id": "1064503",
+    "category": "novela",
+    "subgenres": [
+      "terror"
+    ],
+    "saga": {
+      "name": "El resplandor",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Una familia queda aislada en un gran hotel de las Montañas Rocosas. El lugar esconde una presencia inquietante y el hijo posee un don extraordinario.",
+    "confidence": "high"
+  },
+  {
+    "id": "1069074",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "terror",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un niño aparece asesinado en el parque de una ciudad. Las pruebas parecen señalar a Terry Maitland, un entrenador y padre de familia muy querido, y el detective Ralph Anderson ordena detenerlo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074509",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "terror",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Cuatro relatos exploran el suspense y lo sobrenatural. Uno de ellos, «La sangre manda», continúa la historia de «El visitante».",
+    "confidence": "high"
+  },
+  {
+    "id": "1054861",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Paul Edgecombe, antiguo jefe de guardias de una prisión, escribe sus recuerdos de los años treinta. Entre ellos destaca el caso de John Coffey, un hombre condenado a muerte.",
+    "confidence": "high"
+  },
+  {
+    "id": "1054862",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En una pequeña localidad de Maine, un san bernardo llamado Cujo enferma de rabia. Una madre y su hijo quedan atrapados en una situación desesperada cuando se encuentran con él.",
+    "confidence": "high"
+  },
+  {
+    "id": "1066886",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Luke Ellis, un niño superdotado, es secuestrado y llevado a una institución donde hay otros menores con capacidades psíquicas. Allí intenta encontrar una forma de escapar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1083965",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Stephen King combina recuerdos de su vida con reflexiones sobre el oficio de escribir. Comparte experiencias y consejos sobre la creación literaria y la revisión de textos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128300",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Charlie Reade entabla amistad con un anciano solitario y su perra Radar. Un descubrimiento en la propiedad de su vecino lo conduce a un mundo extraordinario y peligroso.",
+    "confidence": "high"
+  },
+  {
+    "id": "1130783",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Gwendy",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "La caja de botones de Gwendy",
+        "La pluma mágica de Gwendy"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1130844",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Gwendy",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En el verano de 1974, Gwendy Peterson sube como cada día las escaleras que conducen a Castle View. En lo alto, un hombre le entrega una misteriosa caja con ocho botones.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103080",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "Una barrera invisible e indestructible encierra de pronto a una pequeña localidad estadounidense. Sus habitantes deben afrontar las tensiones y consecuencias de quedar aislados.",
+    "confidence": "high"
+  },
+  {
+    "id": "1153796",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "terror",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Penny Dahl contrata a la detective Holly Gibney para encontrar a su hija desaparecida, Bonnie. Holly acepta el caso pese a estar atravesando un momento personal difícil.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170013",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "terror",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Esta colección reúne historias de suspense y horror en las que lo inesperado altera vidas corrientes. Entre sus personajes hay artistas con un secreto, un hombre afectado por una experiencia psíquica y un viudo que recibe una herencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207545",
+    "category": "novela",
+    "subgenres": [
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "El escritor Ben Mears regresa a Jerusalem’s Lot, el pueblo de su infancia. Allí comienzan a suceder acontecimientos inquietantes relacionados con una antigua casa y sus nuevos ocupantes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103151",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "terror",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Bill Hodges",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Mr. Mercedes",
+        "Quien pierde paga"
+      ],
+      "note": null
+    },
+    "synopsis": "Años después de la matanza de Mr. Mercedes, Brady Hartsfield permanece hospitalizado y participa en ensayos médicos experimentales. El detective Bill Hodges vuelve a enfrentarse a las consecuencias de aquel caso.",
+    "confidence": "high"
+  },
+  {
+    "id": "1057354",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "The Wizenard",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Son entregas de la historia Training Camp."
+    },
+    "synopsis": "Los Badgers entrenan en un viejo gimnasio y ocupan el último puesto de la clasificación regional. La llegada del entrenador Rolabi abre una nueva etapa para el equipo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1057355",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "The Wizenard",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El libro de Rain"
+      ],
+      "note": "Son entregas de la historia Training Camp."
+    },
+    "synopsis": "Los Badgers son un equipo de baloncesto que entrena en un viejo gimnasio y marcha último en la clasificación. Un nuevo entrenador llamado Rolabi llega para trabajar con ellos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1057356",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "The Wizenard",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El libro de Rain",
+        "El libro de Twig"
+      ],
+      "note": "Son entregas de la historia Training Camp."
+    },
+    "synopsis": "El equipo de baloncesto de los Badgers ocupa el último lugar de la clasificación regional. La llegada de Rolabi como entrenador cambia sus entrenamientos en el viejo gimnasio.",
+    "confidence": "high"
+  },
+  {
+    "id": "1057357",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "The Wizenard",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "El libro de Rain",
+        "El libro de Twig",
+        "El libro de Cash"
+      ],
+      "note": "Son entregas de la historia Training Camp."
+    },
+    "synopsis": "Los Badgers entrenan en un viejo gimnasio de un barrio humilde y están al final de la clasificación. La llegada de un nuevo entrenador, Rolabi, trae nuevas posibilidades para el equipo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1162983",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Demon Copperhead crece en el sur de los Apalaches, en Virginia, donde debe afrontar numerosas dificultades. Su valentía y su capacidad de resistencia lo acompañan en un entorno marcado por la pobreza y la adicción.",
+    "confidence": "high"
+  },
+  {
+    "id": "1055687",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de Rowley",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Rowley Jefferson, el mejor amigo de Greg Heffley, toma la palabra en su propio diario. Desde su perspectiva cuenta sus vivencias y su amistad con Greg.",
+    "confidence": "high"
+  },
+  {
+    "id": "1136352",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de Greg",
+      "pos": 17,
+      "total": null,
+      "before": [
+        "Un pringao total",
+        "La ley de Rodrick",
+        "¡Esto es el colmo!",
+        "Días de perros",
+        "La cruda realidad",
+        "Atrapados en la nieve",
+        "Buscando plan...",
+        "Mala suerte",
+        "Carretera y manta",
+        "Vieja escuela",
+        "¡A por todas!",
+        "¡Huye!",
+        "Frío fatal",
+        "Arrasa con todo",
+        "Con el agua al cuello",
+        "El número 1"
+      ],
+      "note": "Cada diario narra una nueva etapa de las peripecias de Greg."
+    },
+    "synopsis": "Greg Heffley vuelve a contar sus peripecias en un nuevo diario. En esta ocasión, su vida se cruza con la música de la banda de rock de su hermano.",
+    "confidence": "high"
+  },
+  {
+    "id": "1163036",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de Greg",
+      "pos": 18,
+      "total": null,
+      "before": [
+        "Un pringao total",
+        "La ley de Rodrick",
+        "¡Esto es el colmo!",
+        "Días de perros",
+        "La cruda realidad",
+        "Atrapados en la nieve",
+        "Buscando plan...",
+        "Mala suerte",
+        "Carretera y manta",
+        "Vieja escuela",
+        "¡A por todas!",
+        "¡Huye!",
+        "Frío fatal",
+        "Arrasa con todo",
+        "Con el agua al cuello",
+        "El número 1",
+        "Dandö la nöta"
+      ],
+      "note": "Cada diario narra una nueva etapa de las peripecias de Greg."
+    },
+    "synopsis": "Greg Heffley regresa con un nuevo diario lleno de las dificultades de la vida escolar. Sus experiencias vuelven a poner a prueba su ingenio y su capacidad para salir de los líos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110677",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de Greg",
+      "pos": 14,
+      "total": null,
+      "before": [
+        "Un pringao total",
+        "La ley de Rodrick",
+        "¡Esto es el colmo!",
+        "Días de perros",
+        "La cruda realidad",
+        "Atrapados en la nieve",
+        "Buscando plan...",
+        "Mala suerte",
+        "Carretera y manta",
+        "Vieja escuela",
+        "¡A por todas!",
+        "¡Huye!",
+        "Frío fatal"
+      ],
+      "note": "Cada diario narra una nueva etapa de las peripecias de Greg."
+    },
+    "synopsis": "Greg Heffley narra en su diario un nuevo período de su vida familiar y escolar. Como de costumbre, las situaciones cotidianas pueden acabar convirtiéndose en problemas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1086724",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de Greg",
+      "pos": 15,
+      "total": null,
+      "before": [
+        "Un pringao total",
+        "La ley de Rodrick",
+        "¡Esto es el colmo!",
+        "Días de perros",
+        "La cruda realidad",
+        "Atrapados en la nieve",
+        "Buscando plan...",
+        "Mala suerte",
+        "Carretera y manta",
+        "Vieja escuela",
+        "¡A por todas!",
+        "¡Huye!",
+        "Frío fatal",
+        "Arrasa con todo"
+      ],
+      "note": "Cada diario narra una nueva etapa de las peripecias de Greg."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1110681",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de Greg",
+      "pos": 16,
+      "total": null,
+      "before": [
+        "Un pringao total",
+        "La ley de Rodrick",
+        "¡Esto es el colmo!",
+        "Días de perros",
+        "La cruda realidad",
+        "Atrapados en la nieve",
+        "Buscando plan...",
+        "Mala suerte",
+        "Carretera y manta",
+        "Vieja escuela",
+        "¡A por todas!",
+        "¡Huye!",
+        "Frío fatal",
+        "Arrasa con todo",
+        "Con el agua al cuello"
+      ],
+      "note": "Cada diario narra una nueva etapa de las peripecias de Greg."
+    },
+    "synopsis": "Greg Heffley cuenta en su diario las peripecias de una nueva etapa escolar. Su habilidad para meterse en situaciones embarazosas sigue intacta.",
+    "confidence": "high"
+  },
+  {
+    "id": "967930",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de Greg",
+      "pos": 10,
+      "total": null,
+      "before": [
+        "Un pringao total",
+        "La ley de Rodrick",
+        "¡Esto es el colmo!",
+        "Días de perros",
+        "La cruda realidad",
+        "Atrapados en la nieve",
+        "Buscando plan...",
+        "Mala suerte",
+        "Carretera y manta"
+      ],
+      "note": "Cada diario narra una nueva etapa de las peripecias de Greg."
+    },
+    "synopsis": "Greg Heffley empieza un nuevo curso y recoge sus experiencias en su diario. Su particular forma de enfrentarse a los problemas cotidianos da lugar a nuevas situaciones cómicas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1086723",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de Rowley",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Diario de Rowley, ¡un chico superamigable! ¡Ahora hablo yo!"
+      ],
+      "note": null
+    },
+    "synopsis": "Rowley Jefferson, el mejor amigo de Greg Heffley, regresa con una nueva entrega de sus aventuras. Su diario ofrece una mirada humorística a sus experiencias.",
+    "confidence": "high"
+  },
+  {
+    "id": "1033910",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Una mujer recién separada en secreto recibe la llamada de su suegra, preocupada porque no sabe nada de su hijo Christopher. La narradora viaja a Grecia para buscar a su marido.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099083",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "policiaca",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166408",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103104",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Los Ravenel",
+      "pos": 2,
+      "total": 7,
+      "before": [
+        "Un seductor sin corazón"
+      ],
+      "note": "Cada novela sigue a una pareja distinta de la familia y su entorno."
+    },
+    "synopsis": "Helen Ravenel desafía las convenciones para reencontrarse con Rhys Winterborne, tras romper su compromiso. Mientras intenta recuperar su relación con él, descubre un secreto que podría complicar su futuro.",
+    "confidence": "high"
+  }
+]

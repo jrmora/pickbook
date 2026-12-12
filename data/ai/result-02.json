@@ -1,0 +1,1466 @@
+[
+  {
+    "id": "238829",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283424",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "271099",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "762309",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Jean Canavaggio dedica una década de investigación a esta biografía de Miguel de Cervantes. Examina la vida del escritor y el uso que hizo de sus experiencias en su obra.",
+    "confidence": "high"
+  },
+  {
+    "id": "283417",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "724633",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "912175",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207524",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283422",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1215230",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Los agentes Hopps y Wilde están listos para seguir haciendo de Zootopia un lugar mejor. Sus nuevas aventuras los llevan a enfrentarse a distintos casos y situaciones en la ciudad.",
+    "confidence": "high"
+  },
+  {
+    "id": "238789",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1023499",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762114",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "920551",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "983612",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "868077",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "770601",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un musicólogo latinoamericano que vive en Nueva York recibe una misión en la selva amazónica venezolana. Allí deberá buscar instrumentos musicales.",
+    "confidence": "high"
+  },
+  {
+    "id": "539911",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En Cuba, tras la caída de Machado en 1933, se desarrolla una historia de delación y muerte. El relato transcurre durante los 46 minutos que dura la ejecución de la Sinfonía heroica de Beethoven.",
+    "confidence": "high"
+  },
+  {
+    "id": "238774",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762719",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "880407",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "872342",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283449",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238781",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "238825",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "271287",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762736",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "936311",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "880406",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La selección",
+      "pos": 2,
+      "total": 5,
+      "before": [
+        "La selección"
+      ],
+      "note": "Orden de las cinco novelas principales."
+    },
+    "synopsis": "America Singer sigue compitiendo en la Selección junto a otras cinco aspirantes. A medida que se acerca la decisión final, las integrantes de la élite deben superar nuevas pruebas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1254459",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Kahlen es una sirena obligada a servir al Océano y atraer a los humanos hacia la muerte con su voz. Cuando conoce a Akinli, un joven humano, descubre un amor que sus circunstancias hacen peligroso.",
+    "confidence": "high"
+  },
+  {
+    "id": "1254460",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La selección",
+      "pos": 4,
+      "total": 5,
+      "before": [
+        "La selección",
+        "La élite",
+        "La elegida"
+      ],
+      "note": "Orden de las cinco novelas principales."
+    },
+    "synopsis": "Veinte años después de la Selección de America Singer, la princesa Eadlyn debe celebrar una selección propia. Ella no espera que su experiencia se parezca a la de su madre.",
+    "confidence": "high"
+  },
+  {
+    "id": "880408",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La selección",
+      "pos": 1,
+      "total": 5,
+      "before": [],
+      "note": "Orden de las cinco novelas principales."
+    },
+    "synopsis": "En el reino de Illéa, surgido tras la desaparición de Estados Unidos, la sociedad está dividida en ocho castas. America Singer pertenece a la quinta y participa en la Selección.",
+    "confidence": "high"
+  },
+  {
+    "id": "873024",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238735",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1203507",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "María Elena lleva toda la vida sirviendo en hogares de gente poderosa de El Salvador. Una mañana llega a una de esas casas y descubre que no hay nadie para recibirla.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207525",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Tras huir de El Salvador por amenazas de muerte, un narrador recibe un encargo insólito. Debe revisar un informe sobre la violencia sufrida por los pueblos indígenas.",
+    "confidence": "high"
+  },
+  {
+    "id": "238725",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "539924",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238839",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238826",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1203494",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Los mellizos Mario y Laura viajan a Canarias tras el tratamiento de cáncer de él. Cuando Mario sale del hospital después de una recaída, descubre que su hermana ha desaparecido.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203497",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "Bilogía Cordura",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": "Este volumen reúne las dos novelas de la bilogía."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "738478",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283420",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "847917",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "589103",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "283544",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "548850",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762216",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En una ciudad de Arizona se suceden las vidas y los actos de sus habitantes. La historia del Oeste se cuenta mediante un monólogo de una sola frase y un lenguaje poético.",
+    "confidence": "high"
+  },
+  {
+    "id": "762214",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "589086",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238020",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "271294",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762308",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "262298",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "770592",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "795361",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "aventura",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "931208",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "551340",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "769578",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "589221",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "aventura",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "283443",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "670976",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "989564",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Poptropica",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Mia, Oliver y Jorge viven aventuras en las islas tropicales de Poptropica. Allí encuentran criaturas desaparecidas hace mucho tiempo y cuentan con un mapa interactivo.",
+    "confidence": "high"
+  },
+  {
+    "id": "287691",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta edición bilingüe reúne poemas de Fénix integral y Después de Auschwitz. La obra explora las sensaciones íntimas, la lucidez existencial y la búsqueda mística.",
+    "confidence": "high"
+  },
+  {
+    "id": "757681",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "804886",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "175869",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta guía responde al interés por los estudios quebequenses en Canadá y en otros países. Reúne referencias sobre obras literarias y cine, entre otros recursos culturales.",
+    "confidence": "high"
+  },
+  {
+    "id": "271276",
+    "category": "novela",
+    "subgenres": [
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "273711",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "870371",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Charlie es un adolescente sensible que empieza a escribir cartas a un desconocido después del suicidio de su mejor amigo. En ellas comparte su vida cotidiana y sus dudas.",
+    "confidence": "high"
+  },
+  {
+    "id": "735709",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "815115",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "930354",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "954677",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Tras la desaparición de su tía, la hermana Margaret Thomas McGeary, Mare acude al convento para recoger sus pertenencias. Entre ellas encuentra un misterioso relicario dorado.",
+    "confidence": "high"
+  },
+  {
+    "id": "978464",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "788096",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "788095",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos"
+    ],
+    "saga": {
+      "name": "Hércules Poirot",
+      "pos": 8,
+      "total": 33,
+      "before": [
+        "El misterioso caso de Styles",
+        "Asesinato en el campo de golf",
+        "El asesinato de Roger Ackroyd",
+        "Los cuatro grandes",
+        "El misterio del tren azul",
+        "Peligro inminente",
+        "La muerte de lord Edgware"
+      ],
+      "note": "Orden de las novelas; los casos pueden leerse por separado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "907947",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos"
+    ],
+    "saga": {
+      "name": "Hércules Poirot",
+      "pos": 12,
+      "total": 33,
+      "before": [
+        "El misterioso caso de Styles",
+        "Asesinato en el campo de golf",
+        "El asesinato de Roger Ackroyd",
+        "Los cuatro grandes",
+        "El misterio del tren azul",
+        "Peligro inminente",
+        "La muerte de lord Edgware",
+        "Asesinato en el Orient Express",
+        "Tragedia en tres actos",
+        "Muerte en las nubes",
+        "El misterio de la guía de ferrocarriles"
+      ],
+      "note": "Orden de las novelas; los casos pueden leerse por separado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1257213",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": "Esta colección reúne seis relatos de misterio de Agatha Christie. Entre sus enigmas hay advertencias en torno a un pudding y un cadáver encerrado en un baúl.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257223",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Victoria Jones se queda sin trabajo y conoce a Edward, un diplomático que está a punto de viajar a Bagdad. La joven aventurera se ve atraída por la posibilidad de seguirlo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257229",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "La desaparición de científicos nucleares se cruza con una intriga internacional. El relato propone un viaje al otro lado del Telón de Acero, con un toque de romance.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257232",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos"
+    ],
+    "saga": {
+      "name": "Hércules Poirot",
+      "pos": 26,
+      "total": 33,
+      "before": [
+        "El misterioso caso de Styles",
+        "Asesinato en el campo de golf",
+        "El asesinato de Roger Ackroyd",
+        "Los cuatro grandes",
+        "El misterio del tren azul",
+        "Peligro inminente",
+        "La muerte de lord Edgware",
+        "Asesinato en el Orient Express",
+        "Tragedia en tres actos",
+        "Muerte en las nubes",
+        "El misterio de la guía de ferrocarriles",
+        "Asesinato en Mesopotamia",
+        "Cartas sobre la mesa",
+        "El testigo mudo",
+        "Muerte en el Nilo",
+        "Cita con la muerte",
+        "Navidades trágicas",
+        "Un triste ciprés",
+        "La muerte visita al dentista",
+        "Muerte bajo el sol",
+        "Cinco cerditos",
+        "Sangre en la piscina",
+        "Pleamares de la vida",
+        "La señora McGinty ha muerto",
+        "Después del funeral"
+      ],
+      "note": "Orden de las novelas; los casos pueden leerse por separado."
+    },
+    "synopsis": "Una serie de robos y actos de vandalismo en una residencia de estudiantes llama la atención de Hércules Poirot. La extraña lista de objetos afectados despierta su curiosidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "863723",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos"
+    ],
+    "saga": {
+      "name": "Hércules Poirot",
+      "pos": 3,
+      "total": 33,
+      "before": [
+        "El misterioso caso de Styles",
+        "Asesinato en el campo de golf"
+      ],
+      "note": "Orden de las novelas; los casos pueden leerse por separado."
+    },
+    "synopsis": "Hércules Poirot investiga una serie de muertes en un pueblo inglés, incluida la de Roger Ackroyd. El médico local, Sheppard, se encuentra cerca de los acontecimientos.",
+    "confidence": "high"
+  },
+  {
+    "id": "910544",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Una intriga de espionaje enfrenta el poder del dinero y las ideas revolucionarias a quienes intentan oponerse a esas influencias. La lucha se despliega en un escenario internacional.",
+    "confidence": "high"
+  },
+  {
+    "id": "558882",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos"
+    ],
+    "saga": {
+      "name": "Hércules Poirot",
+      "pos": 27,
+      "total": 33,
+      "before": [
+        "El misterioso caso de Styles",
+        "Asesinato en el campo de golf",
+        "El asesinato de Roger Ackroyd",
+        "Los cuatro grandes",
+        "El misterio del tren azul",
+        "Peligro inminente",
+        "La muerte de lord Edgware",
+        "Asesinato en el Orient Express",
+        "Tragedia en tres actos",
+        "Muerte en las nubes",
+        "El misterio de la guía de ferrocarriles",
+        "Asesinato en Mesopotamia",
+        "Cartas sobre la mesa",
+        "El testigo mudo",
+        "Muerte en el Nilo",
+        "Cita con la muerte",
+        "Navidades trágicas",
+        "Un triste ciprés",
+        "La muerte visita al dentista",
+        "Muerte bajo el sol",
+        "Cinco cerditos",
+        "Sangre en la piscina",
+        "Pleamares de la vida",
+        "La señora McGinty ha muerto",
+        "Después del funeral",
+        "Asesinato en la calle Hickory"
+      ],
+      "note": "Orden de las novelas; los casos pueden leerse por separado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "532250",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos"
+    ],
+    "saga": {
+      "name": "Hércules Poirot",
+      "pos": 2,
+      "total": 33,
+      "before": [
+        "El misterioso caso de Styles"
+      ],
+      "note": "Orden de las novelas; los casos pueden leerse por separado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "538721",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos"
+    ],
+    "saga": {
+      "name": "Hércules Poirot",
+      "pos": 25,
+      "total": 33,
+      "before": [
+        "El misterioso caso de Styles",
+        "Asesinato en el campo de golf",
+        "El asesinato de Roger Ackroyd",
+        "Los cuatro grandes",
+        "El misterio del tren azul",
+        "Peligro inminente",
+        "La muerte de lord Edgware",
+        "Asesinato en el Orient Express",
+        "Tragedia en tres actos",
+        "Muerte en las nubes",
+        "El misterio de la guía de ferrocarriles",
+        "Asesinato en Mesopotamia",
+        "Cartas sobre la mesa",
+        "El testigo mudo",
+        "Muerte en el Nilo",
+        "Cita con la muerte",
+        "Navidades trágicas",
+        "Un triste ciprés",
+        "La muerte visita al dentista",
+        "Muerte bajo el sol",
+        "Cinco cerditos",
+        "Sangre en la piscina",
+        "Pleamares de la vida",
+        "La señora McGinty ha muerto"
+      ],
+      "note": "Orden de las novelas; los casos pueden leerse por separado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "719188",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "relatos"
+    ],
+    "saga": {
+      "name": "Tommy y Tuppence",
+      "pos": 2,
+      "total": 5,
+      "before": [
+        "El misterioso señor Brown"
+      ],
+      "note": "Este volumen reúne relatos de la pareja de detectives."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1207505",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "Esta novela de Roberto Chuit Roganovich combina misterio y elementos de ciencia ficción. Su propuesta se sitúa en la tradición de lo extraño e incorpora terror ecológico y reconstrucción histórica.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207554",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "La novela imagina el pasado de Pedro Páramo y de Comala antes del silencio y la desolación. Se pregunta qué experiencias pudieron moldear al personaje.",
+    "confidence": "high"
+  },
+  {
+    "id": "893946",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "894168",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "870367",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "822382",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Una mujer empieza a preguntarse por el pasado de su marido. Sus dudas dan lugar a una historia de intriga criminal.",
+    "confidence": "high"
+  },
+  {
+    "id": "795349",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "967887",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Bajo sospecha",
+      "pos": 2,
+      "total": 7,
+      "before": [
+        "Asesinato en directo"
+      ],
+      "note": "Cada novela investiga un caso distinto."
+    },
+    "synopsis": "La productora Laurie Moran y el abogado Alex Buckley trabajan en un programa que reconstruye casos sin resolver con ayuda de los allegados a las víctimas. Ahora se interesan por el llamado asesinato de Cenicienta.",
+    "confidence": "high"
+  },
+  {
+    "id": "967804",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Lane Harmon trabaja para un conocido diseñador de interiores y recibe el encargo de redecorar la casa de la esposa de Parker Bennett. El magnate financiero lleva dos años desaparecido tras descubrirse un enorme agujero en sus cuentas.",
+    "confidence": "high"
+  },
+  {
+    "id": "978525",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Delaney Wright es una periodista de televisión que intenta encontrar a su madre biológica. Su destino se cruza con el de Betsy Grant, acusada de asesinar a su marido.",
+    "confidence": "high"
+  },
+  {
+    "id": "550974",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "550981",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "551686",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "560440",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "549499",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238017",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "967806",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "904497",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "555238",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "795347",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "795343",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "898792",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este libro reúne reflexiones en torno al guerrero de la luz. Sus pensamientos exploran la búsqueda de sentido, de un camino propio y de la esperanza de mejorar.",
+    "confidence": "high"
+  },
+  {
+    "id": "290345",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "735635",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una joven irlandesa desea convertirse en bruja. Su búsqueda la conduce por un camino de aprendizaje espiritual.",
+    "confidence": "high"
+  },
+  {
+    "id": "783059",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un ruso inmensamente rico, destrozado por una ruptura sentimental, ronda el Festival de Cannes mientras sueña con vengarse. Su presencia alterará la vida de las personas que encuentre.",
+    "confidence": "high"
+  },
+  {
+    "id": "809724",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "834334",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "865489",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "967914",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Linda, periodista de 31 años, entrevista en Suiza a Jacob, un político que fue su novio. El encuentro la lleva a cuestionar su matrimonio, su familia y su vida profesional.",
+    "confidence": "high"
+  },
+  {
+    "id": "967859",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762184",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207931",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "589216",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "868072",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Artemis Fowl",
+      "pos": 1,
+      "total": 8,
+      "before": [],
+      "note": "Orden de las novelas principales."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "89636",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "863971",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "932233",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "932234",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "919948",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "805789",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762121",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  }
+]

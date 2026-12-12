@@ -1,0 +1,1531 @@
+[
+  {
+    "id": "1023536",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044227",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Pangato",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1055709",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Pangato",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Pangato. Soy yo"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057329",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086776",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023428",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Estos relatos recorren vidas y escenarios diversos, desde los campamentos mineros de Alaska y Texas hasta Santiago y Nueva York. Sus protagonistas trabajan, cuidan y sobreviven en circunstancias cambiantes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1169323",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1069108",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1055652",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido fotográfico por los paisajes de Suecia. Las imágenes muestran lugares que van de Estocolmo a Gotemburgo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1194677",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1158017",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1158016",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057317",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1163071",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144641",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Charlie Hall ha pasado buena parte de su vida trabajando para magos de actividades turbias. Aunque intenta alejarse de ellos, los problemas de su entorno se lo ponen difícil.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099084",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los habitantes del aire",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "El príncipe cruel"
+      ],
+      "note": null
+    },
+    "synopsis": "Jude creció entre las poderosas hadas después de ser apartada del mundo humano. Para sobrevivir en su corte ha tenido que aprender a luchar y protegerse de la magia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099105",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los habitantes del aire",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "El príncipe cruel",
+        "El rey malvado"
+      ],
+      "note": null
+    },
+    "synopsis": "Criada entre hadas inmortales que la consideran inferior, Jude ha tenido que demostrar su valía en un mundo peligroso. Ahora debe afrontar las consecuencias de su lucha por encontrar un lugar en él.",
+    "confidence": "high"
+  },
+  {
+    "id": "1123108",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Un cuento de hadas moderno",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084330",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Tres coronas oscuras",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "Tres coronas oscuras"
+      ],
+      "note": null
+    },
+    "synopsis": "En la isla de Fennbirn, cada reina nace junto a dos hermanas y solo una puede ocupar el trono. La rivalidad entre las tres aspirantes marca el destino de la isla.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184451",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Anna Ogilvy apuñala a dos personas sin motivo aparente y cae en un sueño profundo. Cuatro años después sigue dormida y el misterio de lo ocurrido permanece abierto.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1174044",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Los seis de Atlas",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Los seis de Atlas",
+        "La paradoja de Atlas"
+      ],
+      "note": null
+    },
+    "synopsis": "Los nuevos miembros de la Sociedad Alejandrina afrontan una última carrera por sobrevivir. La novela cierra la trilogía.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140476",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Los seis de Atlas",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Cada diez años, los magos más talentosos compiten por ingresar en la secreta y elitista Sociedad Alejandrina. En esta ocasión, seis candidatos se disputan un lugar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140519",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Los seis de Atlas",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Los seis de Atlas"
+      ],
+      "note": null
+    },
+    "synopsis": "Cinco de los seis magos forman ya parte de la Sociedad Alejandrina. Al descubrir el enorme poder de la organización, cada uno debe decidir cómo actuar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1034683",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1203531",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200948",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103742",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1119853",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Martín Rivas llega a Santiago de Chile y se abre camino en una sociedad marcada por las diferencias de clase. Su historia combina amores y conflictos políticos en el Chile del siglo XIX.",
+    "confidence": "high"
+  },
+  {
+    "id": "1024307",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El Club de los Incomprendidos",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1024304",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El Club de los Incomprendidos",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "¡Buenos días, princesa!"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1024303",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El Club de los Incomprendidos",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "¡Buenos días, princesa!",
+        "No sonrías que me enamoro"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1110702",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1000368",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1022356",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044335",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184482",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1148620",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "Los colores de la belleza",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1148652",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "Los colores de la belleza",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La esperanza de Sophia"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1150829",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "Los colores de la belleza",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "La esperanza de Sophia",
+        "El sueño de Sophia"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044361",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "En 1969, Terry, una estudiante universitaria de Indiana, acepta participar en el proyecto de investigación gubernamental MK Ultra. Su experiencia la lleva al Laboratorio Nacional de Hawkins.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1209038",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una monografía recorre la vida y la obra de Pierre Bonnard a través de 250 cuadros. Ordenada cronológicamente, presenta paisajes, retratos, desnudos, interiores y naturalezas muertas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044353",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1163025",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1130865",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Bono recuerda su infancia en Dublín, la muerte de su madre y los desafíos que ha afrontado. También repasa su trayectoria y los éxitos de U2.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1002297",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Tras una devastadora invasión de arañas, los supervivientes se organizan para afrontar la amenaza. Sin embargo, las criaturas comienzan a retirarse y morir inesperadamente.",
+    "confidence": "medium"
+  },
+  {
+    "id": "268591",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Una colección de cuentos fantásticos breves reúne historias publicadas originalmente en dos volúmenes. Borges explora lo insólito mediante una prosa erudita e imaginativa.",
+    "confidence": "high"
+  },
+  {
+    "id": "502145",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "En estos cuentos, Borges explora enigmas, encuentros y objetos extraordinarios. La colección incluye el relato de un libro cuyas páginas parecen no tener fin.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023531",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181794",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187015",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "En el año 2500, el periodista Ulysse Mérou viaja con dos científicos hacia Betelgeuse. Al aterrizar en un planeta parecido a la Tierra, los exploradores se encuentran con un mundo desconcertante.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184474",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Daunis, una joven de madre blanca y padre indígena, vive cerca de la reserva ojibwa de Sault Ste. Marie. Mientras busca su lugar en el mundo, sueña con empezar una nueva vida en la universidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1074586",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1039785",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110676",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181763",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": {
+      "name": "Misterios de una espía real",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En el Londres de 1932, lady Georgiana huye de su entorno aristocrático y de un matrimonio concertado por su hermanastro. La joven prima del rey busca una vida más independiente.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1061678",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038723",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084294",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En 1936, tras perder a sus padres, Pierrot se marcha a vivir con su tía. Ella trabaja como ama de llaves en una residencia situada en una montaña entre Austria y Alemania.",
+    "confidence": "high"
+  },
+  {
+    "id": "1089985",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Desde la Irlanda de los años cuarenta, Cyril Avery emprende una búsqueda de identidad. Adoptado por una pareja de Dublín, encuentra un referente en su amigo Julian.",
+    "confidence": "high"
+  },
+  {
+    "id": "1186987",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Mientras vela a su esposa enferma en Londres, Gueorgui Yachmenev recuerda los acontecimientos que marcaron su vida. Entre ellos están su encuentro adolescente con el zar Nicolás II y su llegada a la corte rusa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044397",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En la Corea ocupada por Japón, dos hermanas ven sus vidas trastocadas por la guerra. La novela aborda la violencia sufrida por las mujeres coreanas durante la ocupación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1144643",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los últimos frikis del mundo",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En un mundo trastornado por el apocalipsis, un joven huérfano encuentra una ocasión inesperada para reinventarse. Así comienza una aventura de supervivencia con un tono desenfadado.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1144642",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los últimos frikis del mundo",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Los últimos frikis del mundo"
+      ],
+      "note": null
+    },
+    "synopsis": "Jack Sullivan, un huérfano de trece años, intenta sobrevivir después de que zombis y monstruos invadan Wakefield. Su familia de acogida ha huido y lo ha dejado atrás.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099115",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los últimos frikis del mundo",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Los últimos frikis del mundo",
+        "Los últimos frikis del mundo y la marcha zombi"
+      ],
+      "note": null
+    },
+    "synopsis": "Jack Sullivan vuelve a enfrentarse a un mundo posapocalíptico lleno de peligros. El joven huérfano continúa su aventura después de la huida de su familia de acogida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099114",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los últimos frikis del mundo",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Los últimos frikis del mundo",
+        "Los últimos frikis del mundo y la marcha zombi",
+        "Los últimos frikis del mundo y el Rey de las Pesadillas"
+      ],
+      "note": null
+    },
+    "synopsis": "La aventura de Jack Sullivan continúa en un mundo alterado por el apocalipsis. El joven huérfano sigue buscando su lugar en medio del caos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099607",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los últimos frikis del mundo",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "Los últimos frikis del mundo",
+        "Los últimos frikis del mundo y la marcha zombi",
+        "Los últimos frikis del mundo y el Rey de las Pesadillas",
+        "Los últimos frikis del mundo y el más allá cósmico"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061681",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110700",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1047695",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Lily megamosca",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En un futuro cercano, Lily vive con su familia y su gato en una casa de la ciudad. La caída de un satélite altera la vida de todos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1047693",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Lily megamosca",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El mundo patas arriba"
+      ],
+      "note": null
+    },
+    "synopsis": "Un ejército de insectos gigantes capaces de hablar invade la ciudad para someter a los humanos. Lily, transformada en megamosca, debe hacer frente a la situación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1204043",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": {
+      "name": "Los sonámbulos",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Este volumen reúne las tres novelas de la trilogía."
+    },
+    "synopsis": "Tres relatos entrelazados retratan el deterioro de los valores burgueses en la Europa de finales del siglo XIX y comienzos del XX. El volumen reúne las historias de Pasenow, Esch y Huguenau.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128264",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084196",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Agnes Grey abandona el hogar familiar para ganarse la vida como institutriz. Sus experiencias revelan las dificultades de su posición en la sociedad inglesa.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110636",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "La huérfana Jane Eyre encuentra trabajo como institutriz en Thornfield Hall. Allí conoce a su enigmático dueño, Edward Rochester, y comienza una relación que pondrá a prueba sus principios.",
+    "confidence": "high"
+  },
+  {
+    "id": "978545",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En los páramos ingleses, la intensa relación entre Catherine Earnshaw y Heathcliff marca a dos familias. El amor, el resentimiento y las diferencias sociales atraviesan sus vidas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1038719",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En los páramos ingleses, la intensa relación entre Catherine Earnshaw y Heathcliff marca a dos familias. El amor, el resentimiento y las diferencias sociales atraviesan sus vidas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099073",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En los páramos ingleses, la intensa relación entre Catherine Earnshaw y Heathcliff marca a dos familias. El amor, el resentimiento y las diferencias sociales atraviesan sus vidas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110657",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En los páramos ingleses, la intensa relación entre Catherine Earnshaw y Heathcliff marca a dos familias. El amor, el resentimiento y las diferencias sociales atraviesan sus vidas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084315",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Vera llega a Estados Unidos con su madre y su hermano y tiene dificultades para encajar. La niña intenta encontrar su lugar entre compañeros con experiencias y recursos distintos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "687095",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Robert Langdon",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada aventura presenta un misterio independiente."
+    },
+    "synopsis": "El profesor de simbología Robert Langdon se enfrenta a un misterio relacionado con los Illuminati. Su investigación lo lleva a un peligroso enfrentamiento en torno al Vaticano.",
+    "confidence": "high"
+  },
+  {
+    "id": "1014250",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Robert Langdon",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada aventura presenta un misterio independiente."
+    },
+    "synopsis": "El profesor de simbología Robert Langdon se enfrenta a un misterio relacionado con los Illuminati. Su investigación lo lleva a un peligroso enfrentamiento en torno al Vaticano.",
+    "confidence": "high"
+  },
+  {
+    "id": "1197615",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Robert Langdon",
+      "pos": 6,
+      "total": null,
+      "before": [
+        "Ángeles y demonios",
+        "El código Da Vinci",
+        "El símbolo perdido",
+        "Inferno",
+        "Origen"
+      ],
+      "note": "Cada aventura presenta un misterio independiente."
+    },
+    "synopsis": "Robert Langdon viaja a Praga para asistir a una conferencia de la científica Katherine Solomon. Ella está a punto de publicar una investigación sobre la conciencia humana.",
+    "confidence": "medium"
+  },
+  {
+    "id": "991443",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190904",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "George Clare regresa a casa y encuentra a su esposa asesinada y a su hija pequeña sola. La investigación conduce a secretos relacionados con la historia de la casa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1064499",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1064500",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una recopilación de relatos metafóricos y parábolas reúne historias de distintas culturas y épocas. Jorge Bucay las emplea como punto de partida para reflexionar sobre la vida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1148605",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153794",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170076",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1085100",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una historia alegórica explora la libertad, la responsabilidad y la sexualidad. También se acerca a la experiencia de la juventud sin hogar y a la delincuencia juvenil.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1085098",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Sara es una joven con graves problemas de personalidad que sueña con la fama. A pesar de su juventud y belleza, se siente atraída por la cirugía estética.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044218",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Unicornio y Yeti",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Unicornio y Yeti son dos grandes amigos que comparten descubrimientos y juegos. Sus aventuras fantásticas y a veces absurdas están pensadas para primeros lectores.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1054157",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Unicornio y Yeti",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Brillantes nuevos amigos"
+      ],
+      "note": null
+    },
+    "synopsis": "Unicornio y Yeti viven nuevas aventuras como grandes amigos. A través de sus juegos y descubrimientos, siguen creciendo juntos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1076758",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Unicornio y Yeti comparten juegos y descubrimientos en una serie de aventuras fantásticas. La amistad entre ambos está en el centro de estas historias para primeros lectores.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1166382",
+    "category": "referencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153827",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Candace Bushnell reflexiona sobre la vida después de los cincuenta, las pasiones y las decepciones amorosas. También examina la presión social para que las mujeres permanezcan jóvenes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1153819",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023511",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Malone, de tres años, le dice al psicólogo escolar que su madre no es su verdadera mamá. Convencido de que el niño corre peligro, el psicólogo decide acudir a la policía.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099112",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En Giverny aparece asesinado el oftalmólogo Jérôme Morval, cerca del río Epte. El joven policía Laurent Salignac comienza a investigar el crimen.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1089983",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Xenogénesis",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Este volumen reúne Amanecer, Ritos de madurez e Imago."
+    },
+    "synopsis": "Tras una catástrofe, Lilith despierta en una nave de seres extraterrestres que ofrecen a los supervivientes humanos un futuro incierto. La trilogía explora el contacto entre especies y la manipulación genética.",
+    "confidence": "high"
+  },
+  {
+    "id": "1014453",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166364",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181751",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166301",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1112244",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023431",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1069069",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181717",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1064615",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050170",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061765",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1006832",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": {
+      "name": "La razón de estar contigo",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Bailey es un perro cuya historia transcurre a través de varias vidas. Sus experiencias con los humanos lo llevan a buscar el sentido de su existencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1116044",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023469",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1092791",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170101",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089997",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050194",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Ender",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El juego de Ender",
+        "La voz de los muertos"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1050195",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Ender",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "El juego de Ender",
+        "La voz de los muertos",
+        "Ender, el xenocida"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1103620",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de proyectos muestra distintas perspectivas de la arquitectura ecológica. Las obras ilustran diversas maneras de aplicar la sostenibilidad a la construcción.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1143774",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El libro presenta cerca de treinta proyectos arquitectónicos que tienen en cuenta el medio ambiente. Las obras exploran diferentes formas de construir de manera más sostenible.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1050478",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170033",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Cat and Mouse",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Nunca te dejaré"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170044",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Cat and Mouse",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Un hombre queda fascinado por una mujer capaz de manipular las emociones. Mientras ella descubre que sus palabras no parecen afectarlo, él espera conquistarla.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1170026",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271279",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "La Revolución francesa sacude las vidas de varios jóvenes del Caribe. Entre Europa y América, la novela explora el alcance y las contradicciones de los ideales revolucionarios.",
+    "confidence": "high"
+  },
+  {
+    "id": "1064497",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Un musicólogo latinoamericano que vive en Nueva York recibe la misión de buscar instrumentos en la selva venezolana. El viaje lo aleja de su vida cotidiana y lo enfrenta a otra manera de entender el mundo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044318",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica",
+      "thriller"
+    ],
+    "saga": {
+      "name": "El alienista",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En el Nueva York de 1896, un equipo investiga una serie de asesinatos. La pesquisa combina métodos incipientes de análisis criminal con una recreación de la ciudad de la época.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194669",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144638",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Samantha aparece herida en un bosque después de haber sido secuestrada quince años antes. Bruno Genko, que investigó su desaparición, decide retomar el caso.",
+    "confidence": "medium"
+  }
+]

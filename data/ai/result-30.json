@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "1203526",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Magnus Chase y los dioses de Asgard",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "La espada del tiempo",
+        "El martillo de Thor"
+      ],
+      "note": null
+    },
+    "synopsis": "Magnus Chase, hijo del dios Frey, emprende una nueva misión junto a sus amigos. Su aventura los lleva por los nueve mundos de la mitología nórdica.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203527",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Magnus Chase y los dioses de Asgard",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La espada del tiempo"
+      ],
+      "note": null
+    },
+    "synopsis": "Magnus se ve envuelto en una cadena de acontecimientos que incluye un asesino de cabras y unas momias parlamentarias. También debe buscar el martillo perdido de Thor.",
+    "confidence": "high"
+  },
+  {
+    "id": "1006834",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Percy Jackson y los dioses del Olimpo",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El ladrón del rayo"
+      ],
+      "note": null
+    },
+    "synopsis": "Percy Jackson, hijo de Poseidón, se prepara para volver al Campamento Mestizo con un mal presentimiento. Una nueva aventura lo enfrenta a los peligros del mar de los monstruos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1008481",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Percy Jackson y los dioses del Olimpo",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El ladrón del rayo",
+        "El mar de los monstruos"
+      ],
+      "note": null
+    },
+    "synopsis": "Percy Jackson vive nuevas aventuras en un mundo moderno atravesado por la mitología griega. Una misión lo pone frente a dioses y criaturas legendarias.",
+    "confidence": "high"
+  },
+  {
+    "id": "1008482",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Percy Jackson y los dioses del Olimpo",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "El ladrón del rayo",
+        "El mar de los monstruos",
+        "La maldición del titán"
+      ],
+      "note": null
+    },
+    "synopsis": "Percy Jackson se enfrenta a nuevos peligros en un mundo donde los dioses griegos siguen presentes. Su aventura lo conduce a un laberinto lleno de amenazas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1008483",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Percy Jackson y los dioses del Olimpo",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "El ladrón del rayo",
+        "El mar de los monstruos",
+        "La maldición del titán",
+        "La batalla del laberinto"
+      ],
+      "note": "Concluye el arco original de cinco novelas."
+    },
+    "synopsis": "Percy Jackson vuelve a encontrarse con dioses y monstruos en la conclusión de su primera gran aventura. El Olimpo afronta una amenaza decisiva.",
+    "confidence": "high"
+  },
+  {
+    "id": "1163058",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Adictos",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1162993",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Adictos",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Adicta a ti"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1162997",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Adictos",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Adicta a ti",
+        "Contacto cero"
+      ],
+      "note": null
+    },
+    "synopsis": "Loren intenta ayudar a Lily a controlar sus impulsos sexuales destructivos mientras él procura mantenerse sobrio. Ambos afrontan las consecuencias de sus adicciones y buscan reconstruir su relación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "283412",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166363",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187003",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050177",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181816",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Cristina Rivera Garza reconstruye la vida de su hermana Liliana y las circunstancias de su feminicidio. El libro combina memoria íntima e investigación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184463",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En el México de comienzos del siglo XX, un fotógrafo se interesa por una mujer internada en un manicomio. Sus vidas permiten explorar los márgenes de una sociedad en transformación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194646",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1154626",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1162980",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061726",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1119065",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En los años veinte, Aurora se casa para escapar de la miseria y recibe una máquina de coser como regalo de boda. El objeto pasa de madres a hijas a través de cuatro generaciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099111",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1203481",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En Madrid, en 1937, una bomba cae sobre un edificio cercano a la Gran Vía. La explosión cambia para siempre la vida de dos jóvenes vecinas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110711",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061676",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Juliet, una joven puertorriqueña del Bronx, explora su identidad y el feminismo durante una estancia en Portland. La experiencia la obliga a replantearse sus relaciones y sus ideas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1083968",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "aventura",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Arturo Cova y Alicia huyen hacia los llanos colombianos y acaban adentrándose en la selva. Allí conocen un mundo marcado por la violencia y la explotación de los caucheros.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050152",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Margot Sánchez debe trabajar en el supermercado de su familia después de usar sin permiso la tarjeta de crédito de su padre. Mientras intenta mantener las apariencias, se enfrenta a sus prioridades y a las expectativas de los demás.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074616",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1096067",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170036",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1194673",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170023",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074593",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153809",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un atlas ilustrado presenta la anatomía y el funcionamiento del cuerpo humano. También aborda el ciclo de la vida, las enfermedades y las afecciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023413",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Shantaram",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Shantaram"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1136370",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153818",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Desde niño, Harry Booth roba en casas de personas adineradas para ayudar a su madre enferma de cáncer. De adulto viaja por Estados Unidos mientras continúa con sus actividades.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1194672",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Tras el asesinato de sus padres, Thea crece con su abuela Lucy e intenta llevar una vida normal. Sus visiones la mantienen vinculada al asesino.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762728",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181711",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "terror"
+    ],
+    "saga": {
+      "name": "La maldición de las siete novias",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Sonya MacTavish descubre que un tío desconocido le ha dejado una mansión en Maine. Intrigada, decide instalarse allí durante tres meses.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1061761",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099056",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1197609",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140540",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Eufrasia cuida de varias personas mayores en Lima y conoce de cerca su soledad y sus necesidades. Sus vidas se entrecruzan en una historia sobre el envejecimiento y los vínculos humanos.",
+    "confidence": "high"
+  },
+  {
+    "id": "283546",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128346",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1016107",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En la Colombia de los años noventa, una niña de familia acomodada y una joven empleada doméstica crecen bajo la sombra de la violencia. Sus vidas se cruzan en medio de profundas diferencias sociales.",
+    "confidence": "high"
+  },
+  {
+    "id": "1173978",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283406",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023569",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184456",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023503",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Frances y Bobbi, dos universitarias de Dublín, entablan amistad con una pareja casada. Las nuevas relaciones ponen a prueba sus afectos y su manera de entenderse.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181732",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Tras la muerte de su padre, los hermanos Ivan y Peter vuelven a encontrarse. Ivan, un joven ajedrecista introvertido, está enamorado de Margaret, una mujer recién divorciada y mayor que él.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074603",
+    "category": "novela",
+    "subgenres": [
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074898",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177287",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Cartas de encantamiento",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Iris Winnow cuida de su madre mientras su hermano combate en una guerra entre dioses. Le escribe cartas que introduce bajo la puerta de su armario.",
+    "confidence": "high"
+  },
+  {
+    "id": "1177331",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Cartas de encantamiento",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Rivales divinos"
+      ],
+      "note": null
+    },
+    "synopsis": "Mientras Oath sigue ajena a la guerra, Iris recibe otra oportunidad de informar sobre los movimientos de Dacre. Por su parte, Roman despierta en el reino de este dios.",
+    "confidence": "high"
+  },
+  {
+    "id": "1026876",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En el contexto del escándalo Clinton-Lewinsky, un profesor universitario cercano a la jubilación se ve obligado a dimitir. Sobre él pesan acusaciones de racismo y acoso sexual.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203492",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Nathan Zuckerman se reencuentra con un antiguo compañero de colegio que parece haber triunfado en la vida. Sin embargo, la rebeldía de su hija ha alterado su aparente éxito familiar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140475",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Divergente",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Divergente",
+        "Insurgente",
+        "Leal"
+      ],
+      "note": "Es un volumen complementario de relatos publicado después de la trilogía."
+    },
+    "synopsis": "Esta precuela de la trilogía Divergente explora el mundo de las facciones desde la perspectiva de Cuatro. Sus relatos examinan las elecciones y la identidad en una sociedad marcada por el conformismo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1034726",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Crónica del asesino de reyes",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "El nombre del viento"
+      ],
+      "note": null
+    },
+    "synopsis": "Kvothe continúa relatando su vida y las experiencias que lo convirtieron en una figura legendaria. Sus viajes lo llevan más allá de la Universidad y lo enfrentan a nuevos peligros.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023572",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Crónica del asesino de reyes",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "El célebre Kvothe cuenta su propia historia, desde su infancia hasta su formación en la Universidad. En su relato se mezclan magia, música y búsqueda de respuestas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1169981",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Bast acepta un regalo sin ofrecer nada a cambio y se encuentra en deuda por primera vez. Su decisión sacude los cimientos de su mundo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095547",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170074",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Lincoln trabaja vigilando los correos electrónicos de los empleados de su empresa y sigue con atención los mensajes de Beth y Jennifer. Aunque nunca ha visto a Beth, se enamora de ella y no sabe cómo acercarse.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181807",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En el instituto, Shiloh y Cary prometieron que nada cambiaría su amistad, pero sus caminos se separaron. Años después, Shiloh es una madre divorciada y ambos vuelven a encontrarse.",
+    "confidence": "high"
+  },
+  {
+    "id": "1086731",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Simon Snow",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Moriré besando a Simon Snow"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "998027",
+    "category": "referencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un supuesto experto del mundo mágico presenta por orden alfabético animales fantásticos. La guía reúne las criaturas que ha estudiado, desde la acromántula en adelante.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1006835",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "J. K. Rowling reflexiona sobre los beneficios inesperados del fracaso y la importancia de la imaginación. Sus ideas parten del discurso que pronunció ante los graduados de Harvard.",
+    "confidence": "high"
+  },
+  {
+    "id": "1163034",
+    "category": "referencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una guía oficial invita a explorar el universo mágico de Harry Potter. Incluye una cronología y datos sobre sus personajes, lugares y criaturas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1009783",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 1,
+      "total": 8,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Al cumplir once años, el huérfano Harry descubre que es mago y deja atrás la casa de sus tíos para estudiar en Hogwarts. Allí comienza una nueva vida entre amistades y misterios.",
+    "confidence": "high"
+  },
+  {
+    "id": "995055",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 3,
+      "total": 8,
+      "before": [
+        "Harry Potter y la piedra filosofal",
+        "Harry Potter y la cámara secreta"
+      ],
+      "note": null
+    },
+    "synopsis": "Harry inicia su tercer año en Hogwarts mientras un peligroso fugitivo de Azkaban anda tras él. Las clases y sus amistades se mezclan con la amenaza de este encuentro.",
+    "confidence": "high"
+  },
+  {
+    "id": "996208",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 3,
+      "total": 8,
+      "before": [
+        "Harry Potter y la piedra filosofal",
+        "Harry Potter y la cámara secreta"
+      ],
+      "note": null
+    },
+    "synopsis": "Harry inicia su tercer año en Hogwarts mientras un peligroso fugitivo de Azkaban anda tras él. Las clases y sus amistades se mezclan con la amenaza de este encuentro.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207556",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207557",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Los mellizos Rahel y Estha crecen rodeados de su familia en la India. Un drama sacude su infancia y los separa.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181754",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En la Inglaterra de la década de 1880, el joven médico Simeon Lee descubre a una mujer encerrada en una jaula de cristal en casa de su tío. En 1939, otra historia se desarrolla en California.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1084269",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181785",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181718",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128313",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1076752",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Una recopilación de cuentos reúne, entre otros personajes, a un arquitecto que huye de Constantinopla con los planos de una biblioteca inexpugnable. También aparece un extraño jinete que se encuentra con un joven Miguel de Cervantes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "863668",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "thriller",
+      "romantica"
+    ],
+    "saga": {
+      "name": "El cementerio de los libros olvidados",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "La sombra del viento"
+      ],
+      "note": null
+    },
+    "synopsis": "En la Barcelona del siglo XX, un joven escritor recibe una oferta extraordinaria de un misterioso editor. A partir de entonces, parece que una maldición persigue a sus seres queridos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166338",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1016457",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1039757",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084170",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140566",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Consejos y ejercicios prácticos basados en la sabiduría y la espiritualidad toltecas. El libro propone encontrar un camino propio hacia la paz interior.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1163033",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144598",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En el sur de la India del siglo XIV, Pampa Kampana recibe una misión de una diosa. Con su aliento da vida a la ciudad de Bisnaga.",
+    "confidence": "high"
+  },
+  {
+    "id": "1173934",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tras el intento de asesinato que sufrió en 2022, Salman Rushdie reflexiona sobre la vida, la pérdida y el amor. También medita sobre el poder del arte y la fuerza para seguir adelante.",
+    "confidence": "high"
+  },
+  {
+    "id": "1061673",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Vanessa Wye tiene quince años cuando conoce a Jacob Strane, su carismático y manipulador profesor de inglés. La novela examina su relación y la forma en que Vanessa la interpreta con el paso del tiempo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1063775",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un niño huérfano crece entre los habitantes sobrenaturales de un cementerio. La adaptación gráfica recrea la historia de Neil Gaiman.",
+    "confidence": "high"
+  },
+  {
+    "id": "1162990",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de una dork",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada diario cuenta una nueva aventura de Nikki."
+    },
+    "synopsis": "Nikki Maxwell cuenta en su diario los altibajos de su vida en casa y en su nuevo colegio privado. Lo hace con humor y sin complejos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1163047",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de una dork",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Crónicas de una vida muy poco glamorosa"
+      ],
+      "note": "Cada diario cuenta una nueva aventura de Nikki."
+    },
+    "synopsis": "Nikki cuenta en su diario sus peripecias en el colegio y en casa. Entre sus preocupaciones están las jugarretas de Mackenzie, la chica más popular.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1163004",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de una dork",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Crónicas de una vida muy poco glamorosa",
+        "Cuando no eres la reina de la fiesta precisamente"
+      ],
+      "note": "Cada diario cuenta una nueva aventura de Nikki."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1163044",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de una dork",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Crónicas de una vida muy poco glamorosa",
+        "Cuando no eres la reina de la fiesta precisamente",
+        "Una estrella del pop muy poco brillante"
+      ],
+      "note": "Cada diario cuenta una nueva aventura de Nikki."
+    },
+    "synopsis": "Nikki relata sus aventuras en el colegio y en casa. Esta vez se ve involucrada en un espectáculo de patinaje sobre hielo para una colecta.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1163007",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de una dork",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "Crónicas de una vida muy poco glamorosa",
+        "Cuando no eres la reina de la fiesta precisamente",
+        "Una estrella del pop muy poco brillante",
+        "Una princesa del hielo muy poco agraciada"
+      ],
+      "note": "Cada diario cuenta una nueva aventura de Nikki."
+    },
+    "synopsis": "Nikki sigue contando en su diario sus dificultades en el colegio. Mackenzie amenaza con difundir mentiras sobre ella para vengarse.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1162992",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de una dork",
+      "pos": 6,
+      "total": null,
+      "before": [
+        "Crónicas de una vida muy poco glamorosa",
+        "Cuando no eres la reina de la fiesta precisamente",
+        "Una estrella del pop muy poco brillante",
+        "Una princesa del hielo muy poco agraciada",
+        "Una sabelotodo no tan lista"
+      ],
+      "note": "Cada diario cuenta una nueva aventura de Nikki."
+    },
+    "synopsis": "Nikki reúne valor para invitar a Brandon al baile de San Valentín. Pero Mackenzie también quiere acompañarlo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1163010",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de una dork",
+      "pos": 7,
+      "total": null,
+      "before": [
+        "Crónicas de una vida muy poco glamorosa",
+        "Cuando no eres la reina de la fiesta precisamente",
+        "Una estrella del pop muy poco brillante",
+        "Una princesa del hielo muy poco agraciada",
+        "Una sabelotodo no tan lista",
+        "Una rompecorazones no muy afortunada"
+      ],
+      "note": "Cada diario cuenta una nueva aventura de Nikki."
+    },
+    "synopsis": "Nikki y sus amigas Chloe y Zoey están encantadas ante la perspectiva de participar en un programa de televisión. Nikki lo cuenta junto con otras peripecias de su vida escolar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1163020",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Nikki cuenta los altibajos de su vida en casa y en el colegio. Su enemiga Mackenzie le complica de nuevo las cosas con sus rumores.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1162999",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El curso empieza bien para Nikki: Mackenzie se ha marchado y ella disfruta de sus amigos. Un día encuentra una cesta con una perrita.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1162984",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Nikki Maxwell relata con humor los altibajos de su vida en casa y en su colegio privado. La amistad y las dificultades escolares ocupan las páginas de su diario.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1162973",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Nikki Maxwell cuenta en su diario los altibajos de su vida familiar y escolar. Sus amistades y sus sentimientos forman parte de sus preocupaciones.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1162988",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Nikki Maxwell relata con humor los altibajos de su vida en casa y en el colegio. Su diario recoge sus inquietudes y sus amistades.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1163031",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Nikki Maxwell cuenta en su diario las peripecias de su vida familiar y escolar. Sus amistades están en el centro de sus preocupaciones.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1163061",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123137",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Bennett Driscoll es un pintor que ya no despierta el mismo interés en el mercado del arte. Mientras su vida personal atraviesa dificultades, se refugia en el cobertizo del jardín de su casa londinense.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140552",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una novela poética y sensual evoca la fascinación por la ciudad marroquí de Mogador, hoy Esauira. El deseo y los juegos amorosos recorren sus páginas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1110693",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023410",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un programa de internet premia a jóvenes que se graban mientras superan desafíos. Vee, de diecisiete años, decide participar en busca de la final y sus recompensas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128707",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061721",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Sam y Merry dejan Brooklyn y se instalan en Suecia con su bebé buscando una vida más tranquila. Bajo la apariencia idílica de su nueva existencia, Merry lucha contra la depresión.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023475",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Quincy es una de las mujeres conocidas como las supervivientes, únicas testigos de distintas masacres. Un nuevo acontecimiento la obliga a enfrentarse al pasado que intenta dejar atrás.",
+    "confidence": "high"
+  },
+  {
+    "id": "1123183",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "La historia de la guerra de Troya y sus consecuencias se contempla desde las vidas de Clitemnestra, Casandra y Electra. Sus destinos se entrelazan entre la guerra, la familia y la venganza.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166310",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110664",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103155",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "clasicos"
+    ],
+    "saga": {
+      "name": "Los corsarios de las Antillas",
+      "pos": 1,
+      "total": 5,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "El Corsario Negro navega por el Caribe decidido a vengar a sus hermanos. En su camino se cruzan aventuras, peligros y un amor inesperado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1148604",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170001",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170041",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1026869",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "997929",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tras la muerte repentina de su marido, Sheryl Sandberg afronta su propio duelo y el de sus hijos. Comparte reflexiones sobre la adversidad y la resiliencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207538",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "ciencia-ficcion",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110655",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las guerras de los Estratos",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "Escuadrón",
+        "Estelar"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123136",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las guerras de los Estratos",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "Escuadrón"
+      ],
+      "note": null
+    },
+    "synopsis": "Spensa ya es piloto y participa en la guerra contra los misteriosos Krell. Una extraterrestre moribunda le entrega las coordenadas de una estación espacial.",
+    "confidence": "high"
+  },
+  {
+    "id": "1011158",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Nacidos de la bruma",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En un imperio gobernado por un poder aparentemente invencible, un grupo de rebeldes prepara un plan audaz. La magia de los metales, llamada alomancia, desempeña un papel central.",
+    "confidence": "high"
+  },
+  {
+    "id": "1123105",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las guerras de los Estratos",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Los últimos supervivientes humanos viven en el planeta Detritus bajo los ataques de los Krell. Spensa sueña con convertirse en piloto y defender a los suyos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1168155",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Un fugitivo viaja de planeta en planeta intentando escapar de sus perseguidores. En un mundo gobernado por un tirano deberá decidir si continúa huyendo o ayuda a sus habitantes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170010",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023435",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En el Londres de 1665, la peste, los asesinatos y las intrigas políticas amenazan a la población. El joven aprendiz Christopher Rowe se enfrenta a una nueva aventura en la ciudad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181693",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": {
+      "name": "Matthew Shardlake",
+      "pos": 1,
+      "total": 7,
+      "before": [],
+      "note": "Cada caso se resuelve en el libro, mientras la vida de Shardlake avanza."
+    },
+    "synopsis": "En tiempos de Enrique VIII, el abogado Matthew Shardlake viaja a un monasterio para investigar una muerte. El caso se desarrolla en medio de la disolución de los monasterios ingleses.",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,7 @@
+# Local working data (too large or regenerable)
+data/catalog.db
+data/catalog.db-*
+data/raw/
+.firebase/
+__pycache__/
+.DS_Store

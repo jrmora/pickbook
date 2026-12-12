@@ -1,0 +1,1421 @@
+[
+  {
+    "id": "543809",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 5,
+      "total": 7,
+      "before": [
+        "Harry Potter y la piedra filosofal",
+        "Harry Potter y la cámara secreta",
+        "Harry Potter y el prisionero de Azkaban",
+        "Harry Potter y el cáliz de fuego"
+      ],
+      "note": null
+    },
+    "synopsis": "Harry regresa a Hogwarts mientras el Ministerio de Magia se niega a reconocer el regreso de Voldemort. Con sus amigos, intenta prepararse ante una amenaza creciente.",
+    "confidence": "high"
+  },
+  {
+    "id": "717846",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 6,
+      "total": 7,
+      "before": [
+        "Harry Potter y la piedra filosofal",
+        "Harry Potter y la cámara secreta",
+        "Harry Potter y el prisionero de Azkaban",
+        "Harry Potter y el cáliz de fuego",
+        "Harry Potter y la Orden del Fénix"
+      ],
+      "note": null
+    },
+    "synopsis": "En su sexto año en Hogwarts, Harry recibe lecciones privadas de Dumbledore sobre el pasado de Voldemort. Entretanto, un misterioso libro de pociones llama su atención.",
+    "confidence": "high"
+  },
+  {
+    "id": "735302",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 7,
+      "total": 7,
+      "before": [
+        "Harry Potter y la piedra filosofal",
+        "Harry Potter y la cámara secreta",
+        "Harry Potter y el prisionero de Azkaban",
+        "Harry Potter y el cáliz de fuego",
+        "Harry Potter y la Orden del Fénix",
+        "Harry Potter y el misterio del príncipe"
+      ],
+      "note": null
+    },
+    "synopsis": "Harry, Ron y Hermione emprenden una búsqueda peligrosa para enfrentarse al poder de Voldemort. Su viaje los obliga a alejarse de Hogwarts y a tomar decisiones difíciles.",
+    "confidence": "high"
+  },
+  {
+    "id": "762596",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 7,
+      "total": 7,
+      "before": [
+        "Harry Potter y la piedra filosofal",
+        "Harry Potter y la cámara secreta",
+        "Harry Potter y el prisionero de Azkaban",
+        "Harry Potter y el cáliz de fuego",
+        "Harry Potter y la Orden del Fénix",
+        "Harry Potter y el misterio del príncipe"
+      ],
+      "note": null
+    },
+    "synopsis": "Harry, Ron y Hermione emprenden una búsqueda peligrosa para enfrentarse al poder de Voldemort. Su viaje los obliga a alejarse de Hogwarts y a tomar decisiones difíciles.",
+    "confidence": "high"
+  },
+  {
+    "id": "995103",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 6,
+      "total": 7,
+      "before": [
+        "Harry Potter y la piedra filosofal",
+        "Harry Potter y la cámara secreta",
+        "Harry Potter y el prisionero de Azkaban",
+        "Harry Potter y el cáliz de fuego",
+        "Harry Potter y la Orden del Fénix"
+      ],
+      "note": null
+    },
+    "synopsis": "La comunidad mágica vuelve a estar en guerra contra los mortífagos. Tras pasar parte del verano con los Dursley, Harry se prepara para su sexto año en Hogwarts.",
+    "confidence": "high"
+  },
+  {
+    "id": "996863",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un viaje por la India reúne a personas que buscan refugio, amor y sentido a sus vidas. Una noche, la aparición de un bebé en una acera cruza algunos de sus caminos.",
+    "confidence": "high"
+  },
+  {
+    "id": "618018",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este poemario bilingüe evoca, entre otras imágenes, los velos, la memoria y el invierno. El texto se presenta en francés y español.",
+    "confidence": "medium"
+  },
+  {
+    "id": "238090",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de unos ochenta poemas de Jean Royer explora el amor. Los textos reunidos fueron publicados originalmente a lo largo de aproximadamente veinte años.",
+    "confidence": "high"
+  },
+  {
+    "id": "238786",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Estos cuentos de Germán Rozenmacher retratan tensiones sociales y políticas de la Argentina. El relato que da título al volumen examina los prejuicios de clase y raciales.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257193",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Los momokis disfrutan de distintas actividades en la nieve. Entre paseos en trineo y con raquetas, también se encuentran con nuevos amigos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "737584",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Max y su familia se trasladan a una casa junto al mar durante la guerra. Allí, el muchacho y sus amigos descubren un misterio inquietante vinculado al pasado del lugar.",
+    "confidence": "high"
+  },
+  {
+    "id": "737583",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una familia se instala en la costa de Normandía, cerca de la mansión de un inventor de autómatas. Dos jóvenes se ven envueltos en los secretos y peligros que rodean la casa.",
+    "confidence": "high"
+  },
+  {
+    "id": "816963",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un adolescente que falta a clases conoce a una joven con la que emprende una aventura aterradora. Sus pesquisas despiertan a los protagonistas de una antigua tragedia.",
+    "confidence": "high"
+  },
+  {
+    "id": "758731",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En la Calcuta de los años treinta, Ben y sus amigos están a punto de dejar el orfanato donde han crecido. La llegada de una joven y su abuela los enfrenta a una amenaza ligada al pasado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1215241",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller",
+      "literaria"
+    ],
+    "saga": {
+      "name": "El cementerio de los libros olvidados",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En la Barcelona de la posguerra, Daniel visita con su padre el misterioso Cementerio de los Libros Olvidados. Un libro lo lleva a investigar la vida de su autor.",
+    "confidence": "high"
+  },
+  {
+    "id": "847916",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller",
+      "literaria"
+    ],
+    "saga": {
+      "name": "El cementerio de los libros olvidados",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "La sombra del viento",
+        "El juego del ángel"
+      ],
+      "note": null
+    },
+    "synopsis": "En la Barcelona de los años cincuenta, Daniel Sempere y su amigo Fermín reciben una visita inquietante. El encuentro los conduce hacia secretos del pasado.",
+    "confidence": "high"
+  },
+  {
+    "id": "995031",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller",
+      "literaria"
+    ],
+    "saga": {
+      "name": "El cementerio de los libros olvidados",
+      "pos": 4,
+      "total": 4,
+      "before": [
+        "La sombra del viento",
+        "El juego del ángel",
+        "El prisionero del cielo"
+      ],
+      "note": null
+    },
+    "synopsis": "Daniel sueña con el Cementerio de los Libros Olvidados y descubre que ya no recuerda el rostro de su madre. Su búsqueda se entrelaza con los secretos de su familia en la Barcelona del siglo XX.",
+    "confidence": "high"
+  },
+  {
+    "id": "763496",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta obra medieval en verso reúne relatos, reflexiones y episodios amorosos atribuidos al arcipreste de Hita. Su tono combina la sátira, el humor y la reflexión moral.",
+    "confidence": "high"
+  },
+  {
+    "id": "676560",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Miguel Ruiz reflexiona sobre las relaciones humanas desde una perspectiva de sabiduría tolteca. El libro aborda la comunicación y el arte de relacionarse.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762799",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Estos relatos exploran la vida rural mexicana, marcada por la pobreza y la violencia. Sus voces evocan el paisaje y las heridas de un mundo campesino.",
+    "confidence": "high"
+  },
+  {
+    "id": "762803",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Juan Preciado viaja a Comala en busca de su padre, Pedro Páramo. Allí encuentra un pueblo marcado por voces y recuerdos del pasado.",
+    "confidence": "high"
+  },
+  {
+    "id": "547524",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "fantasia",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Dos actores de origen indio sobreviven a la explosión de un avión sobre Inglaterra. Sus experiencias entrelazan migración, identidad y episodios fantásticos.",
+    "confidence": "high"
+  },
+  {
+    "id": "928921",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El libro del cementerio",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "El libro del cementerio. 1"
+      ],
+      "note": "Segunda parte de la adaptación en novela gráfica."
+    },
+    "synopsis": "Esta segunda parte adapta en cómic la historia de un niño criado entre los habitantes de un cementerio. El mundo sobrenatural y los peligros del exterior rodean su crecimiento.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1163065",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Diario de una dork",
+      "pos": 8,
+      "total": null,
+      "before": [
+        "Diario de Nikki: Crónicas de una vida muy poco glamurosa",
+        "Diario de Nikki 2: Cuando no eres la reina de la fiesta precisamente",
+        "Diario de Nikki 3: Una estrella del pop muy poco brillante",
+        "Diario de Nikki 4: Una patinadora sobre hielo algo torpe",
+        "Diario de Nikki 5: Una sabelotodo no tan lista",
+        "Diario de Nikki 6: Una rompecorazones no muy afortunada en el amor",
+        "Diario de Nikki 7: Una estrella de la televisión con poco talento"
+      ],
+      "note": "También se publica en español con el nombre Diario de Nikki."
+    },
+    "synopsis": "Nikki cuenta en su diario sus peripecias en el colegio y en casa. Después de recibir un balonazo en la cara, se encuentra en un mundo de cuentos.",
+    "confidence": "high"
+  },
+  {
+    "id": "921545",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Las historias entrecruzadas de cuatro familias trazan un panorama de Rusia. La narración abarca desde el año 180 hasta abril de 1992.",
+    "confidence": "high"
+  },
+  {
+    "id": "948379",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una amplia narración recorre la historia de la región inglesa de Salisbury, conocida antiguamente como Sarum. Sus personajes atraviesan distintas épocas de la historia del país.",
+    "confidence": "high"
+  },
+  {
+    "id": "978532",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Nueve generaciones se suceden en torno a un bosque de Hampshire entre 1099 y el año 2000. Sus vidas cotidianas se entrelazan con la historia de Inglaterra.",
+    "confidence": "high"
+  },
+  {
+    "id": "735710",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271281",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "139516",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta selección temática recorre la obra del poeta mexicano Jaime Sabines. Sus poemas abordan la ciudad, el amor, la muerte y las dificultades de la vida cotidiana.",
+    "confidence": "medium"
+  },
+  {
+    "id": "238788",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "913149",
+    "category": "novela",
+    "subgenres": [
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "En una obra extrema de la literatura libertina, el marqués de Sade reúne episodios de excesos y violencia. La novela se presenta como un catálogo de obsesiones y transgresiones.",
+    "confidence": "high"
+  },
+  {
+    "id": "271255",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un joven grumete llega a las costas de América en una expedición española y convive durante años con una comunidad indígena. Mucho tiempo después, intenta recordar y comprender aquella experiencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "723307",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un aviador perdido en el desierto conoce a un pequeño príncipe llegado de otro planeta. Sus conversaciones y encuentros exploran la amistad, la soledad y la mirada de los adultos.",
+    "confidence": "high"
+  },
+  {
+    "id": "766848",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un aviador perdido en el desierto conoce a un pequeño príncipe llegado de otro planeta. Sus conversaciones y encuentros exploran la amistad, la soledad y la mirada de los adultos.",
+    "confidence": "high"
+  },
+  {
+    "id": "238784",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238844",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238850",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una joven de Ciudad de México cuenta sus experiencias y relaciones con una voz irreverente. Su relato retrata la juventud y las convenciones sociales de su entorno.",
+    "confidence": "high"
+  },
+  {
+    "id": "238708",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un grupo de adolescentes de Ciudad de México vive entre conversaciones, juegos amorosos y transgresiones. La novela experimenta con el lenguaje y la perspectiva juvenil.",
+    "confidence": "high"
+  },
+  {
+    "id": "692472",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "239286",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762807",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283451",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128352",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En la península ibérica del siglo VIII, un joven astur se ve arrastrado por las luchas de su tiempo. Su historia transcurre en los primeros años del reino de Asturias.",
+    "confidence": "high"
+  },
+  {
+    "id": "543452",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762724",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "En San Juan de Puerto Rico, una canción popular acompaña las vidas de personajes de distintas clases sociales. La novela utiliza el ritmo y la sátira para retratar la ciudad.",
+    "confidence": "high"
+  },
+  {
+    "id": "544774",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1215212",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "La ciudad de Elantris, antaño hogar de seres poderosos, ha caído en desgracia. Un príncipe afectado por su misteriosa transformación y una princesa extranjera intentan comprender lo sucedido.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257231",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Las guerras de los Estratos",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Jack Solomon es un músico que lucha por abrirse camino en Londres. Tras ser asesinado, despierta en una realidad donde la luz y la música se usan para crear magia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "978520",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Blackthorn",
+      "pos": 1,
+      "total": 6,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En el Londres de 1665, Christopher aprende el oficio con un reputado boticario. Mientras continúa su aprendizaje, una serie de asesinatos amenaza su mundo.",
+    "confidence": "high"
+  },
+  {
+    "id": "880405",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En una historia alternativa, Gran Bretaña ha llegado a un acuerdo de paz con la Alemania nazi. Años después, un funcionario vinculado a la resistencia se ve envuelto en una peligrosa operación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207536",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Illumbe",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "El mentiroso"
+      ],
+      "note": "Cada investigación es independiente, aunque transcurre en el mismo entorno."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1203521",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1207486",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Illumbe",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "El mentiroso",
+        "En plena noche"
+      ],
+      "note": "Cada investigación es independiente, aunque transcurre en el mismo entorno."
+    },
+    "synopsis": "Nerea Arruti, agente de la Ertzaintza en Illumbe, conoce el peso de los asuntos que no descansan. Una investigación de asesinato la enfrenta a secretos y a su propio pasado.",
+    "confidence": "high"
+  },
+  {
+    "id": "275953",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762286",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Varias generaciones de una familia campesina viven y luchan en el Alentejo portugués. Sus historias reflejan las desigualdades sociales y los cambios políticos del siglo XX.",
+    "confidence": "high"
+  },
+  {
+    "id": "539929",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un profesor descubre en una película a un actor idéntico a él. La búsqueda de su doble desencadena una inquietante reflexión sobre la identidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "762767",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Saramago imagina la infancia y la vida de Jesús en una narración que mezcla historia, mito y ficción. La novela ofrece una interpretación literaria de personajes y episodios evangélicos.",
+    "confidence": "high"
+  },
+  {
+    "id": "876228",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "fantasia",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "En un país sin nombre, la muerte deja de llevarse a sus habitantes. La situación provoca una serie de consecuencias que la novela examina con humor y reflexión filosófica.",
+    "confidence": "high"
+  },
+  {
+    "id": "788076",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Ensayo sobre la ceguera",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Ensayo sobre la ceguera"
+      ],
+      "note": "La novela retoma personajes y escenarios de la obra anterior."
+    },
+    "synopsis": "En unas elecciones, la mayoría de los ciudadanos de una capital vota en blanco. La reacción del Gobierno desencadena una crisis política.",
+    "confidence": "high"
+  },
+  {
+    "id": "958995",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "La península ibérica se desprende del continente europeo y comienza a desplazarse por el océano. Un grupo de personas recorre el territorio mientras el mundo observa lo sucedido.",
+    "confidence": "high"
+  },
+  {
+    "id": "762723",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Ricardo Reis, uno de los heterónimos de Fernando Pessoa, regresa a Lisboa después de su exilio brasileño. Allí redescubre la ciudad bajo la dictadura de Salazar.",
+    "confidence": "high"
+  },
+  {
+    "id": "271308",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Sarmiento retrata al caudillo argentino Facundo Quiroga y reflexiona sobre la historia y la política de su país. Su obra contrapone sus ideas de civilización y barbarie.",
+    "confidence": "high"
+  },
+  {
+    "id": "950293",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Saul y su padre viajan a Buenos Aires en una historia bilingüe con suspense. La narración introduce progresivamente el español a lectores jóvenes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "977327",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una historia bilingüe introduce progresivamente el español a lectores jóvenes. La trama comienza con un regalo de la abuela para el decimotercer cumpleaños de su nieto.",
+    "confidence": "medium"
+  },
+  {
+    "id": "717309",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "531775",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "539918",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "783149",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "300566",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de motivos decorativos japoneses reúne flores, animales, personajes, elementos naturales y figuras geométricas. Las imágenes proceden de diseños para tejidos, esmaltes y bordados.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762149",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "865490",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de tiras reúne a Carlitos, Snoopy y sus compañeros. Sus encuentros cotidianos combinan humor y observación de la vida.",
+    "confidence": "high"
+  },
+  {
+    "id": "766724",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254525",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Story Lake",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La historia de mi vida"
+      ],
+      "note": "Cada libro se centra en una pareja distinta del mismo pueblo."
+    },
+    "synopsis": "La agente literaria Zoey Moody ha dejado Manhattan y se encuentra en un pequeño pueblo de Pensilvania. Allí convive con su mejor amiga, que además es la única clienta que le queda.",
+    "confidence": "medium"
+  },
+  {
+    "id": "275965",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica"
+    ],
+    "saga": {
+      "name": "La guerra silenciosa",
+      "pos": 2,
+      "total": 5,
+      "before": [
+        "Redoble por Rancas"
+      ],
+      "note": null
+    },
+    "synopsis": "Garabombo regresa a su comunidad andina, donde los campesinos reclaman sus tierras. La novela mezcla protesta social y elementos fantásticos.",
+    "confidence": "high"
+  },
+  {
+    "id": "238672",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica"
+    ],
+    "saga": {
+      "name": "La guerra silenciosa",
+      "pos": 5,
+      "total": 5,
+      "before": [
+        "Redoble por Rancas",
+        "Historia de Garabombo, el invisible",
+        "El jinete insomne",
+        "Cantar de Agapito Robles"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "872858",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los secretos del inmortal Nicolas Flamel",
+      "pos": 1,
+      "total": 6,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Los gemelos Sophie y Josh Newman trabajan durante el verano para ahorrar dinero. Un encuentro con el alquimista Nicolas Flamel los introduce en un conflicto mágico.",
+    "confidence": "high"
+  },
+  {
+    "id": "868089",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los secretos del inmortal Nicolas Flamel",
+      "pos": 6,
+      "total": 6,
+      "before": [
+        "El alquimista",
+        "El mago",
+        "La hechicera",
+        "El nigromante",
+        "El brujo"
+      ],
+      "note": null
+    },
+    "synopsis": "Pernelle ha conseguido prolongar veinticuatro horas la vida de Nicolas Flamel mediante un terrible sacrificio. Ambos se preparan para aprovechar el tiempo que les queda.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1257191",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este libro bilingüe acompaña al bebé en el momento de dormir. Sus versos y repeticiones invitan a compartir una rutina tranquila con quien lo cuida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "267383",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este pequeño libro reúne láminas de mariposas y otros insectos. Las leyendas no identifican todas las especies representadas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "267386",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este pequeño libro reúne láminas de moluscos y corales. Las leyendas no identifican la mayoría de las especies representadas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "589205",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Oliver y Jenny se conocen cuando estudian en universidades vecinas y se enamoran. Su relación debe afrontar diferencias sociales y dificultades imprevistas.",
+    "confidence": "high"
+  },
+  {
+    "id": "276548",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "239311",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Durante la Guerra Civil española, un jardinero y una aristócrata coinciden en un palacio madrileño. La tensión entre ambos refleja las divisiones sociales de la época.",
+    "confidence": "high"
+  },
+  {
+    "id": "802807",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "935174",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "560681",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Antonio José Bolívar vive en un pueblo de la Amazonía y encuentra refugio en las novelas de amor. Cuando aparece un animal peligroso, los habitantes recurren a su conocimiento de la selva.",
+    "confidence": "high"
+  },
+  {
+    "id": "551094",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "589200",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "784063",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "531815",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Dos amigas chilenas comparten recuerdos y confidencias sobre sus vidas. Un viaje a Guatemala sitúa su amistad ante circunstancias difíciles.",
+    "confidence": "high"
+  },
+  {
+    "id": "1200927",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Veinte relatos recorren lugares que van de los Balcanes a Santiago de Chile y La Mancha. Sus personajes femeninos comparten experiencias de amistad, amor, risa y deseo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "551368",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una detective privada investiga la desaparición de una escritora en el sur de Chile. La búsqueda la lleva a conocer la vida de la autora y las relaciones que la rodeaban.",
+    "confidence": "high"
+  },
+  {
+    "id": "552392",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "708400",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Pedro Serrano reúne poemas de inspiración frecuentemente atormentada. En ellos, el autor se pone a menudo en escena.",
+    "confidence": "medium"
+  },
+  {
+    "id": "847123",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1215191",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Pizza y Taco son dos mejores amigos que buscan un deporte en el que ambos destaquen. Tras considerar varias opciones, prueban con la lucha libre.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762877",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "clasicos",
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "Victor Frankenstein consigue dar vida a una criatura mediante sus experimentos. La relación entre creador y criatura plantea preguntas sobre la responsabilidad y el rechazo.",
+    "confidence": "high"
+  },
+  {
+    "id": "704961",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Esta breve novela toma como escenario la estación transatlántica de Saint-Nazaire. El edificio real fue destruido durante la Segunda Guerra Mundial.",
+    "confidence": "medium"
+  },
+  {
+    "id": "960629",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257195",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este libro bilingüe acompaña a un bebé durante el juego. Sus frases repetitivas invitan a bailar, construir, chapotear y reír en compañía.",
+    "confidence": "medium"
+  },
+  {
+    "id": "267050",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762283",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un joven cartero entabla una relación de admiración con Pablo Neruda. La poesía y la historia de Chile se entrelazan en esta ficción.",
+    "confidence": "high"
+  },
+  {
+    "id": "533989",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En un pueblo del sur de Europa, la llegada de un joven médico trastoca la vida de una familia. Sus vínculos personales se desarrollan en un contexto de conflictos políticos.",
+    "confidence": "high"
+  },
+  {
+    "id": "539917",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un joven cartero entabla una relación de admiración con Pablo Neruda. La poesía y la historia de Chile se entrelazan en esta ficción.",
+    "confidence": "high"
+  },
+  {
+    "id": "762760",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238835",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En una ciudad nicaragüense, distintas voces relatan la lucha contra la dictadura de Somoza. La novela presenta el levantamiento desde la experiencia de sus habitantes.",
+    "confidence": "high"
+  },
+  {
+    "id": "983020",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una narradora expresa con intensidad lírica su pasión por un poeta británico. La obra transforma una experiencia amorosa en un lamento de tono poético.",
+    "confidence": "high"
+  },
+  {
+    "id": "543962",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283448",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283415",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "688677",
+    "category": "idiomas",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "560657",
+    "category": "idiomas",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "561433",
+    "category": "idiomas",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "589074",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Solzhenitsyn documenta el sistema soviético de campos de trabajo y represión política. El libro combina testimonios, investigación y experiencia personal.",
+    "confidence": "high"
+  },
+  {
+    "id": "762698",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un joven afectado por la muerte de una amiga sufre pesadillas que parecen anunciar hechos reales. Con la ayuda de un psiquiatra, emprende una investigación próxima a lo fantástico.",
+    "confidence": "high"
+  },
+  {
+    "id": "968671",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una colección de fotografías muestra ciudades, puertos y paisajes del mundo a comienzos del siglo XX. Las imágenes ofrecen una mirada a distintos lugares alrededor de 1900.",
+    "confidence": "medium"
+  },
+  {
+    "id": "570027",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "571343",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "573984",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "573986",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "575929",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "788075",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Jeremy y Lexie se preparan para comenzar una vida juntos. Mientras esperan a su hija, las dudas y los secretos ponen a prueba su relación.",
+    "confidence": "high"
+  },
+  {
+    "id": "841300",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Katie llega a un pequeño pueblo de Carolina del Norte decidida a comenzar de nuevo. Allí entabla relaciones mientras intenta mantener oculto su pasado.",
+    "confidence": "high"
+  },
+  {
+    "id": "845158",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Un hombre acostumbrado a trabajar y viajar conoce a Gabby, su nueva vecina. Después de once años de matrimonio feliz, la pareja debe afrontar una situación inesperada.",
+    "confidence": "medium"
+  },
+  {
+    "id": "874017",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Landon conoce mejor a Jamie, una compañera de instituto muy distinta a él. Su relación transforma la manera en que ambos afrontan la vida.",
+    "confidence": "high"
+  },
+  {
+    "id": "891907",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Las historias de un anciano que recuerda su matrimonio y de una joven pareja se entrelazan. El amor y las decisiones de distintas generaciones articulan la novela.",
+    "confidence": "high"
+  },
+  {
+    "id": "925288",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Las historias de un anciano que recuerda su matrimonio y de una joven pareja se entrelazan. El amor y las decisiones de distintas generaciones articulan la novela.",
+    "confidence": "high"
+  },
+  {
+    "id": "904911",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un sheriff busca al conductor que atropelló y mató a su esposa. Su investigación se mezcla con la posibilidad de rehacer su vida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "916850",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Un soldado encuentra una fotografía que considera su amuleto durante la guerra. Al regresar, decide buscar a la mujer que aparece en ella.",
+    "confidence": "high"
+  }
+]

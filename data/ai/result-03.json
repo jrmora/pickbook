@@ -1,0 +1,1605 @@
+[
+  {
+    "id": "1170086",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "770581",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "822368",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Harry Bosch",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "El eco negro",
+        "El hielo negro",
+        "La rubia de hormigón",
+        "El último coyote"
+      ],
+      "note": "Cada caso es independiente, pero la vida de Bosch evoluciona entre libros."
+    },
+    "synopsis": "El detective Harry Bosch investiga un crimen cuya resolución resulta difícil porque todo apunta a un posible origen policial. El caso lo enfrenta a un entorno especialmente delicado.",
+    "confidence": "high"
+  },
+  {
+    "id": "822366",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Mickey Haller",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El inocente"
+      ],
+      "note": "Los casos son independientes, pero los personajes evolucionan."
+    },
+    "synopsis": "El abogado Mickey Haller hereda la práctica y los casos de un colega asesinado. Entre ellos hay un juicio por homicidio que lo devuelve a los tribunales.",
+    "confidence": "high"
+  },
+  {
+    "id": "822367",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Harry Bosch",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada caso es independiente, pero la vida de Bosch evoluciona entre libros."
+    },
+    "synopsis": "Un inspector de Los Ángeles encuentra indicios que lo conducen hasta antiguos compañeros de Vietnam. La investigación lo obliga a seguir el rastro de un crimen.",
+    "confidence": "high"
+  },
+  {
+    "id": "865485",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Mickey Haller",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Los casos son independientes, pero los personajes evolucionan."
+    },
+    "synopsis": "Un abogado de pocos recursos consigue lo que parece un caso muy lucrativo. Pronto descubre que el encargo puede convertirse en un regalo envenenado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1212271",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Harry Bosch",
+      "pos": 14,
+      "total": null,
+      "before": [
+        "El eco negro",
+        "El hielo negro",
+        "La rubia de hormigón",
+        "El último coyote",
+        "Pasaje al paraíso",
+        "El vuelo del ángel",
+        "Más oscuro que la noche",
+        "Ciudad de huesos",
+        "Luz perdida",
+        "Cauces de maldad",
+        "Último recurso",
+        "Echo Park",
+        "El observatorio"
+      ],
+      "note": "Cada caso es independiente, pero la vida de Bosch evoluciona entre libros."
+    },
+    "synopsis": "Harry Bosch investiga el asesinato a tiros del propietario chino de Fortune Liquors, en el sur de Los Ángeles. Las primeras pistas apuntan a un atraco.",
+    "confidence": "high"
+  },
+  {
+    "id": "788073",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Harry Bosch",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "El eco negro",
+        "El hielo negro",
+        "La rubia de hormigón"
+      ],
+      "note": "Cada caso es independiente, pero la vida de Bosch evoluciona entre libros."
+    },
+    "synopsis": "Suspendido de su trabajo, Harry Bosch decide investigar el asesinato sin resolver de su madre. La búsqueda lo lleva a revisar su propio pasado.",
+    "confidence": "high"
+  },
+  {
+    "id": "788078",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Mickey Haller",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Los casos son independientes, pero los personajes evolucionan."
+    },
+    "synopsis": "Un abogado de pocos recursos consigue lo que parece un caso muy lucrativo. Pronto descubre que el encargo puede convertirse en un regalo envenenado.",
+    "confidence": "high"
+  },
+  {
+    "id": "860264",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Un hombre queda condenado por el capitán Lingard a permanecer en la selva ecuatorial, lejos del mar. Allí debe luchar por sobrevivir.",
+    "confidence": "high"
+  },
+  {
+    "id": "238686",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "539939",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023420",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "975372",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "aventura"
+    ],
+    "saga": {
+      "name": "The Expanse",
+      "pos": 1,
+      "total": 9,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "La humanidad ha colonizado el sistema solar y Jim Holden trabaja en una nave que transporta hielo entre estaciones de el cinturón de asteroides. Un encuentro con la nave Scopuli altera su viaje.",
+    "confidence": "high"
+  },
+  {
+    "id": "554246",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Kay Scarpetta",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Los casos cambian, pero la vida de Scarpetta y sus allegados continúa."
+    },
+    "synopsis": "Una médica forense investiga una serie de asesinatos en una ciudad estadounidense. Su primer caso la lleva tras la pista de un asesino en serie.",
+    "confidence": "high"
+  },
+  {
+    "id": "788093",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Kay Scarpetta",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Post mortem"
+      ],
+      "note": "Los casos cambian, pero la vida de Scarpetta y sus allegados continúa."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "822387",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Kay Scarpetta",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "Post mortem",
+        "El cuerpo del delito",
+        "La jota de corazones",
+        "Cruel y extraño"
+      ],
+      "note": "Los casos cambian, pero la vida de Scarpetta y sus allegados continúa."
+    },
+    "synopsis": "La forense Kay Scarpetta afronta una nueva investigación criminal. Al mismo tiempo, otro asunto relacionado con su sobrina de dieciocho años cobra cada vez más importancia.",
+    "confidence": "high"
+  },
+  {
+    "id": "868073",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Kay Scarpetta",
+      "pos": 17,
+      "total": null,
+      "before": [
+        "Post mortem",
+        "El cuerpo del delito",
+        "La jota de corazones",
+        "Cruel y extraño",
+        "La granja de cuerpos",
+        "Una muerte sin nombre",
+        "Causa de muerte",
+        "Un ambiente extraño",
+        "Punto de partida",
+        "Identidad desconocida",
+        "El último reducto",
+        "La mosca de la muerte",
+        "La huella",
+        "Predator",
+        "El libro de los muertos",
+        "Scarpetta"
+      ],
+      "note": "Los casos cambian, pero la vida de Scarpetta y sus allegados continúa."
+    },
+    "synopsis": "La forense Kay Scarpetta se enfrenta a una nueva investigación en Nueva York. En el caso interviene una periodista sin escrúpulos.",
+    "confidence": "high"
+  },
+  {
+    "id": "975371",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Kay Scarpetta",
+      "pos": 22,
+      "total": null,
+      "before": [
+        "Post mortem",
+        "El cuerpo del delito",
+        "La jota de corazones",
+        "Cruel y extraño",
+        "La granja de cuerpos",
+        "Una muerte sin nombre",
+        "Causa de muerte",
+        "Un ambiente extraño",
+        "Punto de partida",
+        "Identidad desconocida",
+        "El último reducto",
+        "La mosca de la muerte",
+        "La huella",
+        "Predator",
+        "El libro de los muertos",
+        "Scarpetta",
+        "El factor Scarpetta",
+        "Port Mortuary",
+        "Niebla roja",
+        "La cama de huesos",
+        "Polvo"
+      ],
+      "note": "Los casos cambian, pero la vida de Scarpetta y sus allegados continúa."
+    },
+    "synopsis": "Kay Scarpetta se prepara para celebrar su cumpleaños con Benton cuando descubre siete monedas alineadas junto a su casa. Poco después recibe una llamada del detective Pete Marino.",
+    "confidence": "high"
+  },
+  {
+    "id": "978540",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Kay Scarpetta",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Post mortem"
+      ],
+      "note": "Los casos cambian, pero la vida de Scarpetta y sus allegados continúa."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "708038",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Kay Scarpetta",
+      "pos": 14,
+      "total": null,
+      "before": [
+        "Post mortem",
+        "El cuerpo del delito",
+        "La jota de corazones",
+        "Cruel y extraño",
+        "La granja de cuerpos",
+        "Una muerte sin nombre",
+        "Causa de muerte",
+        "Un ambiente extraño",
+        "Punto de partida",
+        "Identidad desconocida",
+        "El último reducto",
+        "La mosca de la muerte",
+        "La huella"
+      ],
+      "note": "Los casos cambian, pero la vida de Scarpetta y sus allegados continúa."
+    },
+    "synopsis": "La forense Kay Scarpetta afronta una nueva investigación. En esta entrega, el paso del tiempo también se hace notar en su vida.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207490",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Kay Scarpetta",
+      "pos": 25,
+      "total": null,
+      "before": [
+        "Post mortem",
+        "El cuerpo del delito",
+        "La jota de corazones",
+        "Cruel y extraño",
+        "La granja de cuerpos",
+        "Una muerte sin nombre",
+        "Causa de muerte",
+        "Un ambiente extraño",
+        "Punto de partida",
+        "Identidad desconocida",
+        "El último reducto",
+        "La mosca de la muerte",
+        "La huella",
+        "Predator",
+        "El libro de los muertos",
+        "Scarpetta",
+        "El factor Scarpetta",
+        "Port Mortuary",
+        "Niebla roja",
+        "La cama de huesos",
+        "Polvo",
+        "La marca de la sangre",
+        "Inhumano",
+        "Caos"
+      ],
+      "note": "Los casos cambian, pero la vida de Scarpetta y sus allegados continúa."
+    },
+    "synopsis": "Kay Scarpetta acaba de comenzar un nuevo trabajo en Virginia. Menos de un mes después, la llaman a una escena criminal junto a una vía de tren.",
+    "confidence": "high"
+  },
+  {
+    "id": "738463",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "478680",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "humor",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238827",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "554835",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238790",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una colección de relatos explora la vida cotidiana desde perspectivas inquietantes y fantásticas. Entre ellos figura la historia de un grupo de admiradores de una actriz.",
+    "confidence": "high"
+  },
+  {
+    "id": "547095",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238810",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762301",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238717",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762733",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Esta colección reúne relatos como «El perseguidor» y «Las babas del diablo». Sus personajes se enfrentan a experiencias que alteran la percepción de la realidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "589121",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "863674",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Estos cuentos introducen lo extraño en situaciones cotidianas. Entre sus escenarios hay una casa familiar y una finca donde acecha un tigre.",
+    "confidence": "high"
+  },
+  {
+    "id": "1215225",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Tras la muerte repentina de su marido Fred, Morris Warner se ha aislado del mundo. Ha dejado atrás actividades que antes compartía con sus amigos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "261223",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una antología reúne poemas de setenta autores mexicanos del siglo XX. La selección ofrece una muestra de sus voces y estilos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762095",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un periodista quebequés vive una historia de amor en Ruanda mientras el país se precipita hacia la guerra civil de 1994. La novela se aproxima también al genocidio.",
+    "confidence": "high"
+  },
+  {
+    "id": "762269",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Durante una reunión navideña, una familia se enfrenta a la muerte próxima del abuelo. El hombre, antes autoritario y violento, padece una forma grave de párkinson.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1061725",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "766634",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "536592",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "868080",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Joe Pike",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El vigía",
+        "La primera regla"
+      ],
+      "note": "Comparte personajes con las novelas de Elvis Cole."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "717307",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "610950",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un equipo de especialistas desciende al fondo del océano para examinar una nave desconocida. Allí encuentra una esfera cuyas propiedades desafían su comprensión.",
+    "confidence": "high"
+  },
+  {
+    "id": "772065",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "275925",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "982838",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El artista reúne dibujos realizados durante su viaje por Ciudad de México y sus alrededores. Las imágenes emplean color, tinta negra y bolígrafo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "254524",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta edición bilingüe recupera una antología de poesía mexicana publicada en 1928, en el clima posterior a la Revolución. Reúne una selección de veintidós poetas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "275961",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "237993",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "903626",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "763516",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271291",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271264",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257207",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una niña y su hermano aprenden a ordenar y clasificar la ropa en una lavandería. La historia acompaña su descubrimiento cotidiano.",
+    "confidence": "high"
+  },
+  {
+    "id": "301070",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "726000",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este poemario reúne textos de noche, ciudad y viaje. Sus versos combinan una mirada íntima con una sensibilidad cosmopolita.",
+    "confidence": "medium"
+  },
+  {
+    "id": "967875",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El juego infinito",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Michael pasa gran parte de su tiempo en VirtNet, una plataforma de realidad virtual que permite jugar a Lifeblood Deep. Una crisis comienza a sacudir ese mundo digital.",
+    "confidence": "high"
+  },
+  {
+    "id": "967889",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Maze Runner",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Thomas, de dieciséis años, despierta sin memoria entre otros chicos, en un espacio rodeado por un laberinto. Para comprender su situación tendrá que convivir con ellos y afrontar los peligros del lugar.",
+    "confidence": "high"
+  },
+  {
+    "id": "967892",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Maze Runner",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Correr o morir",
+        "Prueba de fuego",
+        "La cura mortal"
+      ],
+      "note": "Virus letal es una precuela; aquí se sigue el orden de publicación."
+    },
+    "synopsis": "Trece años antes de las aventuras de Thomas, una erupción solar ha devastado la Tierra. Los amigos de infancia Mark y Trina intentan sobrevivir en un mundo transformado.",
+    "confidence": "high"
+  },
+  {
+    "id": "967890",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Maze Runner",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Correr o morir"
+      ],
+      "note": null
+    },
+    "synopsis": "Después de la prueba del Laberinto, Thomas y sus compañeros deben atravesar el exterior para llegar a un refugio lejano. El camino los obliga a afrontar nuevos peligros.",
+    "confidence": "high"
+  },
+  {
+    "id": "967891",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Maze Runner",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Correr o morir",
+        "Prueba de fuego"
+      ],
+      "note": null
+    },
+    "synopsis": "Tras semanas de aislamiento, Thomas recibe nuevas informaciones sobre la enfermedad conocida como la Braise. Él y sus compañeros deben decidir cómo afrontar las pruebas que les esperan.",
+    "confidence": "high"
+  },
+  {
+    "id": "255683",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Tesoro Garfield",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Son recopilaciones de tiras que pueden leerse independientemente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "760610",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Tesoro Garfield",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Tesoro Garfield. 1",
+        "Tesoro Garfield. 2"
+      ],
+      "note": "Son recopilaciones de tiras que pueden leerse independientemente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "760611",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Tesoro Garfield",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Tesoro Garfield. 1"
+      ],
+      "note": "Son recopilaciones de tiras que pueden leerse independientemente."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "935899",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "951583",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "836179",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "926287",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Ángeles renegados",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Un toque de rojo"
+      ],
+      "note": "La trilogía principal incluye relatos complementarios."
+    },
+    "synopsis": "Elijah es un líder licántropo y Vashti, una vampira enviada para proponer la paz entre sus pueblos enfrentados. Su encuentro pone a prueba la hostilidad que los separa.",
+    "confidence": "high"
+  },
+  {
+    "id": "808125",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238706",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "889848",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "humor",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Los hermanos Eli y Charlie Sisters trabajan como pistoleros durante la fiebre del oro. En su camino hacia California, un encargo los enfrenta a personajes y situaciones inesperadas.",
+    "confidence": "high"
+  },
+  {
+    "id": "870370",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Kathryn Dance",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": "Los casos son independientes, pero la vida de la investigadora avanza."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "880403",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "907193",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Kathryn Dance",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "La muñeca dormida"
+      ],
+      "note": "Los casos son independientes, pero la vida de la investigadora avanza."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "207496",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "838465",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "559259",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "986261",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Jane tiene la oportunidad de mudarse a la casa de sus sueños, diseñada por el misterioso arquitecto Edward Monkford. Allí descubre que la anterior inquilina, Emma, desapareció prematuramente.",
+    "confidence": "high"
+  },
+  {
+    "id": "806994",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "478625",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "719193",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En el Valladolid del siglo XVI, Cipriano Salcedo entra en contacto con las ideas de la Reforma. Su búsqueda espiritual se desarrolla bajo la amenaza de la Inquisición.",
+    "confidence": "medium"
+  },
+  {
+    "id": "547522",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una familia de campesinos vive y trabaja en un cortijo bajo el poder de sus señores. La novela retrata las desigualdades y humillaciones de la España rural.",
+    "confidence": "high"
+  },
+  {
+    "id": "238813",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "735712",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "985720",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "691990",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El poemario despliega una escritura nerviosa y dinámica que conserva una vocación reflexiva. Sus versos exploran las tensiones de su tiempo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "810520",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "286761",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "650334",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta edición bilingüe presenta el tercer poemario del autor. Sus versos breves, vivos y fragmentarios exploran el amor.",
+    "confidence": "medium"
+  },
+  {
+    "id": "975722",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "972266",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Julie, de dieciocho años, ha perdido la fe en el amor tras observar los fracasos sentimentales de quienes la rodean. Su propia experiencia también alimenta su desconfianza.",
+    "confidence": "high"
+  },
+  {
+    "id": "975723",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "McLean sigue marcada por el divorcio de sus padres y mantiene una relación conflictiva con su madre. La adolescente intenta encontrar su lugar después de la ruptura familiar.",
+    "confidence": "high"
+  },
+  {
+    "id": "967896",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Durante el verano anterior a la universidad, Emeline reconsidera su futuro en Colby, la localidad costera donde creció. Allí vive rodeada del cariño de su familia.",
+    "confidence": "high"
+  },
+  {
+    "id": "967880",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Desde la muerte de su padre, Macy, de diecisiete años, procura mantener su vida bajo estricto control. Para ocultar su dolor ha abandonado incluso actividades que solía disfrutar.",
+    "confidence": "high"
+  },
+  {
+    "id": "978528",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Summer Hill",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Las novelas comparten escenario y personajes."
+    },
+    "synopsis": "Una cocinera llega a la pequeña localidad de Summer Hill, donde conoce a un famoso actor. Sus primeros encuentros están marcados por malentendidos y atracción.",
+    "confidence": "high"
+  },
+  {
+    "id": "978518",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Raymie Nightingale",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Las novelas comparten personajes y pueden leerse de forma independiente."
+    },
+    "synopsis": "En 1975, la joven Raymie Clarke decide participar en un concurso de majorettes. Cree que ganar el título la ayudará a recuperar a su padre.",
+    "confidence": "high"
+  },
+  {
+    "id": "986385",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": {
+      "name": "Marcus Goldman",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La verdad sobre el caso Harry Quebert"
+      ],
+      "note": "Las novelas comparten protagonista, aunque cuentan historias independientes."
+    },
+    "synopsis": "El escritor Marcus Goldman recuerda a sus primos y las diferencias entre dos ramas de su familia. La historia reconstruye los lazos y secretos de los Goldman de Baltimore.",
+    "confidence": "high"
+  },
+  {
+    "id": "1215193",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "La visita al zoológico de la clase de Joséphine acaba en un desastre. Sus padres intentan descubrir qué ocurrió realmente.",
+    "confidence": "high"
+  },
+  {
+    "id": "532051",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "532052",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271088",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257190",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Stella Díaz",
+      "pos": 2,
+      "total": 5,
+      "before": [
+        "Stella Díaz tiene algo que decir"
+      ],
+      "note": "Las novelas comparten protagonista y pueden leerse independientemente."
+    },
+    "synopsis": "Stella, apasionada por la vida marina, viaja a México y ve el océano por primera vez. Allí descubre que la contaminación amenaza el mar y a sus habitantes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257208",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un camión de bomberos, un tractor, un coche de carreras y una ambulancia terminan su jornada y se preparan para dormir. El relato utiliza un ritmo repetitivo para acompañar la hora de acostarse.",
+    "confidence": "high"
+  },
+  {
+    "id": "780335",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "989856",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En la Irlanda del siglo XIX, una enfermera inglesa es enviada a observar a una niña que afirma no necesitar comida. La presencia de la niña atrae la atención de visitantes y creyentes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "271311",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762159",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Humberto Peñaloza, antiguo secretario del senador Jerónimo de Azcoitia, se refugia bajo una identidad falsa en una casa de reclusas. Allí convive con curanderas, alcahuetas y otras mujeres.",
+    "confidence": "high"
+  },
+  {
+    "id": "537661",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271089",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "559859",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238689",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238726",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En un pueblo chileno, la Manuela y su hija administran un burdel amenazado por el poder de un terrateniente. Las tensiones de la comunidad se concentran en torno a ese lugar.",
+    "confidence": "high"
+  },
+  {
+    "id": "815578",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este poemario aborda el amor y la desaparición. Sus versos buscan un punto de apoyo en lo que permanece después de la pérdida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1215163",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1257171",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un hombre ingenuo se enfrenta a un mundo marcado por los intereses económicos y la manipulación. La novela explora su encuentro con esa sociedad.",
+    "confidence": "high"
+  },
+  {
+    "id": "551005",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "763507",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "La novela explora la conciencia individual, su transgresión y la responsabilidad moral. En ella aparecen temas fundamentales de la obra de Dostoievski.",
+    "confidence": "high"
+  },
+  {
+    "id": "992888",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": "Sherlock Holmes y el doctor Watson investigan la misteriosa muerte de un miembro de la familia Baskerville. El volumen incluye también otras aventuras del detective.",
+    "confidence": "high"
+  },
+  {
+    "id": "887830",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos",
+      "relatos"
+    ],
+    "saga": {
+      "name": "Sherlock Holmes",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "El volumen reúne varias obras, empezando por Estudio en escarlata."
+    },
+    "synopsis": "Este volumen reúne varias aventuras de Sherlock Holmes y el doctor Watson. Incluye «Estudio en escarlata», «El signo de los cuatro», «Las aventuras de Sherlock Holmes» y «El perro de los Baskerville».",
+    "confidence": "high"
+  },
+  {
+    "id": "238719",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "915776",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Abandonada por su marido, Blanca acepta un puesto de archivista en una universidad de California. Allí conoce a Carter, un joven profesor que se opone a la construcción de un centro comercial.",
+    "confidence": "high"
+  },
+  {
+    "id": "989534",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "975369",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Tracy Crosswhite",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada investigación es independiente, pero los personajes evolucionan."
+    },
+    "synopsis": "Durante veinte años, Tracy Crosswhite ha dudado del veredicto dictado tras la desaparición de su hermana Sarah. Convertida en investigadora, sigue buscando respuestas.",
+    "confidence": "high"
+  },
+  {
+    "id": "978538",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una historia de amor del siglo XIX ocupa el centro de esta novela de tono melodramático. La obra inspiró adaptaciones teatrales y operísticas.",
+    "confidence": "high"
+  },
+  {
+    "id": "763470",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "La cortesana Marguerite Gautier y el joven Armand Duval viven una apasionada historia de amor. Su relación choca con los prejuicios de la sociedad parisina.",
+    "confidence": "high"
+  },
+  {
+    "id": "763505",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "aventura",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Una injusticia judicial desencadena una larga historia de venganza. La novela sigue el destino del hombre que busca reparar el daño recibido.",
+    "confidence": "high"
+  },
+  {
+    "id": "547521",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "852426",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "788065",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Wayne Dyer propone identificar patrones de pensamiento que favorecen la culpa, el miedo y la infelicidad. El libro ofrece pautas de autoayuda para afrontar esos hábitos.",
+    "confidence": "high"
+  }
+]

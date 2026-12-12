@@ -1,0 +1,1547 @@
+[
+  {
+    "id": "1206453",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una presentación de la vida del pintor francés Raoul Dufy. El libro recorre también su obra.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023543",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un hombre atrapado en la rutina empieza a cuestionarse la vida que lleva. Una novela sobre las pequeñas decisiones y la posibilidad de cambiar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023459",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un adolescente relata cómo vive el acoso escolar. A veces desea ser invisible, pero en los momentos difíciles desearía dejar de serlo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103103",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144588",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una novela sobre una pareja y el deterioro de su relación. Sus páginas invitan a enfrentarse a los fantasmas que pueden esconderse en la vida cotidiana.",
+    "confidence": "high"
+  },
+  {
+    "id": "1197587",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057348",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Zachary Ezra Rawlins encuentra un misterioso libro sin título ni autor en la biblioteca de su universidad. Al hojearlo descubre con sorpresa un episodio de su propia vida.",
+    "confidence": "high"
+  },
+  {
+    "id": "1013136",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Cecilia Fitzpatrick encuentra una carta que su marido le pide abrir solo después de su muerte. Cuando decide leerla, descubre un secreto capaz de poner en peligro a su familia y a otras personas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1038742",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Sam y Clementine llevan una vida aparentemente ideal mientras ella se prepara para una audición decisiva. Una invitación a una barbacoa reúne a la pareja con su amiga Erika y otras personas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074618",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Nueve desconocidos acuden a Tranquillum House, un centro aislado que promete una transformación completa en diez días. Cada uno tiene sus motivos para ponerse en manos de un método revolucionario.",
+    "confidence": "high"
+  },
+  {
+    "id": "1187014",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166340",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Juliette Bérubé tiene trece años y viaja gracias al trabajo periodístico de su madre. Esta adaptación en cómic la acompaña en una aventura por Nueva York.",
+    "confidence": "high"
+  },
+  {
+    "id": "1007380",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1026858",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En 1862, el pintor Edward Radcliffe pasa el verano en Birchwood Manor con un grupo de jóvenes artistas. Al terminar la estancia, una mujer ha muerto y otra ha desaparecido.",
+    "confidence": "high"
+  },
+  {
+    "id": "1090003",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una carta extraviada durante casi medio siglo reaparece inesperadamente. Su hallazgo hace que una mujer recuerde un episodio decisivo de su vida durante la Segunda Guerra Mundial.",
+    "confidence": "high"
+  },
+  {
+    "id": "1144655",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En la Australia de 1959, un hombre hace un terrible descubrimiento en vísperas de Navidad. Décadas después, una periodista investiga un antiguo crimen y se pregunta por sus propias raíces.",
+    "confidence": "high"
+  },
+  {
+    "id": "1197589",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140488",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034652",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": {
+      "name": "Yo antes de ti",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Yo antes de ti",
+        "Después de ti"
+      ],
+      "note": null
+    },
+    "synopsis": "Lou deja a Sam en Inglaterra y viaja a Nueva York para trabajar con una familia adinerada. Allí descubre una nueva vida y conoce a Joshua, mientras intenta preservar su relación a distancia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1054196",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Cinco mujeres de Kentucky se ofrecen como voluntarias para repartir libros a caballo. Inspirada en hechos reales, la novela sigue su amistad y su labor en una biblioteca itinerante.",
+    "confidence": "high"
+  },
+  {
+    "id": "1095526",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Tras un accidente de coche, Jennifer ha perdido la memoria y vive con su marido en la Riviera. El hallazgo de unas cartas de amor la impulsa a preguntarse por su pasado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103082",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "La tumba sellada",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Harrowhark, heredera y nigromante de la Novena Casa, recibe una invitación a una prueba convocada por el emperador. Para afrontar el desafío necesita la ayuda de Gideon, una espadachina que anhela escapar de su hogar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103175",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "La tumba sellada",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "Gideon la novena"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1203533",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una colección de relatos que observa momentos decisivos de la vida cotidiana. Sus historias exploran la memoria, las relaciones y los cambios inesperados.",
+    "confidence": "high"
+  },
+  {
+    "id": "1013131",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Nadia Murad cuenta su vida en la comunidad yazidí de Kocho y el ataque del Estado Islámico en 2014. Su testimonio relata el cautiverio que sufrió y su lucha posterior.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170093",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187037",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140521",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1013071",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Magdalena, una detective venezolana que vive en Madrid, recibe el encargo de encontrar a la hija desaparecida de un político. La búsqueda la lleva a Caracas, donde deberá enfrentarse a una realidad marcada por la corrupción.",
+    "confidence": "high"
+  },
+  {
+    "id": "1061689",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110683",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Perfectos mentirosos",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Jude acaba de ingresar en una universidad de élite donde abundan las fiestas, los rumores y los secretos. Allí llaman su atención los enigmáticos hermanos Cash.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110647",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Perfectos mentirosos",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Perfectos mentirosos. Libro 1, Mentiras y secretos"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1207548",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En un pueblo de la Rumanía de Ceaușescu, un molinero y su esposa sueñan con emigrar. Las autoridades y quienes los rodean aprovechan las dificultades de la pareja.",
+    "confidence": "high"
+  },
+  {
+    "id": "783055",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Humbert Humbert narra su obsesión por Dolores Haze, una niña a la que llama Lolita. La novela presenta los hechos a través de la voz interesada y poco fiable del protagonista.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184444",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Nanami Kosaki, una niña asmática de trece años, pasa largas horas leyendo en la biblioteca de su pueblo. Un día advierte que algunos libros están desapareciendo de las estanterías.",
+    "confidence": "high"
+  },
+  {
+    "id": "1034692",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034691",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140548",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095520",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177314",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170006",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207539",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En un futuro cercano, las democracias de Europa occidental se han convertido en tecnocracias gobernadas por inteligencias artificiales. Al este, un déspota envejecido se prepara para una nueva transferencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194665",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "242142",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta selección reúne cincuenta poemas de Émile Nelligan en cinco secciones temáticas. La poesía, la infancia, la música, el tiempo, la vida y la muerte recorren la antología.",
+    "confidence": "high"
+  },
+  {
+    "id": "1054201",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1113486",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un extenso poema medita sobre Machu Picchu y su grandeza. La ciudad andina inspira una reflexión lírica sobre la condición humana.",
+    "confidence": "high"
+  },
+  {
+    "id": "1113487",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de veintiún poemas de Pablo Neruda. Sus versos se detienen en el amor, los viajes, Chile, la incertidumbre política y la naturaleza.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181770",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023456",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Harry Hole",
+      "pos": 9,
+      "total": null,
+      "before": [
+        "El murciélago",
+        "Cucarachas",
+        "Petirrojo",
+        "Némesis",
+        "La estrella del diablo",
+        "El redentor",
+        "El muñeco de nieve",
+        "El leopardo"
+      ],
+      "note": "Cada caso es independiente, aunque la vida de Harry evoluciona."
+    },
+    "synopsis": "Harry Hole regresa a Noruega después de tres años en Asia al saber que Oleg, el hijo de Rakel, ha sido detenido por asesinato. Convencido de su inocencia, decide investigar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023463",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Harry Hole",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El murciélago",
+        "Cucarachas"
+      ],
+      "note": "Cada caso es independiente, aunque la vida de Harry evoluciona."
+    },
+    "synopsis": "El inspector Harry Hole investiga un caso en Noruega cuyas raíces se remontan a la Segunda Guerra Mundial. Su pesquisa conecta el presente con acontecimientos de 1941.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023507",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Harry Hole",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada caso es independiente, aunque la vida de Harry evoluciona."
+    },
+    "synopsis": "El inspector noruego Harry Hole viaja a Australia para colaborar en una investigación de asesinato. Allí se adentra en un entorno desconocido en busca de respuestas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190892",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "El reino",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Roy dirige una gasolinera en una pequeña localidad cuando su hermano Carl regresa de Estados Unidos. Los dos emprenden el proyecto de construir un hotel en los terrenos familiares.",
+    "confidence": "high"
+  },
+  {
+    "id": "1136367",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166386",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Tras perder a sus padres, Richard, de catorce años, se muda con sus tíos a la pequeña localidad de Ballantyne. Allí le cuesta adaptarse y encuentra en Tom a un posible amigo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190900",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "El reino",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El reino"
+      ],
+      "note": null
+    },
+    "synopsis": "Los hermanos Opgard quieren ampliar su hotel y desarrollar un parque de atracciones. Para hacerlo, deben lidiar con un proyecto de túnel que desviaría la carretera nacional.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207485",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Harry Hole",
+      "pos": 14,
+      "total": null,
+      "before": [
+        "El murciélago",
+        "Cucarachas",
+        "Petirrojo",
+        "Némesis",
+        "La estrella del diablo",
+        "El redentor",
+        "El muñeco de nieve",
+        "El leopardo",
+        "Fantasma",
+        "Policía",
+        "La sed",
+        "Cuchillo",
+        "Eclipse"
+      ],
+      "note": "Cada caso es independiente, aunque la vida de Harry evoluciona."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1000416",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Harry Hole",
+      "pos": 6,
+      "total": null,
+      "before": [
+        "El murciélago",
+        "Cucarachas",
+        "Petirrojo",
+        "Némesis",
+        "La estrella del diablo"
+      ],
+      "note": "Cada caso es independiente, aunque la vida de Harry evoluciona."
+    },
+    "synopsis": "En vísperas de Navidad, el inspector Harry Hole investiga un caso relacionado con el Ejército de Salvación. La pesquisa lo conduce a profundos conflictos dentro de la organización.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050160",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Chaos Walking",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "El cuchillo en la mano"
+      ],
+      "note": null
+    },
+    "synopsis": "Todd y Viola llegan a Haven, donde el alcalde Prentiss se les ha adelantado. Separados, ella es enviada a una casa de cuidados y él queda prisionero.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050367",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Chaos Walking",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "El cuchillo en la mano",
+        "La pregunta y la respuesta"
+      ],
+      "note": null
+    },
+    "synopsis": "Todd y Viola se ven arrastrados a la guerra entre los grupos que habitan el Nuevo Mundo. Es el último volumen de la trilogía «Chaos Walking».",
+    "confidence": "high"
+  },
+  {
+    "id": "1174050",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1013549",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "aventura",
+      "historica"
+    ],
+    "saga": {
+      "name": "El ocho",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Una búsqueda del legendario ajedrez de Carlomagno conecta el mundo de la informática con la Francia revolucionaria. El tablero encierra un secreto de enorme importancia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194698",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1069061",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Chicas de papel y de fuego",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1064636",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Chicas de papel y de fuego",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Chicas de papel y de fuego"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1083958",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170055",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Durante veinte años, Emma y Dexter se encuentran con sus vidas en distintos momentos cada 15 de julio. La novela sigue su amistad y su relación a través de los cambios de una generación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1177296",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044363",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta biografía recorre la trayectoria de Paul McCartney desde las heridas de su infancia. También aborda su vida más allá de los Beatles y las dificultades personales que atravesó.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084268",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Tras la muerte repentina de su esposa, Tom Kennedy se muda con su hijo Jake a Featherbank para empezar de nuevo. La pequeña localidad esconde un pasado inquietante.",
+    "confidence": "high"
+  },
+  {
+    "id": "1191203",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Dos hermanas crecen junto a unos padres absorbidos por su propio amor. Entre la cercanía mutua y la distancia de sus progenitores, desarrollan un vínculo intenso.",
+    "confidence": "high"
+  },
+  {
+    "id": "1200942",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los chicos Walter",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Después de perder a su familia en un accidente, Jackie, de dieciséis años, deja Nueva York. Su nueva vida comienza en Colorado, en el rancho de la familia Walter.",
+    "confidence": "high"
+  },
+  {
+    "id": "1200941",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los chicos Walter",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Mi vida con los chicos Walter"
+      ],
+      "note": null
+    },
+    "synopsis": "Jackie vuelve al rancho de los Walter tras pasar el verano en Nueva York. Aunque no ha tenido noticias de Cole, no ha dejado de pensar en él ni en su despedida.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084125",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Escolomancia",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "El Higgins estudia en Scholomance, una escuela de magia sin profesores donde sobrevivir es un desafío. Aunque no tiene aliados, posee un poder extraordinario y peligroso.",
+    "confidence": "high"
+  },
+  {
+    "id": "1116055",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Escolomancia",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Una educación mortal"
+      ],
+      "note": null
+    },
+    "synopsis": "El y sus amigos afrontan su último año en Scholomance. En una escuela marcada por la violencia, graduarse exige ante todo sobrevivir.",
+    "confidence": "high"
+  },
+  {
+    "id": "1163013",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1184449",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una joven se enfrenta a su madre y a las restricciones de la vida familiar alrededor de un baile. La novela breve explora los conflictos y las ansias de revancha de la adolescencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1198783",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un joven de origen humilde se siente traicionado por una heredera. A partir de esa experiencia decide buscar venganza.",
+    "confidence": "high"
+  },
+  {
+    "id": "1111854",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Maeve Chambers tiene dieciséis años y se siente eclipsada por los buenos resultados escolares de sus hermanos. Mientras intenta encontrar su lugar, descubre un vínculo inesperado con el tarot.",
+    "confidence": "high"
+  },
+  {
+    "id": "1123159",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Entre la India y Escocia, desde los años treinta hasta el presente, se reconstruye la historia de Esme Lennox. Su vida quedó marcada por el encierro, el rechazo social y el olvido de su familia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1090008",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Tras sufrir agotamiento, Leena pasa dos meses en la casa de campo de su abuela Eileen. Mientras tanto, su abuela aprovecha el intercambio para probar una vida distinta.",
+    "confidence": "high"
+  },
+  {
+    "id": "1115995",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140458",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044341",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Hija de un profesor alemán inmigrado, una joven debe abrirse camino en un entorno hostil. La novela sigue su lucha por construir una vida digna.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050179",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En 2039, Adriane Strohl vive en una América totalitaria donde se castiga salirse de la norma. La joven idealista se enfrenta a un sistema que exige conformidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1187607",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "El hijo mayor de Silas Weir cuenta la historia de su padre, médico del siglo XIX. Tras aceptar un puesto en un asilo de mujeres de Nueva Jersey, Weir desarrolla una controvertida carrera médica.",
+    "confidence": "high"
+  },
+  {
+    "id": "1154638",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En 2010, el antiguo alcalde John Earle McLaren interviene al ver a dos policías agredir a un hombre. Su muerte tras recibir descargas policiales sacude a su familia y a la comunidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1095530",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Una novela inspirada libremente en la vida de Marilyn Monroe, nacida Norma Jean Baker. Joyce Carol Oates imagina episodios, entrevistas y testimonios para explorar la figura de la actriz.",
+    "confidence": "high"
+  },
+  {
+    "id": "1086729",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Michelle Obama relata su infancia en el South Side de Chicago y su formación como abogada. En esta adaptación para jóvenes también recuerda su vida profesional y familiar y su paso por la Casa Blanca.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128270",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Michelle Obama comparte consejos y estrategias para conservar el optimismo en tiempos de incertidumbre. A partir de su experiencia reflexiona sobre cómo construir relaciones sinceras y afrontar los desafíos.",
+    "confidence": "high"
+  },
+  {
+    "id": "238007",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1163055",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1163003",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1203475",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1148626",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Cuatro ojos",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Rex empieza la secundaria en circunstancias difíciles y su familia tiene problemas económicos. Además de no tener la ropa de moda ni practicar actividades, debe encontrar su lugar entre sus compañeros.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184496",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Cuatro ojos",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Cuatro ojos"
+      ],
+      "note": null
+    },
+    "synopsis": "Rex afronta una nueva etapa escolar mientras su familia atraviesa dificultades económicas. El acné y los problemas para conseguir productos de cuidado personal complican su vida cotidiana.",
+    "confidence": "high"
+  },
+  {
+    "id": "1174053",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Nicole y Noa, dos jóvenes de Guayaquil, emprenden viaje hacia el festival Ruido Solar en los Andes. Durante el trayecto, Noa vuelve a encontrarse con su padre.",
+    "confidence": "high"
+  },
+  {
+    "id": "1173988",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "terror",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128253",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1163011",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187027",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086737",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Jamie Oliver propone 126 recetas a partir de dieciocho ingredientes corrientes. Cada ingrediente se presenta en siete platos distintos para facilitar la cocina diaria.",
+    "confidence": "high"
+  },
+  {
+    "id": "1187001",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1002300",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una selección de novelas breves de Juan Carlos Onetti. Reúne «El pozo», «Los adioses», «Para una tumba sin nombre», «La cara de la desgracia» y «Jacob y el otro».",
+    "confidence": "high"
+  },
+  {
+    "id": "1061715",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095577",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023415",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187030",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140504",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1148625",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "A Marlene le encantan los libros, su mejor amiga y su tía Rudy. En cambio, detesta pasar los domingos en la peluquería alisándose el cabello.",
+    "confidence": "high"
+  },
+  {
+    "id": "1034702",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190918",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061705",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En Guadalajara, Omar presencia el asesinato de Catalina, su amante, y de Mariachito. La persecución de un hombre de confianza de su rival lo obliga a exiliarse en España.",
+    "confidence": "high"
+  },
+  {
+    "id": "1024001",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "992141",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "En una sociedad totalitaria, el Gran Hermano vigila a la población y el poder controla la información. Winston Smith empieza a cuestionar el régimen en el que vive.",
+    "confidence": "high"
+  },
+  {
+    "id": "1153826",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "En una sociedad totalitaria, el Gran Hermano vigila a la población y el poder controla la información. Winston Smith empieza a cuestionar el régimen en el que vive.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140513",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Los animales de una granja expulsan a sus amos y crean un nuevo régimen. La fábula satiriza la deriva autoritaria y el totalitarismo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1174007",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tori tiene dieciséis años, es introvertida y comienza el curso sin entusiasmo. Además, sigue afectada por la crisis que ha vivido su hermano.",
+    "confidence": "high"
+  },
+  {
+    "id": "1174056",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Frances trabaja intensamente para entrar en Cambridge, aunque también le gustan el dibujo y un misterioso pódcast. En medio de la presión académica, intenta descubrir quién quiere ser.",
+    "confidence": "high"
+  },
+  {
+    "id": "1136358",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Nick y Charlie son dos adolescentes cuya relación se enfrenta a la perspectiva de la universidad y la separación. La novela vuelve a los personajes de «Heartstopper».",
+    "confidence": "high"
+  },
+  {
+    "id": "1099093",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Heartstopper",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Heartstopper. Tomo 1"
+      ],
+      "note": null
+    },
+    "synopsis": "Después de besar a Charlie, Nick intenta comprender sus sentimientos y teme la reacción de los demás. Charlie lo acompaña mientras ambos exploran su relación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099094",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Heartstopper",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Heartstopper. Tomo 1",
+        "Heartstopper. Tomo 2"
+      ],
+      "note": null
+    },
+    "synopsis": "Charlie, alumno de Truham, ha sufrido acoso, pero encuentra apoyo entre otros estudiantes. Su vínculo con Nick sigue desarrollándose en esta entrega de la serie.",
+    "confidence": "high"
+  },
+  {
+    "id": "1174045",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Heartstopper",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "Heartstopper. Tomo 1",
+        "Heartstopper. Tomo 2",
+        "Heartstopper. Tomo 3",
+        "Heartstopper. Tomo 4"
+      ],
+      "note": null
+    },
+    "synopsis": "Charlie y Nick continúan su relación mientras afrontan los cambios de la adolescencia y sus planes de futuro. La historia sigue a los jóvenes del instituto Truham y a sus amigos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170020",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "humor"
+    ],
+    "saga": {
+      "name": "El club del crimen de los jueves",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El club del crimen de los jueves"
+      ],
+      "note": "Cada caso se resuelve en su libro, pero los personajes evolucionan."
+    },
+    "synopsis": "Elizabeth, Joyce, Ron e Ibrahim viven en una residencia y disfrutan investigando crímenes. Esta vez ayudan a un antiguo compañero de Elizabeth, acusado de robar unos diamantes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170019",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "humor"
+    ],
+    "saga": {
+      "name": "El club del crimen de los jueves",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "El club del crimen de los jueves",
+        "El jueves siguiente",
+        "El misterio de la bala perdida"
+      ],
+      "note": "Cada caso se resuelve en su libro, pero los personajes evolucionan."
+    },
+    "synopsis": "Un anticuario amigo del club aparece asesinado mientras protegía un paquete importante. Joyce y Ron emprenden la búsqueda del misterioso objeto.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170007",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "humor"
+    ],
+    "saga": {
+      "name": "El club del crimen de los jueves",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada caso se resuelve en su libro, pero los personajes evolucionan."
+    },
+    "synopsis": "Elizabeth, Joyce, Ibrahim y Ron viven en una residencia y se reúnen para intentar resolver casos policiales antiguos. Cuando un asesinato sacude su entorno, deciden investigar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181797",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Trilogía de la conquista",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Ursúa"
+      ],
+      "note": null
+    },
+    "synopsis": "En tiempos de Pizarro, un niño hijo de un español y una indígena escucha el relato de la violenta conquista. Esta novela continúa la trilogía iniciada con «Ursúa».",
+    "confidence": "high"
+  },
+  {
+    "id": "1181796",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Trilogía de la conquista",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1057319",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144630",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Alice, una mujer mayor que empieza a perder la memoria, disfruta nadando con un grupo habitual. El cierre de la piscina altera su rutina y precede a su ingreso en una residencia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050126",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "policiaca",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En 1969, la muerte de Chase Andrews conmociona una localidad de Carolina del Norte. Las sospechas recaen sobre Kya Clark, una joven que vive sola en las marismas.",
+    "confidence": "high"
+  }
+]

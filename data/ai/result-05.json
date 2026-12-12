@@ -1,0 +1,1851 @@
+[
+  {
+    "id": "795346",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un coronel retirado espera desde hace años la pensión que le prometieron por sus servicios. Mientras sobrevive con su esposa en un pueblo marcado por la pobreza y la represión, ambos deben decidir qué hacer con un gallo de pelea.",
+    "confidence": "high"
+  },
+  {
+    "id": "795350",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un marinero colombiano relata al periodista Gabriel García Márquez su naufragio en el mar Caribe en 1955. Durante su lucha por sobrevivir se enfrenta al hambre, la sed, los peces y los tiburones.",
+    "confidence": "medium"
+  },
+  {
+    "id": "799240",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Durante diecisiete días, un pueblo colombiano se ve sacudido por una ola de tensión y miedo. El recuerdo de la guerra civil y la violencia alimentada por las creencias y las ideologías vuelven a aflorar.",
+    "confidence": "high"
+  },
+  {
+    "id": "799242",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Once relatos publicados entre 1947 y 1955 muestran los primeros pasos narrativos de García Márquez. La colección reúne piezas de distintas etapas de su aprendizaje como escritor.",
+    "confidence": "medium"
+  },
+  {
+    "id": "799255",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un dictador de edad incierta ejerce el poder en medio de la desconfianza y el delirio. Su retrato combina lo grotesco y lo pesadillesco para explorar la tiranía.",
+    "confidence": "high"
+  },
+  {
+    "id": "815121",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "La primera novela de García Márquez transcurre en Macondo. Su escenario anticipa el universo que el autor desarrollaría en Cien años de soledad.",
+    "confidence": "high"
+  },
+  {
+    "id": "240922",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "La historia de Macondo narra la fundación, el esplendor y el declive de un pueblo colombiano. En esa crónica se entrelazan la vida de la familia Buendía, una profecía y una maldición.",
+    "confidence": "high"
+  },
+  {
+    "id": "762134",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un dictador de edad incierta ejerce el poder en medio de la desconfianza y el delirio. Su retrato combina lo grotesco y lo pesadillesco para explorar la tiranía.",
+    "confidence": "high"
+  },
+  {
+    "id": "788098",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El cineasta chileno Miguel Littín regresa clandestinamente a Chile durante la dictadura para filmar el país. García Márquez reconstruye su experiencia a partir de sus conversaciones con él.",
+    "confidence": "medium"
+  },
+  {
+    "id": "238765",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283447",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283438",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238764",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "943929",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200946",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283429",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "986388",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Tessa Leoni",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "También forma parte de las investigaciones de la detective D. D. Warren."
+    },
+    "synopsis": "La policía Tessa Leoni ha disparado a su marido, que la maltrataba. La investigación se complica por su silencio y por la desaparición de su hija pequeña.",
+    "confidence": "high"
+  },
+  {
+    "id": "238696",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238691",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238821",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238716",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "261131",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "935417",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "187814",
+    "category": "idiomas",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un diccionario marítimo reúne más de 1.500 términos de navegación con sus equivalentes en francés, inglés, español e italiano. Está organizado por temas, como el barco, las velas, el motor y las maniobras.",
+    "confidence": "medium"
+  },
+  {
+    "id": "978541",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "770614",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "934666",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Alice, profesora de Harvard, atribuye inicialmente sus olvidos al estrés y a la menopausia. Cuando se desorienta y consulta a los médicos, recibe un diagnóstico de alzhéimer precoz.",
+    "confidence": "high"
+  },
+  {
+    "id": "910241",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Inspector Lynley",
+      "pos": 18,
+      "total": null,
+      "before": [
+        "Una gran salvación",
+        "Pago sangriento",
+        "Licenciado en asesinato",
+        "Una dulce venganza",
+        "Por el bien de Elena",
+        "El padre ausente",
+        "Cenizas de rencor",
+        "La justicia de los inocentes",
+        "El precio del engaño",
+        "El peso de la culpa",
+        "Memoria traidora",
+        "El refugio",
+        "Sin testigos",
+        "Tres hermanos",
+        "Al borde del acantilado",
+        "Cuerpo de muerte",
+        "La verdad de la mentira"
+      ],
+      "note": "Los casos son independientes, pero los personajes evolucionan."
+    },
+    "synopsis": "Los detectives Lynley y Barbara Havers ayudan a su amigo Taymullah Azhar a buscar a sus dos hijas pequeñas, llevadas por su madre. La búsqueda los conduce hasta la Toscana.",
+    "confidence": "high"
+  },
+  {
+    "id": "868079",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Inspector Lynley",
+      "pos": 17,
+      "total": null,
+      "before": [
+        "Una gran salvación",
+        "Pago sangriento",
+        "Licenciado en asesinato",
+        "Una dulce venganza",
+        "Por el bien de Elena",
+        "El padre ausente",
+        "Cenizas de rencor",
+        "La justicia de los inocentes",
+        "El precio del engaño",
+        "El peso de la culpa",
+        "Memoria traidora",
+        "El refugio",
+        "Sin testigos",
+        "Tres hermanos",
+        "Al borde del acantilado",
+        "Cuerpo de muerte"
+      ],
+      "note": "Los casos son independientes, pero los personajes evolucionan."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238675",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1214060",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762739",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "779191",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "809264",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tras una crisis personal, Elizabeth Gilbert emprende un viaje por Italia, India e Indonesia. En estas memorias cuenta su búsqueda de placer, espiritualidad y equilibrio.",
+    "confidence": "medium"
+  },
+  {
+    "id": "897982",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tras una crisis personal, Elizabeth Gilbert emprende un viaje por Italia, India e Indonesia. En estas memorias cuenta su búsqueda de placer, espiritualidad y equilibrio.",
+    "confidence": "medium"
+  },
+  {
+    "id": "912348",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tras una crisis personal, Elizabeth Gilbert emprende un viaje por Italia, India e Indonesia. En estas memorias cuenta su búsqueda de placer, espiritualidad y equilibrio.",
+    "confidence": "medium"
+  },
+  {
+    "id": "478628",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "La familia Alvear",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": "La serie sigue a la familia durante la Guerra Civil y la posguerra."
+    },
+    "synopsis": "En la ciudad de Gerona, la familia Alvear vive las tensiones sociales y políticas de los años anteriores a la Guerra Civil española. Las divisiones del país alcanzan sus relaciones y su vida cotidiana.",
+    "confidence": "high"
+  },
+  {
+    "id": "478679",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "478629",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "La familia Alvear",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "Los cipreses creen en Dios",
+        "Un millón de muertos"
+      ],
+      "note": "La serie sigue a la familia durante la Guerra Civil y la posguerra."
+    },
+    "synopsis": "La familia Alvear afronta las consecuencias de la Guerra Civil en la España de la posguerra. La paz trae dificultades y cambios que ponen a prueba sus vínculos.",
+    "confidence": "high"
+  },
+  {
+    "id": "770600",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "240074",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "295969",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta selección reúne poemas de Gérald Godin escritos con un lenguaje cercano y accesible. El autor defiende una poesía que pueda llegar a todo el mundo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "995690",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "776133",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254521",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Daniel Goleman cuestiona la idea de que el cociente intelectual determine por sí solo el destino de las personas. Examina el papel de la inteligencia emocional en la vida cotidiana.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762185",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283411",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238681",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "735711",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "771949",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "925286",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "La familia Cole",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Las novelas siguen a varias generaciones de una familia de médicos."
+    },
+    "synopsis": "En el siglo XI, un joven inglés desea convertirse en médico. Para aprender el oficio emprende un largo viaje a través de Europa y más allá.",
+    "confidence": "high"
+  },
+  {
+    "id": "547967",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Pelaguia vive en una ciudad industrial rusa y observa la actividad política de su hijo obrero. Su historia se desarrolla en un contexto de explotación y lucha revolucionaria.",
+    "confidence": "high"
+  },
+  {
+    "id": "532316",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 12,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "745840",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 14,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "563624",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 9,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "564515",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 21,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "894104",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 22,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega",
+        "El regalo del César"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "612706",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 21,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292025",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292062",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Astérix el Galo"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292060",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292033",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292028",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292039",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 6,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "745841",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 7,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292064",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 8,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292047",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 9,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292048",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 10,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292026",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 11,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292050",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 12,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292038",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 13,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292049",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 15,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292017",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 16,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292030",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 17,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292061",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 18,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292027",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 19,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292018",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 20,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292021",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 21,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292015",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 22,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega",
+        "El regalo del César"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292042",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 23,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega",
+        "El regalo del César",
+        "La gran travesía"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "292019",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 24,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro",
+        "Astérix y los godos",
+        "Astérix gladiador",
+        "La vuelta a la Galia de Astérix",
+        "Astérix y Cleopatra",
+        "El combate de los jefes",
+        "Astérix en Bretaña",
+        "Astérix y los normandos",
+        "Astérix legionario",
+        "El escudo arverno",
+        "Astérix en los Juegos Olímpicos",
+        "Astérix y el caldero",
+        "Astérix en Hispania",
+        "La cizaña",
+        "Astérix en Helvecia",
+        "La residencia de los dioses",
+        "Los laureles del César",
+        "El adivino",
+        "Astérix en Córcega",
+        "El regalo del César",
+        "La gran travesía",
+        "Obélix y compañía"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "563621",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Astérix",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Astérix el Galo",
+        "La hoz de oro"
+      ],
+      "note": "Las aventuras son independientes y comparten personajes."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "978524",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Los Dragonilos",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Los orígenes",
+        "Los azules de Montreal",
+        "Los amarillos de París"
+      ],
+      "note": "Cada volumen reúne historietas breves de las criaturas."
+    },
+    "synopsis": "Los Dragonilos son pequeñas criaturas con cuernos, cola y alas. Este volumen reúne breves historietas humorísticas ambientadas en Tokio.",
+    "confidence": "high"
+  },
+  {
+    "id": "978522",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Los Dragonilos",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada volumen reúne historietas breves de las criaturas."
+    },
+    "synopsis": "Los Dragonilos son pequeñas criaturas con cuernos, cola y alas. Este primer volumen reúne breves historietas sobre sus orígenes.",
+    "confidence": "high"
+  },
+  {
+    "id": "978523",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Los Dragonilos",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Los orígenes"
+      ],
+      "note": "Cada volumen reúne historietas breves de las criaturas."
+    },
+    "synopsis": "Los Dragonilos son pequeñas criaturas con cuernos, cola y alas. Este volumen reúne breves historietas humorísticas ambientadas en Montreal.",
+    "confidence": "high"
+  },
+  {
+    "id": "978521",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Los Dragonilos",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Los orígenes",
+        "Los azules de Montreal"
+      ],
+      "note": "Cada volumen reúne historietas breves de las criaturas."
+    },
+    "synopsis": "Los Dragonilos son pequeñas criaturas con cuernos, cola y alas. Este volumen reúne breves historietas humorísticas ambientadas en París.",
+    "confidence": "high"
+  },
+  {
+    "id": "762125",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762119",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238030",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1215183",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En la Alemania nazi de los años treinta, el joven judío Josef y su familia embarcan para huir de la persecución. Esta novela gráfica reúne historias de jóvenes refugiados en distintas épocas y lugares.",
+    "confidence": "medium"
+  },
+  {
+    "id": "903229",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Hazel Grace, de dieciséis años, vive con un cáncer grave que limita su vida cotidiana. En un grupo de apoyo conoce a Augustus, otro adolescente con quien establece una relación especial.",
+    "confidence": "medium"
+  },
+  {
+    "id": "926692",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Quentin acompaña a su vecina y antigua amiga Margo en una noche de aventuras y ajustes de cuentas. Cuando ella desaparece, él intenta seguir las pistas que ha dejado.",
+    "confidence": "medium"
+  },
+  {
+    "id": "926693",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Colin Singleton es un joven superdotado que ha salido con diecinueve chicas llamadas Katherine. Después de su última ruptura, busca entender sus relaciones y encontrar una idea que lo haga destacar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "995100",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Aza Holmes, de dieciséis años, convive con un trastorno obsesivo compulsivo que marca su día a día. Junto a su amiga Daisy y a Davis, se interesa por la desaparición del padre de este último.",
+    "confidence": "medium"
+  },
+  {
+    "id": "978519",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Una vida oculta",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "El lado oscuro",
+        "El lado salvaje"
+      ],
+      "note": null
+    },
+    "synopsis": "Tras la destrucción de la Alianza, Nathan quiere poner fin a la persecución de los brujos negros. Para lograrlo decide enfrentarse al Consejo.",
+    "confidence": "high"
+  },
+  {
+    "id": "720651",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "La lectura de un testamento pone en marcha una aventura que lleva parte de la acción hasta la Amazonía. Los herederos excluidos tratan de responder a las últimas disposiciones del difunto.",
+    "confidence": "high"
+  },
+  {
+    "id": "788094",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "John Grisham reconstruye un caso real de asesinato y error judicial en Oklahoma. El libro examina el proceso que llevó a Ron Williamson al corredor de la muerte.",
+    "confidence": "medium"
+  },
+  {
+    "id": "799248",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un litigio ambiental enfrenta a una empresa con quienes han sufrido las consecuencias de la contaminación. La novela combina la batalla judicial con maniobras políticas.",
+    "confidence": "high"
+  },
+  {
+    "id": "783056",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un joven abogado recibe amenazas relacionadas con un importante litigio. Obligado a infiltrarse en un bufete, debe encontrar una salida a la situación.",
+    "confidence": "high"
+  },
+  {
+    "id": "942298",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Una joven abogada de Wall Street descubre la vida en una región minera de los Apalaches. Allí se enfrenta a graves problemas ambientales y a las prácticas de la industria del carbón.",
+    "confidence": "high"
+  },
+  {
+    "id": "972843",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Sebastian Rudd es un abogado defensor poco convencional que trabaja desde una furgoneta blindada. Sin socios y acompañado por su chófer y guardaespaldas, acepta casos difíciles.",
+    "confidence": "high"
+  },
+  {
+    "id": "997928",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "Lacy Stoltz",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "La abogada protagoniza investigaciones de corrupción judicial."
+    },
+    "synopsis": "Un informante espera obtener una recompensa y presenta una denuncia por corrupción judicial. La abogada Lacy Stoltz recibe el caso y empieza a investigar.",
+    "confidence": "high"
+  },
+  {
+    "id": "706797",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "534756",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "719123",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un niño presencia un suceso que lo convierte en testigo de información peligrosa relacionada con la mafia. Una abogada intenta protegerlo mientras las autoridades buscan su colaboración.",
+    "confidence": "high"
+  },
+  {
+    "id": "708034",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Tres antiguos jueces encarcelados se dedican al chantaje. Su trama se cruza con la campaña presidencial de un candidato respaldado por la CIA.",
+    "confidence": "high"
+  },
+  {
+    "id": "795345",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un juicio enfrenta a una gran compañía tabacalera con quienes la consideran responsable de los daños causados por sus productos. El jurado ocupa el centro de una batalla de intereses.",
+    "confidence": "high"
+  },
+  {
+    "id": "702446",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "539930",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un juicio enfrenta a una gran compañía tabacalera con quienes la consideran responsable de los daños causados por sus productos. El jurado ocupa el centro de una batalla de intereses.",
+    "confidence": "high"
+  },
+  {
+    "id": "790557",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En una granja de Arkansas, en 1952, una familia dedicada al algodón vive el ritmo de la cosecha. La historia, de tintes autobiográficos, se aleja del habitual mundo judicial del autor.",
+    "confidence": "high"
+  },
+  {
+    "id": "746785",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "766653",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "John Grogan cuenta la vida de su familia junto a Marley, un labrador tan querido como difícil de controlar. Sus recuerdos recorren la relación entre el perro y sus dueños.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1254511",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "La psicóloga Soledad Grunert explica cómo las necesidades de apego influyen en las relaciones de pareja. Propone reflexionar sobre los vínculos y la búsqueda de un amor saludable.",
+    "confidence": "medium"
+  },
+  {
+    "id": "238759",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238820",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "717311",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1203509",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1215229",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238728",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "694494",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de poemas publicados entre 1977 y 1995 recoge textos representativos de la escritura de Eugène Guillevic. La edición presenta los poemas en francés y español.",
+    "confidence": "medium"
+  },
+  {
+    "id": "770611",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762742",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762145",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un muchacho crece en la pampa argentina bajo la influencia del gaucho Don Segundo Sombra. A su lado aprende los trabajos y las costumbres de la vida rural.",
+    "confidence": "high"
+  },
+  {
+    "id": "770608",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207543",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "276545",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "299651",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este poemario retoma la atmósfera y algunos temas de la Trilogía sucia de La Habana. Sus textos, a menudo en primera persona, adoptan un tono directo y descarnado.",
+    "confidence": "medium"
+  },
+  {
+    "id": "238811",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238751",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "778926",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  }
+]

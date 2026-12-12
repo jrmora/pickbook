@@ -1,0 +1,1646 @@
+[
+  {
+    "id": "928897",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tercer poemario de Martin Pouliot, dedicado a la familia. Fue finalista del premio Émile-Nelligan.",
+    "confidence": "medium"
+  },
+  {
+    "id": "654667",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Edición bilingüe de un poemario publicado originalmente en 2001. Reúne una poesía breve, densa y marcada por la tensión.",
+    "confidence": "medium"
+  },
+  {
+    "id": "546374",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "763531",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "657830",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Edición bilingüe de un poemario publicado por primera vez en 1988. El autor explora la escritura y la relación entre lo real y la imagen.",
+    "confidence": "medium"
+  },
+  {
+    "id": "271305",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1257173",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Valèria Costa, de siete años, desaparece poco después de que su familia se traslade a un pueblo del Pirineo. La desaparición altera la aparente tranquilidad del lugar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1207547",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271293",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "168544",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271272",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En un pueblo argentino, las cartas y los chismes reconstruyen las relaciones amorosas de sus habitantes. La novela entrelaza deseo y convenciones sociales.",
+    "confidence": "high"
+  },
+  {
+    "id": "762730",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762759",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En una cárcel argentina, dos presos entablan una conversación en la que uno cuenta películas al otro. Un guerrillero y un escaparatista desarrollan una amistad en circunstancias difíciles.",
+    "confidence": "high"
+  },
+  {
+    "id": "238797",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "993994",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La materia oscura",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Luces del norte"
+      ],
+      "note": null
+    },
+    "synopsis": "Will huye tras creer que ha causado la muerte de un hombre que registraba su casa. En busca de su padre, atraviesa a otro mundo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "993995",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La materia oscura",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Luces del norte",
+        "La daga"
+      ],
+      "note": null
+    },
+    "synopsis": "Lyra permanece cautiva y dormida en una cueva bajo el control de su madre. Will intenta encontrarla con la ayuda de una daga mágica.",
+    "confidence": "medium"
+  },
+  {
+    "id": "559438",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "784067",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "784081",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "671464",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Pepe Rey llega a Orbajosa para conocer a su prometida, Rosario. Allí encuentra la oposición de doña Perfecta, madre de la joven, y de un entorno profundamente conservador.",
+    "confidence": "high"
+  },
+  {
+    "id": "763469",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Benina sirve a una señora venida a menos en el Madrid de finales del siglo XIX. Para sostener la casa, busca recursos entre las personas más pobres de la ciudad.",
+    "confidence": "high"
+  },
+  {
+    "id": "762771",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "La segunda parte de esta edición continúa la historia de Fortunata, Jacinta y Juanito Santa Cruz. Sus vidas se cruzan en el Madrid de finales del siglo XIX.",
+    "confidence": "low"
+  },
+  {
+    "id": "762770",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En el Madrid del siglo XIX, Fortunata y Jacinta viven historias muy distintas unidas por Juanito Santa Cruz. La novela retrata las diferencias sociales y las relaciones familiares de la época.",
+    "confidence": "low"
+  },
+  {
+    "id": "913150",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271284",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "870368",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "El bailarín Max Costa y Mecha Inzunza se encuentran en distintos momentos y lugares del siglo XX. Su relación se desarrolla entre el baile, el deseo y la intriga.",
+    "confidence": "high"
+  },
+  {
+    "id": "952013",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Una narración naval recrea la batalla de Trafalgar desde la perspectiva de quienes participan en ella. Marinos y soldados se enfrentan al combate y a sus condiciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "967797",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "historica",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Falcó",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Durante la guerra civil española, Lorenzo Falcó recibe una misión de espionaje. Su trabajo lo introduce en un mundo de intrigas y lealtades inciertas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257182",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En junio de 1960, un temporal deja aisladas a nueve personas en un hotel de una isla cercana a Corfú. La tranquilidad del lugar pronto se ve amenazada.",
+    "confidence": "medium"
+  },
+  {
+    "id": "841302",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Las aventuras del capitán Alatriste",
+      "pos": 5,
+      "total": 7,
+      "before": [
+        "El capitán Alatriste",
+        "Limpieza de sangre",
+        "El sol de Breda",
+        "El oro del rey"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762290",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Las aventuras del capitán Alatriste",
+      "pos": 3,
+      "total": 7,
+      "before": [
+        "El capitán Alatriste",
+        "Limpieza de sangre"
+      ],
+      "note": null
+    },
+    "synopsis": "El capitán Alatriste vive una aventura situada en el siglo XVII, durante la campaña de Breda. La novela evoca los acontecimientos que rodearon la rendición de la ciudad.",
+    "confidence": "high"
+  },
+  {
+    "id": "762220",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Las aventuras del capitán Alatriste",
+      "pos": 4,
+      "total": 7,
+      "before": [
+        "El capitán Alatriste",
+        "Limpieza de sangre",
+        "El sol de Breda"
+      ],
+      "note": null
+    },
+    "synopsis": "El capitán Alatriste regresa a Sevilla en 1626. Allí continúa su serie de aventuras de capa y espada.",
+    "confidence": "high"
+  },
+  {
+    "id": "778906",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Las aventuras del capitán Alatriste",
+      "pos": 6,
+      "total": 7,
+      "before": [
+        "El capitán Alatriste",
+        "Limpieza de sangre",
+        "El sol de Breda",
+        "El oro del rey",
+        "El caballero del jubón amarillo"
+      ],
+      "note": null
+    },
+    "synopsis": "En mayo de 1627, el capitán Alatriste persigue un galeón berberisco. Es su sexta aventura.",
+    "confidence": "high"
+  },
+  {
+    "id": "762153",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Las aventuras del capitán Alatriste",
+      "pos": 2,
+      "total": 7,
+      "before": [
+        "El capitán Alatriste"
+      ],
+      "note": null
+    },
+    "synopsis": "El capitán Alatriste protagoniza una aventura de capa y espada en la España de la Inquisición. Es la segunda entrega de la serie.",
+    "confidence": "high"
+  },
+  {
+    "id": "762729",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Las aventuras del capitán Alatriste",
+      "pos": 1,
+      "total": 7,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En el Madrid de la década de 1620 comienza la primera aventura del capitán Alatriste. La novela recupera el espíritu de los relatos de capa y espada.",
+    "confidence": "high"
+  },
+  {
+    "id": "960639",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un pecio hundido frente a Cartagena podría contener un cargamento de esmeraldas. Un marinero solitario y una joven reservada buscan el tesoro, pero tienen rivales peligrosos.",
+    "confidence": "high"
+  },
+  {
+    "id": "720666",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762758",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Una joven mexicana, viuda de un piloto, llega a convertirse en una próspera empresaria. Su trayectoria la acerca a las mafias y al tráfico de drogas.",
+    "confidence": "high"
+  },
+  {
+    "id": "706881",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "775454",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762316",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "959216",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "978527",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "670092",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Mafalda",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "Mafalda. 1",
+        "Mafalda. 2",
+        "Mafalda. 3",
+        "Mafalda. 4"
+      ],
+      "note": "Recopilación de tiras con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "670097",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Mafalda",
+      "pos": 10,
+      "total": null,
+      "before": [
+        "Mafalda. 1",
+        "Mafalda. 2",
+        "Mafalda. 3",
+        "Mafalda. 4",
+        "Mafalda. 5",
+        "Mafalda. 6",
+        "Mafalda. 7",
+        "Mafalda. 8",
+        "Mafalda. 9"
+      ],
+      "note": "Recopilación de tiras con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "670093",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Mafalda",
+      "pos": 6,
+      "total": null,
+      "before": [
+        "Mafalda. 1",
+        "Mafalda. 2",
+        "Mafalda. 3",
+        "Mafalda. 4",
+        "Mafalda. 5"
+      ],
+      "note": "Recopilación de tiras con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "670094",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Mafalda",
+      "pos": 7,
+      "total": null,
+      "before": [
+        "Mafalda. 1",
+        "Mafalda. 2",
+        "Mafalda. 3",
+        "Mafalda. 4",
+        "Mafalda. 5",
+        "Mafalda. 6"
+      ],
+      "note": "Recopilación de tiras con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "670096",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Mafalda",
+      "pos": 9,
+      "total": null,
+      "before": [
+        "Mafalda. 1",
+        "Mafalda. 2",
+        "Mafalda. 3",
+        "Mafalda. 4",
+        "Mafalda. 5",
+        "Mafalda. 6",
+        "Mafalda. 7",
+        "Mafalda. 8"
+      ],
+      "note": "Recopilación de tiras con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "670089",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Mafalda",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Mafalda. 1"
+      ],
+      "note": "Recopilación de tiras con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "670091",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Mafalda",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Mafalda. 1",
+        "Mafalda. 2",
+        "Mafalda. 3"
+      ],
+      "note": "Recopilación de tiras con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "670095",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Mafalda",
+      "pos": 8,
+      "total": null,
+      "before": [
+        "Mafalda. 1",
+        "Mafalda. 2",
+        "Mafalda. 3",
+        "Mafalda. 4",
+        "Mafalda. 5",
+        "Mafalda. 6",
+        "Mafalda. 7"
+      ],
+      "note": "Recopilación de tiras con personajes recurrentes."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254463",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Susanita sueña con casarse, tener muchos hijos y llevar una vida acomodada. Esta recopilación reúne sus ocurrencias y cotilleos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1257186",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este libro ilustrado celebra distintas formas de danza de todo el mundo. Presenta estilos que van del breakdance al bhangra.",
+    "confidence": "medium"
+  },
+  {
+    "id": "275952",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238812",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "238793",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238787",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238028",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762279",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257219",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Dolores Morales",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "El cielo llora por mí",
+        "Ya nadie llora por mí",
+        "Tongolele no sabía bailar"
+      ],
+      "note": "El inspector Morales protagoniza investigaciones sucesivas."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "679702",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "552224",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181739",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Quererte",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Yo también no es te quiero"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254515",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Game Changers",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "Cambiar el juego",
+        "Más que rivales",
+        "El precio a pagar",
+        "Un mismo objetivo"
+      ],
+      "note": "Las novelas comparten personajes; los libros 2 y 6 siguen a la misma pareja."
+    },
+    "synopsis": "El jugador de hockey Troy Barrett intenta empezar de nuevo en un equipo tras un escándalo. Allí conoce a Harris, encargado de las redes sociales del club.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1254531",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Game Changers",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Las novelas comparten personajes; los libros 2 y 6 siguen a la misma pareja."
+    },
+    "synopsis": "Scott Hunter, capitán de los New York Admirals, se toma muy en serio sus rituales antes de cada partido. Cuando un batido coincide con el fin de su mala racha, intenta repetir la experiencia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1215181",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Game Changers",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Cambiar el juego",
+        "Más que rivales"
+      ],
+      "note": "Las novelas comparten personajes; los libros 2 y 6 siguen a la misma pareja."
+    },
+    "synopsis": "Ryan y Fabian parecen no tener nada en común. Sin embargo, Ryan descubre que con Fabian puede sentirse más él mismo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1254516",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Game Changers",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Cambiar el juego",
+        "Más que rivales",
+        "El precio a pagar"
+      ],
+      "note": "Las novelas comparten personajes; los libros 2 y 6 siguen a la misma pareja."
+    },
+    "synopsis": "El portero veterano Eric Bennett se enfrenta a un reto nuevo: la vida después del hockey. Ante la jubilación, llega el momento de introducir cambios importantes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1257226",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Game Changers",
+      "pos": 6,
+      "total": null,
+      "before": [
+        "Cambiar el juego",
+        "Más que rivales",
+        "El precio a pagar",
+        "Un mismo objetivo",
+        "Modelo a seguir"
+      ],
+      "note": "Las novelas comparten personajes; los libros 2 y 6 siguen a la misma pareja."
+    },
+    "synopsis": "Shane Hollander e Ilya Rozanov son rivales ante el mundo, pero llevan diez años juntos en secreto. Su relación debe afrontar el peso de esa vida oculta.",
+    "confidence": "medium"
+  },
+  {
+    "id": "951751",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "763462",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1203520",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "538371",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "955655",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "907196",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "275971",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "275958",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "929352",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Crónicas vampíricas",
+      "pos": 11,
+      "total": 13,
+      "before": [
+        "Entrevista con el vampiro",
+        "Lestat el vampiro",
+        "La reina de los condenados",
+        "El ladrón de cuerpos",
+        "Memnoch el diablo",
+        "Armand el vampiro",
+        "Merrick",
+        "Sangre y oro",
+        "El santuario",
+        "Cántico de sangre"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "912896",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Crónicas vampíricas",
+      "pos": 3,
+      "total": 13,
+      "before": [
+        "Entrevista con el vampiro",
+        "Lestat el vampiro"
+      ],
+      "note": null
+    },
+    "synopsis": "La tercera entrega de las crónicas retoma la existencia de los vampiros. Una antigua fuerza despierta y altera su mundo.",
+    "confidence": "high"
+  },
+  {
+    "id": "736280",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "963981",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El hogar de Miss Peregrine para niños peculiares",
+      "pos": 2,
+      "total": 6,
+      "before": [
+        "El hogar de Miss Peregrine para niños peculiares"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271295",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "852432",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las crónicas de Kane",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La pirámide roja"
+      ],
+      "note": null
+    },
+    "synopsis": "Un arqueólogo invoca a dioses y demonios del antiguo Egipto para intentar devolver la vida a su esposa. Accidentalmente libera a cinco dioses, entre ellos Seth, y desaparece ante sus hijos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "967860",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las pruebas de Apolo",
+      "pos": 1,
+      "total": 5,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Zeus castiga a Apolo y lo envía a la Tierra convertido en el adolescente Lester Papadopoulos. Allí comienza una misión lejos del Olimpo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "970759",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Magnus Chase y los dioses de Asgard",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Desde la muerte de su madre, Magnus Chase vive en las calles de Boston. Al cumplir dieciséis años, un encuentro con su tío cambia su perspectiva sobre sus orígenes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "929353",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Percy Jackson y los dioses del Olimpo",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Percy, un chico de doce años acostumbrado a los problemas, descubre que es hijo de Poseidón. Su madre lo lleva a un campamento para protegerlo de fuerzas malignas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "763637",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207550",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un verso de Alejandra Pizarnik aparece escrito junto al cadáver mutilado de un hombre. El hallazgo abre una investigación marcada por la poesía y la violencia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "275966",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762802",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "aventura",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Arturo Cova y Alicia huyen hacia los llanos y la selva colombiana. En su viaje encuentran un mundo marcado por la explotación de los caucheros.",
+    "confidence": "high"
+  },
+  {
+    "id": "907948",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254505",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1257169",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Don Florencio defiende el derecho de todos a una vida más plena mediante la imaginación y las palabras. La historia celebra el poder de la lectura.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762306",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "La novela enlaza episodios de un siglo de la historia del Paraguay mediante una cronología alterada. Su relato también dialoga con los mitos del país.",
+    "confidence": "high"
+  },
+  {
+    "id": "238711",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "762793",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "La novela recrea la voz y el poder del doctor Francia, dictador del Paraguay. Documentos y discursos se entrelazan en un retrato del gobierno y la memoria.",
+    "confidence": "high"
+  },
+  {
+    "id": "967888",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una fotógrafa célebre sigue atormentada por un asesinato que presenció cuando era niña. El recuerdo de aquel crimen pesa sobre su vida adulta.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1254504",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "La policía Sloan Cooper recibe dos disparos mientras está de servicio. Mientras afronta el trauma, las desapariciones y la investigación se entrelazan con el amor y la familia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1207544",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "fantasia",
+      "terror"
+    ],
+    "saga": {
+      "name": "La maldición de las siete novias",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La herencia"
+      ],
+      "note": null
+    },
+    "synopsis": "Una mansión hechizada alberga fantasmas y una maldición que se remonta dos siglos. En ella pesa la historia de siete novias muertas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "725396",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Las llaves",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "725639",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Las llaves",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "La llave de la luz",
+        "La llave de la sabiduría"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "764070",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "fantasia"
+    ],
+    "saga": {
+      "name": "Las llaves",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La llave de la luz"
+      ],
+      "note": null
+    },
+    "synopsis": "Según una leyenda celta, tres mortales deben liberar a tres diosas cautivas de fuerzas demoníacas. Esta entrega sigue el intento de la segunda mujer.",
+    "confidence": "medium"
+  },
+  {
+    "id": "275924",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "986715",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una introducción a la obra del escultor francés Auguste Rodin. Presenta su manera innovadora de trabajar y su uso de materiales como el yeso y el mármol.",
+    "confidence": "medium"
+  },
+  {
+    "id": "881119",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271285",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238851",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "758440",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "694798",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este cuarto poemario de Fabienne Roitel combina versos y prosa. Sus textos exploran el paso de la vida mediante imágenes de la naturaleza.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1203536",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Ingrid Rojas Contreras explora su historia familiar a través de la figura de Nono, su abuelo materno y curandero. Su memoria recupera las tradiciones y poderes que se le atribuían.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762875",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta tragicomedia española de principios del siglo XVI narra la historia de Calixto y Melibea. Es una obra fundamental de la tradición teatral.",
+    "confidence": "medium"
+  },
+  {
+    "id": "238828",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "692483",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "770588",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "725948",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "717378",
+    "category": "idiomas",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una guía de expresiones, proverbios y locuciones del francés cotidiano para hispanohablantes. Presenta situaciones concretas de comunicación y sus contextos de uso.",
+    "confidence": "medium"
+  },
+  {
+    "id": "238794",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "552963",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "539923",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238027",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "967883",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Divergente",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En un Chicago futuro, la sociedad se divide en cinco facciones. Beatrice Prior, de dieciséis años, debe elegir a cuál pertenecerá.",
+    "confidence": "medium"
+  },
+  {
+    "id": "945341",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Crónica del asesino de reyes",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "La trilogía principal permanece incompleta."
+    },
+    "synopsis": "En un mundo de magia comienza la historia de Kvothe, un personaje cuya vida se convierte en leyenda. Es el inicio de una trilogía fantástica.",
+    "confidence": "high"
+  },
+  {
+    "id": "793067",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254528",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "995056",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 5,
+      "total": 7,
+      "before": [
+        "Harry Potter y la piedra filosofal",
+        "Harry Potter y la cámara secreta",
+        "Harry Potter y el prisionero de Azkaban",
+        "Harry Potter y el cáliz de fuego"
+      ],
+      "note": null
+    },
+    "synopsis": "Harry regresa a Hogwarts para su quinto año. Sin embargo, muchos no creen su testimonio sobre el regreso de Voldemort.",
+    "confidence": "medium"
+  },
+  {
+    "id": "995104",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 7,
+      "total": 7,
+      "before": [
+        "Harry Potter y la piedra filosofal",
+        "Harry Potter y la cámara secreta",
+        "Harry Potter y el prisionero de Azkaban",
+        "Harry Potter y el cáliz de fuego",
+        "Harry Potter y la Orden del Fénix",
+        "Harry Potter y el misterio del príncipe"
+      ],
+      "note": null
+    },
+    "synopsis": "Voldemort y sus mortífagos preparan un ataque contra Harry. El joven debe abandonar la protección de la casa de sus tíos al cumplir diecisiete años.",
+    "confidence": "medium"
+  },
+  {
+    "id": "543808",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 2,
+      "total": 7,
+      "before": [
+        "Harry Potter y la piedra filosofal"
+      ],
+      "note": null
+    },
+    "synopsis": "Harry vuelve a Hogwarts para su segundo curso, donde una serie de ataques inquieta a la escuela. Junto a sus amigos, intenta averiguar qué relación tienen con la legendaria cámara secreta.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762599",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 2,
+      "total": 7,
+      "before": [
+        "Harry Potter y la piedra filosofal"
+      ],
+      "note": null
+    },
+    "synopsis": "Harry vuelve a Hogwarts para su segundo curso, donde una serie de ataques inquieta a la escuela. Junto a sus amigos, intenta averiguar qué relación tienen con la legendaria cámara secreta.",
+    "confidence": "medium"
+  },
+  {
+    "id": "973794",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 2,
+      "total": 7,
+      "before": [
+        "Harry Potter y la piedra filosofal"
+      ],
+      "note": null
+    },
+    "synopsis": "Harry pasa las vacaciones con sus tíos muggles, que no dejan de menospreciarlo. El joven espera con impaciencia el regreso a Hogwarts.",
+    "confidence": "medium"
+  },
+  {
+    "id": "543807",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 3,
+      "total": 7,
+      "before": [
+        "Harry Potter y la piedra filosofal",
+        "Harry Potter y la cámara secreta"
+      ],
+      "note": null
+    },
+    "synopsis": "Harry inicia su tercer año en Hogwarts mientras el fugitivo Sirius Black preocupa al mundo mágico. Nuevos desafíos y secretos rodean su regreso a la escuela.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762601",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Harry Potter",
+      "pos": 3,
+      "total": 7,
+      "before": [
+        "Harry Potter y la piedra filosofal",
+        "Harry Potter y la cámara secreta"
+      ],
+      "note": null
+    },
+    "synopsis": "Harry inicia su tercer año en Hogwarts mientras el fugitivo Sirius Black preocupa al mundo mágico. Nuevos desafíos y secretos rodean su regreso a la escuela.",
+    "confidence": "medium"
+  }
+]

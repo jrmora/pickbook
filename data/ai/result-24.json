@@ -1,0 +1,1559 @@
+[
+  {
+    "id": "1103153",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": {
+      "name": "Los Ravenel",
+      "pos": 4,
+      "total": 7,
+      "before": [
+        "Un seductor sin corazón",
+        "Casarse con él",
+        "El diablo en primavera"
+      ],
+      "note": "Cada pareja protagoniza su propia historia."
+    },
+    "synopsis": "Garrett Gibson, médica independiente y audaz en la Inglaterra del siglo XIX, decide disfrutar de su libertad. El misterioso Ethan Rans despierta su interés.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099100",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Green Creek",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "La canción del lobo"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099099",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Green Creek",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "La canción del lobo",
+        "La canción del cuervo"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1026871",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Cinco emprendedoras neoyorquinas protagonizan un programa de telerrealidad. Su mundo está marcado por rivalidades, traiciones y reconciliaciones.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023464",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Aidan Waits",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Tras cometer un error que amenaza su carrera, el inspector Aidan Waits recibe una misión encubierta. Deberá infiltrarse en la organización criminal de Zain Carver en Manchester.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1050124",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "ciencia-ficcion",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Un hongo extremadamente peligroso queda almacenado en un laboratorio de Kansas en 1987. Décadas después escapa de la cámara frigorífica y busca nuevos huéspedes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095555",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "historica"
+    ],
+    "saga": {
+      "name": "La astronauta",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En 1952, la caída de un meteorito devasta la costa este de Estados Unidos. La catástrofe amenaza a la humanidad y convierte el acceso al espacio en una necesidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1069114",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En Auschwitz-Birkenau, un prisionero llamado Alex decide desafiar las órdenes de las SS. En secreto, enseña a los niños recluidos en el campo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1091497",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Paula, Judith, Brida, Malika y Jorinde son cinco mujeres de unos cuarenta años cuyos caminos se han cruzado. Cada una reflexiona sobre el amor y las decisiones que marcan su vida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1034686",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Crónicas de la Nuncanoche",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Nuncanoche"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200809",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido por la vida y la obra del pintor ruso Iliá Repin. El libro presenta también algunas de sus pinturas más conocidas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1194839",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una introducción a la vida y la obra del pintor francés Henri Matisse. Su carrera artística comenzó en 1890, después de varios meses de convalecencia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1196438",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una presentación de la vida de la artista mexicana Frida Kahlo. El libro recorre también su obra.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1174057",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En 1828, el huérfano cantonés Robin Swift llega a Londres de la mano del profesor Lovell. Allí estudia lenguas para ingresar en Babel, el instituto de traducción de Oxford.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1016588",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Cuando Esther Vaughan desaparece en Chicago, su compañera de piso Quinn descubre que apenas conocía su vida. Una inquietante carta despierta aún más preguntas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1074623",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Clara Solberg pierde a su marido en un accidente de coche del que sobrevive su hija Maisie. Las pesadillas de la niña llevan a Clara a hacerse preguntas sobre lo ocurrido.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1069119",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Tras la muerte de su madre, Jessica Sloane intenta rehacer su vida y matricularse en la universidad. Una comunicación de la administración sobre su número de seguridad social pone en cuestión su identidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1041830",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un niño enumera sus monstruos y sus miedos durante la noche. Los poemas evocan guerras que atraviesan el tiempo y dejan una amenaza persistente.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1016303",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "romantica",
+      "social"
+    ],
+    "saga": {
+      "name": "Locos, ricos y asiáticos",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Rachel viaja a Singapur con su novio Nicholas para asistir a una boda y conocer a su familia. Allí descubre que él procede de un entorno muchísimo más rico de lo que imaginaba.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044389",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "romantica",
+      "social"
+    ],
+    "saga": {
+      "name": "Locos, ricos y asiáticos",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Locos, ricos y asiáticos"
+      ],
+      "note": null
+    },
+    "synopsis": "Mientras prepara su boda con Nick Young, Rachel Chu viaja a Shanghái. Allí conoce a Carlton y a su célebre novia Colette, entre otras personas de un mundo de grandes fortunas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1002296",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El quinteto del tiempo",
+      "pos": 2,
+      "total": 5,
+      "before": [
+        "Una arruga en el tiempo"
+      ],
+      "note": null
+    },
+    "synopsis": "Charles Wallace, el hermano pequeño de Meg, enferma mientras sus compañeros lo rechazan. Los dos descubren señales de un querubín en el huerto y este promete ayudarles.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044352",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1063772",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200958",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086783",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044372",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1024601",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1153797",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1025568",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Millennium",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Los hombres que no amaban a las mujeres",
+        "La chica que soñaba con una cerilla y un bidón de gasolina",
+        "La reina en el palacio de las corrientes de aire"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181734",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Clara Salvemini, hija de una familia de empresarios, aparece muerta al pie de un edificio tras vagar de noche cubierta de sangre. Aunque la opinión pública habla de suicidio, persisten las preguntas sobre su muerte.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1158020",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1154639",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044371",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una mujer recorre una ciudad sin nombre mientras reflexiona sobre sus encuentros, sus rutinas y su soledad. A lo largo de las estaciones, observa su lugar en el mundo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170040",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200907",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica",
+      "terror"
+    ],
+    "saga": {
+      "name": "El bosque voraz",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Maevyth Bronwick es obligada a entrar en Witch Knell, un bosque maldito al que son enviados los pecadores. Allí conoce a Zevander Rydainn, un asesino apodado el Escorpión.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1034703",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "941560",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187021",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181812",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050483",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Texto fundamental del taoísmo atribuido a Laozi. Sus breves enseñanzas reflexionan sobre el Tao, la conducta y el gobierno.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140530",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Texto fundamental del taoísmo atribuido a Laozi. Sus breves enseñanzas reflexionan sobre el Tao, la conducta y el gobierno.",
+    "confidence": "high"
+  },
+  {
+    "id": "1009048",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Anne y Marco son invitados a cenar en casa de sus vecinos. Cuando la niñera cancela, deciden asistir de todos modos y vigilar a su bebé desde la casa contigua.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1047793",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Super Patata",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1047792",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Super Patata",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El origen de Super Patata",
+        "Zort III, el rey extraterrestre"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057341",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Super Patata",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "El origen de Super Patata",
+        "Zort III, el rey extraterrestre",
+        "El mini-portal temporal"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057342",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057343",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057352",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1047628",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Super Patata",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El origen de Super Patata"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1010147",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Karen y Tom llevan dos años casados y parecen disfrutar de una vida tranquila. Sin embargo, Karen teme que alguien entre en su casa cuando están ausentes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1034657",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "El Mitchell’s Inn es un hotel apartado en el bosque al que acuden neoyorquinos en busca de descanso. Una tormenta y un corte de electricidad aíslan a sus huéspedes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1057322",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116057",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Los hermanos Dan, Catherine y Jenna mantienen una relación tensa con su padre, especialmente por cuestiones de dinero. La aparición de los cuerpos de sus padres sacude a la familia Merton.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1166323",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "William Wooler, médico y padre de familia, mantiene una relación secreta con Nora. El día en que ella la termina, William recibe una noticia sobre su hija Avery.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1190909",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "En Fairhill, una pequeña localidad tranquila de Vermont, la adolescente Diana Brewer aparece asesinada en un campo. Su muerte altera la vida de la comunidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762204",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un retrato de la vida en un barrio pobre de Calcuta a través de sus habitantes. La obra se inspira en personas y experiencias reales.",
+    "confidence": "high"
+  },
+  {
+    "id": "877456",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "La nube blanca",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "En el país de la nube blanca",
+        "La canción de los maoríes"
+      ],
+      "note": null
+    },
+    "synopsis": "Gloria, bisnieta de Gwyneira McKenzie, es enviada a un internado inglés para aprender buenos modales. Incapaz de adaptarse, se propone regresar a Nueva Zelanda.",
+    "confidence": "medium"
+  },
+  {
+    "id": "879383",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "La nube blanca",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En 1852, Helen y Gwyneira se conocen en el barco que las lleva a Nueva Zelanda. Su amistad perdura a pesar de las tensiones entre sus familias.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1074613",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "En 1944, Helena, huérfana de guerra, viaja a Nueva Zelanda. Al llegar descubre que está embarazada tras haber sufrido abusos durante la travesía.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023527",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050471",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050163",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1090004",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1158008",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "La veterinaria",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181786",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023558",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "El fuego",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En el siglo XIX, la familia de Ida se instala en un pueblo pesquero de Nueva Zelanda buscando una vida mejor. Casada contra su voluntad con un hombre brutal, Ida se siente infeliz en su nueva comunidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1177294",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "El fuego",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "La estación de las flores en llamas"
+      ],
+      "note": null
+    },
+    "synopsis": "En la Nueva Zelanda de 1863, Carol y Linda, hijas de Cat e Ida, miran al futuro con esperanza. La prosperidad de sus familias también despierta celos y críticas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1177354",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "El fuego",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "La estación de las flores en llamas",
+        "El rumor de la caracola"
+      ],
+      "note": null
+    },
+    "synopsis": "Aroha crece feliz en el orfanato que dirige su madre en la Nueva Zelanda del siglo XIX. A los catorce años sobrevive a un accidente de tren que transforma su vida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1057353",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1009039",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Millennium",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Los hombres que no amaban a las mujeres",
+        "La chica que soñaba con una cerilla y un bidón de gasolina"
+      ],
+      "note": null
+    },
+    "synopsis": "El tercer volumen de Millennium continúa la historia del periódico sueco y de quienes lo rodean. La narración sigue de cerca sus conflictos y las circunstancias de sus personajes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1203529",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181784",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1141869",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Beautiful",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034698",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181809",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1115986",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1194648",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El escritor repasa su trayectoria y las distintas raíces que han conformado su identidad. Evoca, entre otros recuerdos, a sus antepasados bretones y a su familia mauriciana.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1166350",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089995",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123149",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos",
+      "relatos"
+    ],
+    "saga": {
+      "name": "Arsène Lupin",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Arsène Lupin, caballero ladrón"
+      ],
+      "note": null
+    },
+    "synopsis": "Dos relatos enfrentan al ingenioso ladrón Arsène Lupin con Herlock Sholmès. El detective inglés es una parodia del personaje creado por Conan Doyle.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099054",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "relatos",
+      "clasicos"
+    ],
+    "saga": {
+      "name": "Arsène Lupin",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "El ingenioso ladrón Arsène Lupin protagoniza una colección de relatos ambientados en el París de la Belle Époque. Sus audacias desafían tanto a la policía como a la burguesía.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1115993",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140534",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "clasicos",
+      "relatos"
+    ],
+    "saga": {
+      "name": "Arsène Lupin",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Arsène Lupin, caballero ladrón"
+      ],
+      "note": null
+    },
+    "synopsis": "Dos relatos enfrentan al ingenioso ladrón Arsène Lupin con Herlock Sholmès. El detective inglés es una parodia del personaje creado por Conan Doyle.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1203487",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1136357",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050200",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1130864",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1194659",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1141868",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "Los años gloriosos",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Pierre Lemaitre inicia una nueva historia ambientada durante los años de prosperidad posteriores a la Segunda Guerra Mundial. El relato continúa su exploración literaria del siglo XX.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1007396",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084052",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Continúan las aventuras de Tim-21, un androide buscado por todos los gobiernos de la galaxia. Su viaje transcurre en un universo de ciencia ficción.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1061704",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "La capitana Telsa y el doctor Quon se preguntan cada vez más por Psius y el peligroso Tim-22. Sospechan que ambos trabajan en secreto para construir un ejército.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095549",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038714",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El chico escarabajo",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Darkus Cuttle tiene trece años y es hijo de un destacado científico. Cuando su padre desaparece misteriosamente en el museo de historia natural de Londres, el muchacho debe afrontar su ausencia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023434",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El chico escarabajo",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "El chico escarabajo"
+      ],
+      "note": null
+    },
+    "synopsis": "Darkus Cuttle regresa para vivir una nueva aventura relacionada con escarabajos y científicos. El joven ya ha pasado por la misteriosa desaparición de su padre en el museo de historia natural de Londres.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1187033",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "terror",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "A comienzos del siglo XX suceden hechos extraños en la Ópera de París. Un personaje que se hace llamar el fantasma ronda el teatro mientras crece la inquietud.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1144654",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una promesa une los destinos de tres mujeres en épocas y lugares distintos. La historia sigue a Judith en el París ocupado, a Jacobina en el Montreal de los años ochenta y a Béatrice en el Washington actual.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181696",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "La pianista virtuosa Elsa M. Anderson viaja de Atenas a Londres pasando por París. En su camino se cruza repetidamente con una desconocida que le resulta familiar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1050209",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086784",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1011998",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las crónicas de Narnia",
+      "pos": 1,
+      "total": 7,
+      "before": [],
+      "note": "Este volumen reúne los siete libros en orden cronológico."
+    },
+    "synopsis": "Los siete libros de las Crónicas de Narnia se reúnen en un solo volumen. La recopilación narra la creación de este mundo mágico y las aventuras que suceden en él.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095562",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128355",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "George F. Babbitt es un agente inmobiliario acomodado y aparentemente respetable. La novela satiriza el conformismo y las convenciones de la sociedad estadounidense.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023416",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023206",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "999395",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Emmie es tímida y le apasiona dibujar; Katie es popular, deportista y extrovertida. Sus caminos se cruzan y ambas están enamoradas del mismo chico.",
+    "confidence": "medium"
+  },
+  {
+    "id": "987229",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099078",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Al cumplir dieciséis años, las jóvenes son enviadas durante un año a un campamento en el bosque. Allí deben sobrevivir y, según la creencia de su comunidad, purificarse de una magia peligrosa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023552",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166347",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170099",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Tres niñas sobreviven a un accidente de avión y exploran una isla de vegetación exuberante. Allí encuentran flores parlantes y un pequeño gorila, entre otras criaturas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140547",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Kate Linville vuelve a su ciudad natal, Scarborough, como sargento detective. Poco después de su llegada, su superior Caleb Hale es suspendido tras una operación fallida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1166300",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103335",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": {
+      "name": "365 días",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Durante unas vacaciones en Sicilia, Laura siente que alguien la observa. Un día es secuestrada por el mafioso Massimo Torricelli, obsesionado con ella.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103336",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": {
+      "name": "365 días",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "365 días"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1089959",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": {
+      "name": "365 días",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "365 días",
+        "Aquel día"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140493",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Una novela de suspense ambientada en el mundo del periodismo de hace medio siglo. El racismo y los debates sociales forman parte de su telón de fondo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099116",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta obra ilustrada recorre los ritos y las creencias relacionados con la brujería y el ocultismo. El recorrido abarca desde la prehistoria hasta la época contemporánea.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1208159",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "Joana explora su identidad y su manera de estar en el mundo. La primera novela de Clarice Lispector sigue su búsqueda interior.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1207515",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una mujer comienza el día sola en su apartamento de Río tras la partida de su empleada doméstica. Al decidir limpiar la habitación de esta, se enfrenta a una experiencia inesperada.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1207516",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170107",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1186998",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103167",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1136380",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166306",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187016",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Una colonia de hormigas entra en la boca de un tiranosaurio para retirar un trozo de carne atrapado entre sus dientes. De ese encuentro nace una civilización basada en la colaboración entre ambas especies.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1170045",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Los tres cuerpos",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Durante la Revolución Cultural china, un proyecto científico entra en contacto con una civilización extraterrestre. Décadas después, una serie de acontecimientos desconcertantes plantea preguntas sobre el futuro de la humanidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1170021",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Los tres cuerpos",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "El problema de los tres cuerpos"
+      ],
+      "note": null
+    },
+    "synopsis": "La humanidad se prepara ante la amenaza de una invasión trisolari que podría llegar dentro de cuatro siglos. Las comunicaciones y los intercambios electrónicos de datos están intervenidos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1170035",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion"
+    ],
+    "saga": {
+      "name": "Los tres cuerpos",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "El problema de los tres cuerpos",
+        "El bosque oscuro"
+      ],
+      "note": null
+    },
+    "synopsis": "En el último volumen de la trilogía, la Tierra vive un periodo de prosperidad asociado a la tecnología extraterrestre. El futuro de la humanidad sigue ligado a su relación con los trisolari.",
+    "confidence": "medium"
+  }
+]

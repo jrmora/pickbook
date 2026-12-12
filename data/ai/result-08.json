@@ -1,0 +1,1341 @@
+[
+  {
+    "id": "1023480",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": {
+      "name": "La gente feliz lee y toma café",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "La gente feliz lee y toma café"
+      ],
+      "note": null
+    },
+    "synopsis": "Un año después de regresar de Irlanda, Diane ha dejado atrás su turbulenta relación con Edward. Decidida a reconstruir su vida en París, cuenta con la ayuda de Félix.",
+    "confidence": "high"
+  },
+  {
+    "id": "762099",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En el Madrid de la posguerra, un joven médico intenta continuar sus investigaciones en un ambiente de escasez y desigualdad. Su recorrido ofrece un retrato crítico de la sociedad española bajo el franquismo.",
+    "confidence": "high"
+  },
+  {
+    "id": "238755",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238720",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "762700",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "242836",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Única novela de José Martí, escritor comprometido con la construcción de una nación cubana. Su autor murió en la guerra de independencia de Cuba contra España.",
+    "confidence": "high"
+  },
+  {
+    "id": "762702",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023549",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207511",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207510",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "997353",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238767",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "763457",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "720641",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271098",
+    "category": "idiomas",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "862992",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un profesor de literatura española pasa dos años en Oxford. Allí observa una ciudad de intrigas y ambigüedades, aparentemente detenida en el tiempo.",
+    "confidence": "high"
+  },
+  {
+    "id": "863672",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una narración sobre el matrimonio y sus secretos. Explora las mentiras y lo que las parejas prefieren dejar sin decir.",
+    "confidence": "high"
+  },
+  {
+    "id": "889841",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Al regresar de vacaciones, la editora madrileña María Dolz descubre que una pareja ya no acude al café donde solía verla desayunar. Su felicidad compartida alegraba las mañanas de María.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207537",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1203510",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Javier Marías reúne retratos de escritores en lengua española. El libro nace como complemento de los perfiles de autores extranjeros que incluyó en Vidas escritas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "548354",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un hombre acude a una cita amorosa en Madrid que toma un giro inesperado. A partir de esa noche se ve envuelto en una exploración de secretos y responsabilidades.",
+    "confidence": "high"
+  },
+  {
+    "id": "550954",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762786",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "532107",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Catalina se casa muy joven con un influyente general en el México posrevolucionario. La novela sigue su búsqueda de autonomía en un mundo marcado por el poder y las convenciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "532106",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Catalina se casa muy joven con un influyente general en el México posrevolucionario. La novela sigue su búsqueda de autonomía en un mundo marcado por el poder y las convenciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "548242",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "983622",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Hisham Matar vuelve a Libia y busca respuestas sobre la desaparición de su padre, preso político bajo el régimen de Gadafi. Sus memorias entrelazan la historia familiar con la del país.",
+    "confidence": "high"
+  },
+  {
+    "id": "762155",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "958661",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271306",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1215206",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Durante unas vacaciones familiares, una mujer recibe una llamada urgente de su hermana. Esta ha atropellado a un hombre y teme acabar en prisión, lejos de su familia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1194654",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "Jen Brotherhood espera el regreso nocturno de su hijo Todd cuando lo ve apuñalar a un desconocido en plena calle. La policía se lleva al muchacho y las certezas de su madre quedan en entredicho.",
+    "confidence": "medium"
+  },
+  {
+    "id": "933586",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En la Australia de 1925, las hermanas Latimer viajan a Nueva Gales del Sur para formarse como enfermeras. Buscan así escapar de la austeridad de su padre y de la autoridad de su madre.",
+    "confidence": "medium"
+  },
+  {
+    "id": "560692",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257220",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Blake Porter pierde de pronto su trabajo como directivo de una empresa de marketing en Manhattan. Sin empleo, ya no puede hacer frente a la hipoteca de su nueva vivienda.",
+    "confidence": "medium"
+  },
+  {
+    "id": "967805",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "993996",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "671475",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238780",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238760",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "692275",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "770583",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "303865",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un poemario bilingüe en verso y en prosa que toma la naturaleza como tema principal. Sus imágenes recorren paisajes y fenómenos naturales.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762094",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762766",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Un extravagante viaje cósmico se desarrolla a finales del tercer milenio. La aventura sirve para mirar con ironía nuestro planeta contemporáneo.",
+    "confidence": "high"
+  },
+  {
+    "id": "762794",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Ambientada en Barcelona, la primera novela de Eduardo Mendoza retrata los ambientes anarquistas de la ciudad. Recurre a la intriga policial para narrar hechos históricos.",
+    "confidence": "high"
+  },
+  {
+    "id": "762090",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "humor"
+    ],
+    "saga": {
+      "name": "El detective anónimo",
+      "pos": 3,
+      "total": 5,
+      "before": [
+        "El misterio de la cripta embrujada",
+        "El laberinto de las aceitunas"
+      ],
+      "note": "Las investigaciones son independientes, pero comparten protagonista."
+    },
+    "synopsis": "El protagonista y narrador de El misterio de la cripta embrujada y El laberinto de las aceitunas regresa en otra investigación. La novela mezcla intriga policial con humor burlesco y grotesco.",
+    "confidence": "high"
+  },
+  {
+    "id": "238714",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "271275",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1207553",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Jorge Macías, apodado el Europeo, es un pistolero al servicio del gobierno que elimina a enemigos del sistema. Al final del sexenio se queda sin trabajo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "967895",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Crónicas lunares",
+      "pos": 4,
+      "total": 5,
+      "before": [
+        "Cinder",
+        "Scarlet",
+        "Cress"
+      ],
+      "note": "Es una precuela publicada entre Cress y Winter."
+    },
+    "synopsis": "La historia se centra en la infancia y juventud de Levana, reina de los Lunaris. Explora el pasado de la antagonista que aparece en los primeros libros de Crónicas lunares.",
+    "confidence": "high"
+  },
+  {
+    "id": "967893",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Crónicas lunares",
+      "pos": 1,
+      "total": 5,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Una pandemia de letumosis asola la Tierra desde hace doce años. Cinder, una cíborg rechazada por su madrastra, ve cómo su hermana se contagia.",
+    "confidence": "high"
+  },
+  {
+    "id": "967894",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Crónicas lunares",
+      "pos": 3,
+      "total": 5,
+      "before": [
+        "Cinder",
+        "Scarlet"
+      ],
+      "note": null
+    },
+    "synopsis": "Cinder y sus amigos intentan impedir la boda del emperador Kaito con la reina lunar Levana. Para lograrlo necesitan la ayuda de Cress, una experta en informática.",
+    "confidence": "high"
+  },
+  {
+    "id": "766845",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Crepúsculo",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Tras el nuevo matrimonio de su madre, Bella Swan se muda de Phoenix a Forks para vivir con su padre. En la pequeña y lluviosa ciudad conocerá a Edward.",
+    "confidence": "high"
+  },
+  {
+    "id": "766846",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Crepúsculo",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "Crepúsculo"
+      ],
+      "note": null
+    },
+    "synopsis": "Bella lleva seis meses enamorada de Edward y sigue fascinada por su belleza sobrenatural. La certeza de que él no cambiará suscita nuevas inquietudes en su relación.",
+    "confidence": "high"
+  },
+  {
+    "id": "743593",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Crepúsculo",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "Crepúsculo",
+        "Luna nueva"
+      ],
+      "note": null
+    },
+    "synopsis": "Bella se siente cada vez más dividida entre Edward y Jacob. Mientras su padre sigue enfrentado a Edward, Jacob permanece a su lado como amigo.",
+    "confidence": "high"
+  },
+  {
+    "id": "766844",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Crepúsculo",
+      "pos": 4,
+      "total": 4,
+      "before": [
+        "Crepúsculo",
+        "Luna nueva",
+        "Eclipse"
+      ],
+      "note": null
+    },
+    "synopsis": "Tras sopesar los argumentos de Rosalie y Jacob, Bella decide casarse con Edward. La pareja se prepara para dar ese paso.",
+    "confidence": "high"
+  },
+  {
+    "id": "654324",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "654325",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "688675",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "537680",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762787",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "538719",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "770610",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257177",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En un parque de Tokio aparece un brazo desmembrado. El hallazgo da comienzo a una investigación policial sobre un crimen perturbador.",
+    "confidence": "medium"
+  },
+  {
+    "id": "694317",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "862982",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Tres metros sobre el cielo",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Babi y Step pertenecen a mundos muy distintos de la Roma juvenil. Su encuentro da comienzo a una historia de amor y descubrimiento.",
+    "confidence": "high"
+  },
+  {
+    "id": "1203523",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762097",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254523",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una guía para madres millennials que buscan información y apoyo compartido. Aborda el embarazo, el parto y el cuidado del recién nacido.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762785",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Don Juan seduce y engaña a mujeres mientras desafía las normas sociales y religiosas. La obra teatral sigue sus encuentros y las consecuencias de su conducta.",
+    "confidence": "high"
+  },
+  {
+    "id": "1215208",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1207517",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "La conquista de Nápoles, la lucha contra la Inquisición y la peste en España sirven de marco a esta novela histórica. En ella resuena la determinación de imprimir libros pese a la censura.",
+    "confidence": "medium"
+  },
+  {
+    "id": "986716",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de obras del pintor francés Claude Monet. Reúne pinturas de una figura central del impresionismo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1215216",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "686941",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un poemario amoroso en el que el agua ocupa un lugar central. Sus versos evocan estanques, pozos y cuerpos ligados al elemento líquido.",
+    "confidence": "medium"
+  },
+  {
+    "id": "276547",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "922665",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "989565",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "790546",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "724596",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "719302",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762210",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762138",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "276544",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177279",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238754",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "671939",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este poemario es una oda al silencio y a la experiencia de existir en él. Sus versos también reflexionan sobre la historia personal y las turbulencias de la narración.",
+    "confidence": "medium"
+  },
+  {
+    "id": "766758",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "987304",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un muchacho que crece sin madre se enamora poco a poco de su joven madrastra. La historia aborda ese sentimiento con poesía y contención.",
+    "confidence": "high"
+  },
+  {
+    "id": "1204050",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762878",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un viajero describe la organización social y política de la isla imaginaria de Utopía. Tomás Moro utiliza ese mundo para reflexionar sobre la sociedad y el poder.",
+    "confidence": "high"
+  },
+  {
+    "id": "283535",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "717308",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271243",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "770604",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103158",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una niña percibe el mundo de forma distinta y trata de comprender su lugar en él. La novela aborda la identidad, las emociones y las relaciones familiares.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1257225",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Desde París, Lina recuerda las vidas de tres mujeres en la conservadora ciudad de Barranquilla. Sus historias transcurren entre fiestas del club social y paseos a Puerto Colombia.",
+    "confidence": "high"
+  },
+  {
+    "id": "542418",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "942300",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Un cineasta prepara una película sobre un suicidio ocurrido en 1924. Setenta y cinco años después, busca información en la única testigo superviviente.",
+    "confidence": "high"
+  },
+  {
+    "id": "770584",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283537",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "958310",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Yo antes de ti",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Louisa Clark empieza a trabajar cuidando a Will Traynor, cuya vida cambió tras un accidente. Su relación desafía las expectativas de ambos.",
+    "confidence": "high"
+  },
+  {
+    "id": "967874",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Yo antes de ti",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Yo antes de ti"
+      ],
+      "note": null
+    },
+    "synopsis": "Lou deja su ciudad natal y se instala en Londres, lejos de las críticas que recibe por haber ayudado a Will. Allí intenta afrontar el duelo y la última voluntad de este.",
+    "confidence": "high"
+  },
+  {
+    "id": "978509",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "En la Francia ocupada durante la Primera Guerra Mundial, Sophie intenta proteger lo que le queda de su vida junto a su marido ausente. Décadas después, un retrato vinculado a ella llega a manos de Liv.",
+    "confidence": "high"
+  },
+  {
+    "id": "238814",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "889022",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "El autor relata su encuentro con un vidente en Montségur, en los Pirineos franceses. Bajo su orientación emprende un camino espiritual y explora durante tres años el don de la sanación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "968670",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una monografía dedicada al pintor noruego Edvard Munch. Presenta su obra y su importancia como precursor del expresionismo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "539950",
+    "category": "idiomas",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "539933",
+    "category": "idiomas",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "992136",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": {
+      "name": "1Q84",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Este volumen reúne los libros 1 y 2."
+    },
+    "synopsis": "En Tokio, Aomame y Tengo comienzan a advertir que la realidad que conocen ha cambiado. Sus historias se desarrollan en un inquietante mundo que Aomame llama 1Q84.",
+    "confidence": "high"
+  },
+  {
+    "id": "256873",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "662385",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "558370",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762129",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una breve novela de aventuras y amor en torno al barco del título. El destino de la historia amorosa depende de una travesía incierta.",
+    "confidence": "medium"
+  },
+  {
+    "id": "762756",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "670503",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "276549",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "1257205",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un libro ilustrado infantil celebra la magia del fútbol. Sus páginas están dirigidas a pequeños aficionados a este deporte.",
+    "confidence": "medium"
+  },
+  {
+    "id": "273712",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "978543",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "871750",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "815117",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una periodista intenta reconstruir la vida de Amelia Garayoa a través de testimonios y viajes. La investigación la conduce a algunos de los acontecimientos decisivos del siglo XX.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257210",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1215161",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "low"
+  },
+  {
+    "id": "763545",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "971075",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido ilustrado por el art nouveau y sus manifestaciones en distintas artes. Examina arquitectura, pintura, escultura, artes gráficas y decoración.",
+    "confidence": "medium"
+  },
+  {
+    "id": "238816",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "741804",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "561217",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  }
+]

@@ -1,0 +1,1607 @@
+[
+  {
+    "id": "1095534",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283446",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1103136",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1186333",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido por algunas de las pinturas más célebres del Museo del Louvre. Entre las obras presentadas figuran la Gioconda y La balsa de la Medusa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023567",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una joven periodista y una mujer mayor se conocen alrededor de una piscina pública amenazada de cierre. Su amistad crece mientras la comunidad se moviliza para salvarla.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023409",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Julian es un chico popular de la escuela que trata con crueldad a un compañero al que llama «el monstruo». Esta historia ofrece una mirada a su comportamiento y a sus relaciones con los demás.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103806",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Christopher es el amigo más antiguo de Auggie, pero se mudó años atrás. La distancia y las burlas dificultan cada vez más que mantengan su amistad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166339",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1096021",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Mucho antes de convertirse en un famoso ladrón de guante blanco, Arsène Lupin ya es conocido en el París criminal. Con solo catorce años demuestra su ingenio en una nueva aventura.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1039784",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084132",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Jordi Viassolo se queda al frente de una agencia de detectives barcelonesa durante el verano. Lo que prometía ser un agosto tranquilo cambia cuando aparece un caso inesperado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184462",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061713",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "terror"
+    ],
+    "saga": {
+      "name": "La nación de las bestias",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099123",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "aventura"
+    ],
+    "saga": {
+      "name": "La nación de las bestias",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El señor del Sabbath"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023498",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un joven trabaja junto a un maestro pocero en las afueras de Estambul y se siente atraído por una misteriosa mujer pelirroja. Su experiencia evocará viejos relatos sobre padres e hijos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1035880",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un poeta regresa de Alemania y viaja a una ciudad de Anatolia para investigar los suicidios de varias jóvenes que llevan velo. La proximidad de las elecciones agita una comunidad atravesada por tensiones políticas y religiosas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128314",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Rose, una joven bióloga, investiga entre París y Nueva York una luciérnaga con posibles aplicaciones médicas. Aunque conoce muy bien la reproducción de los insectos, su propia vida sentimental le plantea dificultades.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181772",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "El joven sacerdote Julián llega a una casa señorial de la Galicia rural. Allí descubre un mundo marcado por la decadencia de la aristocracia y las relaciones de poder.",
+    "confidence": "high"
+  },
+  {
+    "id": "1169997",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Crystal Bloom",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Orlaith sobrevivió siendo bebé a una matanza y desde entonces vive recluida en el Castillo Negro. Su cercanía a Rhordyn despierta sentimientos y preguntas en una vida marcada por el aislamiento.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181792",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Crystal Bloom",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Un pétalo de sangre y cristal"
+      ],
+      "note": null
+    },
+    "synopsis": "Para proteger al pueblo de Ocruth de las bestias que asolan el continente, Orlaith acepta unirse a Cainon. La tensión entre sus decisiones y las intenciones de Rhordyn amenaza con desencadenar una guerra.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181698",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "La caída lunar",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099110",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140497",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "historica"
+    ],
+    "saga": {
+      "name": "El radiante emperador",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En la China de 1345, una familia hambrienta recibe predicciones muy distintas para sus hijos: la grandeza para Chongba y la nada para su hermana Zhu. La violencia irrumpe en el pueblo y altera el curso de sus vidas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103134",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Rosa Parks recuerda su trayectoria personal y su compromiso con los derechos civiles. La activista relata también su lucha por la igualdad racial en Estados Unidos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1099611",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181804",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1143579",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este volumen reúne doce poemas inéditos escritos en un español deliberadamente aproximado. Incluye también su traducción en prosa italiana y presenta los errores como parte del proyecto expresivo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1004984",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "999394",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038711",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038712",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1119063",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Alex Cross vuelve a su ciudad natal en Carolina del Norte por primera vez en treinta y cinco años. La acusación de asesinato contra su primo lo enfrenta también a recuerdos dolorosos de su infancia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1123165",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Max Einstein",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Max Einstein es una huérfana de doce años que vive con personas sin hogar en un establo de Central Park. Su extraordinario talento para las ciencias la distingue y la lleva a afrontar nuevos desafíos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1128344",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Max Einstein",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Un experimento genial"
+      ],
+      "note": null
+    },
+    "synopsis": "Max Einstein es una huérfana de doce años con una capacidad extraordinaria para las ciencias. Sus aventuras ponen a prueba su creatividad y su ingenio para resolver problemas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1011393",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1011392",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1119030",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un tiroteo en un parque de Washington resulta ser algo más que una disputa entre conductores. Alex Cross investiga las inquietantes conexiones del caso con el asesinato de su antiguo jefe.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1074611",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Un novelista argentino, celoso e hipocondríaco, llega a una residencia para jóvenes escritores en Saint-Nazaire. Allí lo esperan el mal tiempo y una experiencia cada vez más inquietante.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023461",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En una cárcel sudamericana conviven presos, guardianes, traficantes y numerosos personajes ligados al penal. El miedo y las tensiones atraviesan la vida de esta comunidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1166361",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283409",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283416",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "990822",
+    "category": "religion",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1103150",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Elin Warner",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "La inspectora Elin Warner acude a celebrar el compromiso de su hermano en un antiguo sanatorio convertido en hotel de lujo. Enclavado en los Alpes suizos, el lugar pronto se vuelve inquietante.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044399",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Al acercarse a los cincuenta, Kate Reddy afronta cambios hormonales y conflictos familiares. Después de una larga pausa, vuelve al trabajo mientras su vida personal se complica.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140479",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050174",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Max y la pandilla medieval",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Max acompaña de pueblo en pueblo a su tío Boderic, un trovador pacifista. Juntos recorren un mundo medieval donde los encuentros con bandidos no son infrecuentes.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1186989",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1007390",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044392",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1009655",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1119056",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023453",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Pax de Sara Pennypacker",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Cuando su padre se alista para la guerra, Peter se ve obligado a abandonar a Pax, el zorro al que ha criado desde pequeño. La separación pone a prueba el vínculo entre el niño y su amigo animal.",
+    "confidence": "high"
+  },
+  {
+    "id": "1169983",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099151",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Un beso en París",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Anna, una tímida adolescente estadounidense, debe pasar su último curso en un internado de París. Lejos de su familia y sus amigos, afronta una ciudad y un idioma nuevos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190917",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084212",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El cartero del espacio",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El cartero del espacio"
+      ],
+      "note": null
+    },
+    "synopsis": "Un cartero espacial acostumbrado a la rutina recibe un encargo fuera de lo habitual. Su jefe lo envía a recorrer distintos rincones de la galaxia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1116054",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Violette cuida un cementerio y recibe a visitantes habituales y ocasionales en su caseta. Entre café, risas y lágrimas, las historias de quienes pasan por allí se cruzan con la suya.",
+    "confidence": "high"
+  },
+  {
+    "id": "1058771",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1038735",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "La enfermera Hester Monk y su marido William, jefe de la policía fluvial, se enfrentan a dos científicos que han recurrido al crimen en nombre de la medicina. Su investigación los conduce a una lucha desesperada en el Londres victoriano.",
+    "confidence": "medium"
+  },
+  {
+    "id": "983616",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Thomas Pitt recibe el encargo de proteger a Sofia Delacruz, una inglesa que ha fundado una controvertida secta en España. Cuando ella desaparece, otras personas también emprenden su búsqueda.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1207558",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061722",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "651557",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Anthony Phelps celebra en estos poemas a la «Mujer América». Su escritura reúne la fuerza y la sensualidad características de su obra.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023563",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Una visita al zoológico se convierte en una pesadilla para Lincoln, un niño de cuatro años, y su madre. Atrapados en una situación peligrosa, ambos tendrán que encontrar la forma de sobrevivir.",
+    "confidence": "high"
+  },
+  {
+    "id": "1101507",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta recopilación reúne los textos escritos por Pablo Picasso entre 1935 y 1959. Poemas, obras teatrales, diarios y cartas ofrecen una mirada a su personalidad y su trayectoria.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1158005",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Hannah Pick-Goslar recuerda su infancia y su amistad con Ana Frank. Superviviente del Holocausto, relata también la deportación y sus vivencias durante la guerra.",
+    "confidence": "high"
+  },
+  {
+    "id": "1047645",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Hombre perro"
+      ],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": "Jorge y Berto son dos amigos que crean juntos un cómic sobre un policía y su perro. Sus historias dan lugar a las aventuras de un singular superpolicía.",
+    "confidence": "high"
+  },
+  {
+    "id": "1047663",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": "Jorge y Berto son dos amigos que crean juntos un cómic sobre un policía y su perro. Sus historias dan lugar a las aventuras de un singular superpolicía.",
+    "confidence": "high"
+  },
+  {
+    "id": "1047664",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Hombre perro",
+        "Hombre perro se desata"
+      ],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": "Jorge y Berto son dos amigos que crean juntos un cómic sobre un policía y su perro. Sus historias dan lugar a las aventuras de un singular superpolicía.",
+    "confidence": "high"
+  },
+  {
+    "id": "1089950",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El club de cómics de Supergatito",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Un club de cómics reúne a jóvenes creadores dispuestos a contar sus propias historias. Esta aventura celebra la perseverancia y la práctica como medios para desarrollar el talento.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1123099",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El club de cómics de Supergatito",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El club de cómics del SuperGatito"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1136377",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El club de cómics de Supergatito",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El club de cómics del SuperGatito",
+        "El club de cómics de Supergatito: perspectivas"
+      ],
+      "note": null
+    },
+    "synopsis": "Supergatito y Maya enseñan a una clase de jóvenes ranas a crear cómics. Las ideas de los pequeños artistas dan lugar a nuevas aventuras en el club.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1174011",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "El club de cómics de Supergatito",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "El club de cómics del SuperGatito",
+        "El club de cómics de Supergatito: perspectivas",
+        "El Club de Cómics de Supergatito: A propósito"
+      ],
+      "note": null
+    },
+    "synopsis": "Supergatito y Maya ayudan a un grupo de jóvenes ranas a aprender el arte de crear cómics. Los hermanos comparten sus historias y su creatividad en el club.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1054161",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 6,
+      "total": null,
+      "before": [
+        "Hombre perro",
+        "Hombre perro se desata",
+        "Historia de dos gatitos",
+        "Hombre Perro y Supergatito",
+        "El señor de las pulgas"
+      ],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1076754",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 8,
+      "total": null,
+      "before": [
+        "Hombre perro",
+        "Hombre perro se desata",
+        "Historia de dos gatitos",
+        "Hombre Perro y Supergatito",
+        "El señor de las pulgas",
+        "La pelea de la selva",
+        "Hombre Perro por quien rueda la pelota"
+      ],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": "Jorge y Berto son dos amigos que crean juntos un cómic sobre un policía y su perro. Sus historias dan lugar a las aventuras de un singular superpolicía.",
+    "confidence": "high"
+  },
+  {
+    "id": "1095514",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 9,
+      "total": null,
+      "before": [
+        "Hombre perro",
+        "Hombre perro se desata",
+        "Historia de dos gatitos",
+        "Hombre Perro y Supergatito",
+        "El señor de las pulgas",
+        "La pelea de la selva",
+        "Hombre Perro por quien rueda la pelota",
+        "Atrapa-22"
+      ],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1187039",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 12,
+      "total": null,
+      "before": [
+        "Hombre perro",
+        "Hombre perro se desata",
+        "Historia de dos gatitos",
+        "Hombre Perro y Supergatito",
+        "El señor de las pulgas",
+        "La pelea de la selva",
+        "Hombre Perro por quien rueda la pelota",
+        "Atrapa-22",
+        "Churre y castigo",
+        "Cumbres maternales",
+        "Hombre Perro. Veinte mil pulgas de viaje en submarino"
+      ],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": "Jorge y Berto son dos amigos que crean juntos un cómic sobre un policía y su perro. Sus historias dan lugar a las aventuras de un singular superpolicía.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044844",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "Hombre perro",
+        "Hombre perro se desata",
+        "Historia de dos gatitos",
+        "Hombre Perro y Supergatito"
+      ],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": "Jorge y Berto son dos amigos que crean juntos un cómic sobre un policía y su perro. Sus historias dan lugar a las aventuras de un singular superpolicía.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110707",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 10,
+      "total": null,
+      "before": [
+        "Hombre perro",
+        "Hombre perro se desata",
+        "Historia de dos gatitos",
+        "Hombre Perro y Supergatito",
+        "El señor de las pulgas",
+        "La pelea de la selva",
+        "Hombre Perro por quien rueda la pelota",
+        "Atrapa-22",
+        "Churre y castigo"
+      ],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "997961",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Hombre perro"
+      ],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": "Jorge y Berto son dos amigos que crean juntos un cómic sobre un policía y su perro. Sus historias dan lugar a las aventuras de un singular superpolicía.",
+    "confidence": "high"
+  },
+  {
+    "id": "1013919",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Hombre perro",
+        "Hombre perro se desata"
+      ],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": "Jorge y Berto son dos amigos que crean juntos un cómic sobre un policía y su perro. Sus historias dan lugar a las aventuras de un singular superpolicía.",
+    "confidence": "high"
+  },
+  {
+    "id": "1030927",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Hombre perro",
+        "Hombre perro se desata",
+        "Historia de dos gatitos"
+      ],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": "Jorge y Berto son dos amigos que crean juntos un cómic sobre un policía y su perro. Sus historias dan lugar a las aventuras de un singular superpolicía.",
+    "confidence": "high"
+  },
+  {
+    "id": "1069086",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 7,
+      "total": null,
+      "before": [
+        "Hombre perro",
+        "Hombre perro se desata",
+        "Historia de dos gatitos",
+        "Hombre Perro y Supergatito",
+        "El señor de las pulgas",
+        "La pelea de la selva"
+      ],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": "Jorge y Berto son dos amigos que crean juntos un cómic sobre un policía y su perro. Sus historias dan lugar a las aventuras de un singular superpolicía.",
+    "confidence": "high"
+  },
+  {
+    "id": "1163048",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 11,
+      "total": null,
+      "before": [
+        "Hombre perro",
+        "Hombre perro se desata",
+        "Historia de dos gatitos",
+        "Hombre Perro y Supergatito",
+        "El señor de las pulgas",
+        "La pelea de la selva",
+        "Hombre Perro por quien rueda la pelota",
+        "Atrapa-22",
+        "Churre y castigo",
+        "Cumbres maternales"
+      ],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": "Jorge y Berto son dos amigos que crean juntos un cómic sobre un policía y su perro. Sus historias dan lugar a las aventuras de un singular superpolicía.",
+    "confidence": "high"
+  },
+  {
+    "id": "1197621",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Hombre Perro",
+      "pos": 13,
+      "total": null,
+      "before": [
+        "Hombre perro",
+        "Hombre perro se desata",
+        "Historia de dos gatitos",
+        "Hombre Perro y Supergatito",
+        "El señor de las pulgas",
+        "La pelea de la selva",
+        "Hombre Perro por quien rueda la pelota",
+        "Atrapa-22",
+        "Churre y castigo",
+        "Cumbres maternales",
+        "Hombre Perro. Veinte mil pulgas de viaje en submarino",
+        "El despeluzado escarlata"
+      ],
+      "note": "También se publica en español con el nombre de Policán."
+    },
+    "synopsis": "Jorge y Berto son dos amigos que crean juntos un cómic sobre un policía y su perro. Sus historias dan lugar a las aventuras de un singular superpolicía.",
+    "confidence": "high"
+  },
+  {
+    "id": "1128252",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1162975",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170058",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "La noche y su luna",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Nox y Amaris, dos jóvenes de ascendencia humana y feérica, crecen juntas en un orfanato. Inseparables, se prometen encontrar una vida lejos de aquel lugar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1170096",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "La noche y su luna",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La noche y su luna"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1047794",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una guía dirigida a jóvenes que propone estrategias para responder al sexismo. Ofrece consejos para defenderse verbalmente tanto en la escuela como en la vida cotidiana.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1184460",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1086781",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140480",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Tras salir de prisión, Inés intenta rehacer su vida y emprende un negocio junto a una amiga. Una propuesta inesperada las involucra en una nueva situación cargada de dilemas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181749",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Elena, una mujer con párkinson, busca respuestas tras la muerte de su hija. La novela utiliza la investigación para reflexionar sobre la vulnerabilidad, los prejuicios y la condición femenina.",
+    "confidence": "high"
+  },
+  {
+    "id": "1197582",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1140526",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Al buscar un bolígrafo en el maletín de su marido, una mujer encuentra un corazón dibujado con pintalabios y firmado «Tuya». El hallazgo altera su visión del matrimonio y de su vida familiar.",
+    "confidence": "high"
+  },
+  {
+    "id": "1110691",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166332",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Esther Greenwood, de diecinueve años, llega a Nueva York como ganadora de un concurso de una revista. Entre fiestas y expectativas, empieza a sentir una creciente distancia respecto al mundo que la rodea.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194656",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1063760",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "clasicos",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Arthur Gordon Pym emprende una aventura marítima marcada por la inquietud y lo fantástico. Su relato de viaje se adentra en situaciones cada vez más amenazantes.",
+    "confidence": "high"
+  },
+  {
+    "id": "1163043",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "terror",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1095565",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1022069",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un panorama ilustrado de tendencias en arquitectura y decoración de interiores. Recorre entradas, baños, cocinas, comedores, salones y dormitorios como fuente de inspiración.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1050197",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023496",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "humor",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1130867",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Abad y Barroso",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190898",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166399",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": {
+      "name": "Julio César",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Roma soy yo"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099131",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Peter Els, compositor septuagenario, se convierte en sospechoso de terrorismo tras una infección bacteriológica en un hospital de Alabama. En vez de entregarse a la policía, decide huir.",
+    "confidence": "medium"
+  },
+  {
+    "id": "240921",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1115991",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023566",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084199",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023482",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177291",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099091",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Las invasiones Nahx",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Oscuro amanece rojo"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181701",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1112245",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023442",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "El agente Pendergast viaja con Constance Greene a un pueblo de Massachusetts para investigar el robo de una colección de vinos. En la bodega del propietario encuentran algo que transforma el caso.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140517",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Nora Kelly",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Un historiador contacta con la arqueóloga Nora Kelly para localizar el campamento perdido de la expedición Donner. El lugar, desaparecido desde 1847, podría ocultar un tesoro.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1144637",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Molly Gray",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Molly Gray trabaja como camarera de pisos en el Regency Grand Hotel y aprecia el orden por encima de todo. Su rutina cambia cuando descubre a un huésped poderoso muerto en una habitación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190902",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Molly Gray",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La camarera"
+      ],
+      "note": null
+    },
+    "synopsis": "Molly Gray trabaja en el hotel Regency Grand cuando el famoso escritor J. D. Grimthorpe cae muerto en el salón de té. La camarera se embarca en una nueva investigación para esclarecer lo ocurrido.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1174051",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En 1910, el millonario estadounidense Archibald Winter toma una decisión radical al saber que padece una enfermedad incurable. Sus tres hijos, que apenas le han prestado atención, quedan fuera de la herencia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "984534",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1083969",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Dos hombres comparten celda en una prisión argentina. Mientras uno relata películas al otro, ambos establecen una relación que desafía sus diferencias.",
+    "confidence": "high"
+  },
+  {
+    "id": "1181742",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Las investigadoras Mara Rais y Eva Croce son destinadas a Cagliari para esclarecer una serie de asesinatos rituales de jóvenes. La aparición de una nueva víctima las enfrenta a un caso que lleva décadas golpeando Cerdeña.",
+    "confidence": "medium"
+  },
+  {
+    "id": "999028",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El libro de la oscuridad",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Malcolm, de once años, vive cerca de una posada donde escucha las aventuras de los viajeros. Cuando la pequeña Lyra atrae la atención de personas peligrosas, se ve envuelto en acontecimientos extraordinarios.",
+    "confidence": "high"
+  },
+  {
+    "id": "1066894",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "El libro de la oscuridad",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La bella salvaje"
+      ],
+      "note": null
+    },
+    "synopsis": "Lyra Belacqua tiene veinte años y su pensamiento racional ha ido desplazando a su imaginación. Esa transformación provoca tensiones con su daimon y la impulsa a afrontar nuevas preguntas.",
+    "confidence": "high"
+  },
+  {
+    "id": "993993",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La materia oscura",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Lyra ha pasado sus once años en un colegio de Oxford y siente curiosidad por los proyectos de exploración de otros mundos de Lord Asriel. La desaparición de niños la lleva a emprender una peligrosa aventura hacia el norte.",
+    "confidence": "high"
+  }
+]

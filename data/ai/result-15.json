@@ -1,0 +1,1592 @@
+[
+  {
+    "id": "1054223",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": {
+      "name": "El cuento de la criada",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "El cuento de la criada"
+      ],
+      "note": null
+    },
+    "synopsis": "Años después de los acontecimientos de El cuento de la criada, tres mujeres cuentan sus experiencias en Gilead y fuera de sus fronteras. Sus testimonios iluminan las tensiones de una sociedad teocrática.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103095",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": {
+      "name": "MaddAddam",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Oryx y Crake"
+      ],
+      "note": null
+    },
+    "synopsis": "En un futuro marcado por la devastación ecológica, dos mujeres intentan sobrevivir a una catástrofe. Sus recuerdos revelan la vida de los Jardineros de Dios y el mundo que las rodeaba.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103148",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": {
+      "name": "MaddAddam",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Oryx y Crake",
+        "El año del diluvio"
+      ],
+      "note": null
+    },
+    "synopsis": "Los supervivientes de una catástrofe global tratan de reconstruir una comunidad en un entorno transformado. Sus historias se entrelazan con las de los crakers y los miembros del grupo MaddAddam.",
+    "confidence": "high"
+  },
+  {
+    "id": "1091465",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": {
+      "name": "El cuento de la criada",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En una sociedad represiva y obsesionada con la natalidad, las mujeres son sometidas a rígidas normas. La novela explora las consecuencias del puritanismo y el fundamentalismo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1177293",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166389",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una anciana recuerda la vida de dos hermanas nacidas en una rica familia industrial de Ontario. Su relato va desvelando las circunstancias trágicas que marcaron sus destinos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1187008",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Quince relatos exploran el duelo, la pareja y la memoria. También abordan la audacia y los vínculos familiares.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1207484",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123122",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": {
+      "name": "MaddAddam",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En un futuro cercano, Margaret Atwood imagina una sociedad distópica marcada por la ingeniería genética. La novela explora ese mundo y sus inquietantes posibilidades.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1136387",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una pintora regresa a Toronto, su ciudad natal, y descubre cuánto ha cambiado. El viaje la lleva a recordar episodios de su vida, especialmente de su infancia.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1037534",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1130788",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128320",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": {
+      "name": "Los Florio",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Los leones de Sicilia"
+      ],
+      "note": null
+    },
+    "synopsis": "Ignazio Florio abandona Palermo y viaja por Roma y las cortes europeas mientras amplía sus negocios. La siguiente generación hereda un imperio familiar atravesado por nuevas tensiones.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023998",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1159344",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074595",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Elizabeth Bennet conoce al orgulloso señor Darcy en una sociedad marcada por las convenciones y el matrimonio. Sus encuentros ponen a prueba sus primeras impresiones y sus prejuicios.",
+    "confidence": "high"
+  },
+  {
+    "id": "1069117",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Elizabeth Bennet conoce al orgulloso señor Darcy en una sociedad marcada por las convenciones y el matrimonio. Sus encuentros ponen a prueba sus primeras impresiones y sus prejuicios.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084165",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Emma Woodhouse vive con su padre y se propone dirigir la vida sentimental de quienes la rodean. Su protegida Harriet es una de las primeras en recibir sus consejos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1166383",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Fanny Price crece en la residencia de sus acomodados parientes, los Bertram. Allí observa las diferencias de clase y las complejas relaciones de la familia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1194773",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Dos hermanas de temperamentos muy distintos afrontan sus relaciones y su futuro. Jane Austen contrapone sus maneras de sentir y de enfrentarse a las convenciones sociales.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1169988",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Dyja pertenece a una estirpe de comadronas islandesas. Al recoger pensamientos y testimonios, continúa el trabajo iniciado por su tía abuela Fifa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1186229",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una presentación de algunas de las pinturas más célebres del Museo de Orsay. El recorrido incluye obras de Renoir, Cézanne, Gauguin y Fantin-Latour.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1007406",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La reina roja",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "La reina roja",
+        "La espada de cristal"
+      ],
+      "note": null
+    },
+    "synopsis": "Mare vive en una sociedad dividida según el color de la sangre. En ese mundo, los plateados constituyen la élite y ejercen el poder sobre los rojos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044349",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La reina roja",
+      "pos": 4,
+      "total": 4,
+      "before": [
+        "La reina roja",
+        "La espada de cristal",
+        "La jaula del rey"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095539",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La reina roja",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Mare, de diecisiete años, vive en una sociedad dividida según el color de la sangre. Los plateados forman la élite, mientras los rojos ocupan una posición subordinada.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1084058",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "La reina roja",
+      "pos": 5,
+      "total": null,
+      "before": [
+        "La reina roja",
+        "La espada de cristal",
+        "La jaula del rey",
+        "Tormenta de guerra"
+      ],
+      "note": "Recopilación de relatos complementarios a la serie principal."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1066905",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "283426",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034701",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034727",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1171348",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023500",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1116031",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Ulysses Moore",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "La puerta del tiempo"
+      ],
+      "note": null
+    },
+    "synopsis": "Jason, Julia y Rick cruzan la misteriosa puerta de Villa Argo. Su aventura los conduce al antiguo Egipto y al país de Punt.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1116030",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Ulysses Moore",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "La puerta del tiempo",
+        "La tienda de los mapas olvidados"
+      ],
+      "note": null
+    },
+    "synopsis": "Tras regresar de Egipto, Rick y Jason cuentan a Julia sus aventuras en el país de Punt. También deben explicarle que Olivia Newton les ha robado un misterioso mapa.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1034654",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Juan Salvador es una gaviota que no se conforma con volar solo para buscar alimento. Su pasión es ir cada vez más alto y más rápido, aunque las demás gaviotas no lo comprendan.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1026859",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Ove es un hombre viudo y testarudo, apegado a sus rutinas. La llegada de nuevos vecinos altera su vida cotidiana.",
+    "confidence": "high"
+  },
+  {
+    "id": "1095503",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un atraco fallido desemboca en una toma de rehenes durante la visita a un apartamento. Entre los presentes hay una pareja de jubilados, una mujer adinerada y un agente inmobiliario.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1197629",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Beartown",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Beartown"
+      ],
+      "note": null
+    },
+    "synopsis": "La comunidad de Ursa sigue conmocionada por un hecho irreparable ocurrido en primavera. Las amistades se han roto y sus habitantes se han dividido en bandos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1197630",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Beartown",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En la pequeña ciudad sueca de Ursa, el equipo juvenil de hockey se prepara para un partido decisivo. La vida de la comunidad gira en torno al deporte y a sus jóvenes jugadores.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1197627",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": {
+      "name": "Beartown",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Beartown",
+        "Nosotros contra todos"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074617",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181810",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1076771",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1187010",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1136373",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Las hermanas Bellinger",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Sucedió un verano"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023540",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023526",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1024531",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1203495",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Atlee Pine",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "El camino del perdón",
+        "Un minuto para la medianoche"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177275",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "Atlee Pine",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "El camino del perdón"
+      ],
+      "note": null
+    },
+    "synopsis": "Suspendida temporalmente de sus funciones en el FBI, Atlee Pine decide buscar respuestas sobre el secuestro de su hermana gemela. La investigación la enfrenta a su pasado.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1200916",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "Atlee Pine",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "El secuestro de su hermana gemela marcó la infancia de Atlee Pine. Convertida en agente del FBI, trabaja en el territorio del Gran Cañón.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095506",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1091578",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1130790",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1174012",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181779",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023470",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023479",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1085101",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166308",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En 1993, unos treinta niños que hablan una lengua desconocida salen del bosque cercano a San Cristóbal. Su aparición aterroriza a la ciudad y, veinte años después, un funcionario recuerda aquellos hechos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1044396",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Josie vive en Nueva York con su pareja, que desconoce que ella cambió de identidad tras el asesinato de su padre. Su hermana gemela fue testigo del crimen y acusó a un joven vecino.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1000961",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Una cita frustrada es el punto de partida de esta novela breve. El relato se mueve entre el deseo y la realidad.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1076773",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181756",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": {
+      "name": "Santa Rita",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Muerte en Santa Rita",
+        "Amores que matan"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1200943",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Santa Rita",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181776",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Santa Rita",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Muerte en Santa Rita"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144618",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044360",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095545",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1123140",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "terror"
+    ],
+    "saga": {
+      "name": "Alex Stern",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Alex Stern, única superviviente de una matanza inexplicada, recibe la oportunidad de estudiar en Yale. Allí es reclutada por Lethe, una sociedad encargada de supervisar a otras sociedades secretas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1191205",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En el Madrid del siglo XVI, Luzia Cotado emplea su magia para servir a su señora. Sus habilidades atraen la atención de Antonio Pérez, secretario del rey.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1123147",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un libro ilustrado reúne 28 vidas de santos del Grishaverse. Entre sus personajes figuran Sankt Nikolai, Sankta Maradi y Sankt Vladimir.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099141",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Seis de cuervos",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099137",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Seis de cuervos",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Seis de cuervos"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103741",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Mediante breves historietas humorísticas, este libro divulgativo da voz a elementos del mundo natural. Cada uno presenta lo que es y cómo forma parte de la vida en la Tierra.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1182620",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una voz poética evoca con lucidez y afecto la casa de la infancia. El poemario explora la relación entre el cuerpo, la memoria y ese espacio.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1123168",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Una herencia en juego",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Avery Grambs se prepara para trabajar duro y acceder a una buena escuela. La joven huérfana recibe una noticia inesperada relacionada con el millonario Tobias Hawthorne.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1144601",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Una herencia en juego",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Una herencia en juego"
+      ],
+      "note": null
+    },
+    "synopsis": "Avery Grambs esperaba abrirse camino mediante el estudio y el esfuerzo. Una noticia inesperada vinculada al millonario Tobias Hawthorne cambia sus perspectivas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1144600",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Una herencia en juego",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Una herencia en juego",
+        "El legado Hawthorne"
+      ],
+      "note": null
+    },
+    "synopsis": "Avery Grambs soñaba con estudiar y construirse una vida mejor. Su encuentro con el mundo del millonario Tobias Hawthorne la introduce en una trama de riqueza y enigmas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1157986",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Una herencia en juego",
+      "pos": 4,
+      "total": null,
+      "before": [
+        "Una herencia en juego",
+        "El legado Hawthorne",
+        "La jugada final"
+      ],
+      "note": null
+    },
+    "synopsis": "Avery Grambs había planeado trabajar duro para alcanzar una vida mejor. Una noticia relacionada con el millonario Tobias Hawthorne la acerca a su familia y a sus secretos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103757",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Julian Barnes retrata a Samuel Pozzi, un médico célebre de la Belle Époque pintado por John Singer Sargent. A través de su figura evoca la sociedad y la cultura de su tiempo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1146314",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103174",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1026875",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Nelly Delacourt está secretamente enamorada del profesor de filosofía para quien trabaja. Una frase enigmática hallada en un libro antiguo la impulsa a emprender un viaje inesperado.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1190901",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Poco antes de Navidad, Joséphine hereda la peniche de su tío Albert y decide venderla para empezar de nuevo. Sin embargo, un inquilino ocupa la embarcación y no quiere marcharse.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181814",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177297",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181813",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1144570",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1136016",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1013012",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166393",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Erwin, el gato cuántico",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Erwin vive en Biotopía, donde son posibles los viajes en el tiempo y la teletransportación. Junto a su amigo robot Marvin, intenta resolver los misterios que encuentra.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099065",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190899",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023393",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023389",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1099063",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Sophia, de dieciséis años, debe presentarse a un baile para ser elegida por un hombre, como las demás jóvenes del reino. Incómoda con ese destino, huye y se esconde en un mausoleo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1103748",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095573",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "humor"
+    ],
+    "saga": {
+      "name": "Agatha Raisin",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada libro presenta un caso y sigue la vida de Agatha."
+    },
+    "synopsis": "Agatha Raisin se retira anticipadamente a un pequeño pueblo de los Cotswolds tras hacer fortuna. Pronto se aburre y decide participar en la vida local.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1023462",
+    "category": "novela",
+    "subgenres": [
+      "humor",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1110621",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Alison Bechdel relata su búsqueda personal y su pasión por deportes intensos y peligrosos. También explora su interés por las filosofías orientales y la poesía romántica y trascendentalista.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1204000",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Alison vive con Holly en Vermont y dirige un refugio para cabras enanas. La fama conseguida por una historieta adaptada a la televisión trae consigo alegrías y dificultades.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1047629",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "La super pandilla",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Lulu está convencida de que su padre es el agente supersecreto James Blonde, aunque él dice ser amo de casa. Cuando sus padres son secuestrados, la niña debe enfrentarse a una nueva aventura.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1058767",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "La super pandilla",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Mi padre es un agente super-top-secreto"
+      ],
+      "note": null
+    },
+    "synopsis": "El malvado Max Simome envía a la madre de Lulu a un mundo lejano. Con la ayuda de la Superpandilla, Super-Lulu viaja en el tiempo para encontrarla.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1047630",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "La super pandilla",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "Mi padre es un agente super-top-secreto",
+        "Mi madre está perdida en el tiempo"
+      ],
+      "note": null
+    },
+    "synopsis": "Tras un extraño accidente, la maestra de Lulu es sustituida por Mini Mum. Super-Lulu deberá enfrentarse a la nueva profesora para ayudar a su clase.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1031002",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170011",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057361",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "847557",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1128340",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023423",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Un escritor evoca su amistad con un intelectual y profesor estadounidense de personalidad poderosa. La novela se inspira en la relación de Saul Bellow con Allan Bloom.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1091449",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Damas perversas",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050167",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1044388",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074621",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Valeria",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "En los zapatos de Valeria",
+        "Valeria en el espejo"
+      ],
+      "note": null
+    },
+    "synopsis": "Valeria se pregunta qué sentido tiene su relación con Víctor. Mientras tanto, los preparativos de una boda absorben a una de sus amigas.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1090006",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1170087",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Margot lleva una vida privilegiada en Madrid, pero huye presa del pánico cuando está a punto de casarse. Se refugia en un bar donde conoce a David, el camarero.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1174034",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1211604",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Una mujer desea decirle a la persona que ama cuánto la quiere y prometerle que dedicará más tiempo a su relación. Confía en que al día siguiente aún tendrá ocasión de hacerlo.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1203501",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Canciones y recuerdos",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": "Volumen que reúne los dos libros de la bilogía."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023564",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Canciones y recuerdos",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Fuimos canciones"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074619",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Valeria",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En Madrid, Valeria, Lola, Carmen y Nerea comparten sus vidas y confidencias. La llegada de Víctor altera el panorama sentimental de Valeria.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1074620",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Valeria",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "En los zapatos de Valeria"
+      ],
+      "note": null
+    },
+    "synopsis": "Valeria y sus amigas Lola, Carmen y Nerea continúan sus aventuras sentimentales en Madrid. Cada una afronta nuevos desafíos en sus relaciones.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1074622",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Valeria",
+      "pos": 4,
+      "total": 4,
+      "before": [
+        "En los zapatos de Valeria",
+        "Valeria en el espejo",
+        "Valeria en blanco y negro"
+      ],
+      "note": null
+    },
+    "synopsis": "Valeria intenta olvidar a Víctor mientras busca inspiración para terminar su última novela. Las confidencias de sus amigas Lola, Carmen y Nerea la acompañan en el proceso.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1155743",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1002293",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1174002",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Lily Armitage vuelve a la mansión familiar Endgame House después de más de veinte años. Allí participa en una tradicional búsqueda de pistas navideña.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1170002",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Un tren nocturno queda atrapado por la nieve y un asesino amenaza a los pasajeros. Roz, una expolicía que viaja a bordo, comienza a investigar.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095532",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Nadia, de diecisiete años, vive un embarazo que oculta en su comunidad religiosa de California. Sus decisiones afectan a sus relaciones con Luke y su amiga Aubrey.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1091457",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Dos hermanas gemelas negras toman caminos muy diferentes al crecer. Sus decisiones marcan también las vidas de sus hijas.",
+    "confidence": "high"
+  }
+]

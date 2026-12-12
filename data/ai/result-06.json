@@ -1,0 +1,1736 @@
+[
+  {
+    "id": "929331",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": "Un neurocirujano se enfrenta al secuestro de su hija. Mientras intenta salvarla, se ve obligado a tomar decisiones extremas.",
+    "confidence": "high"
+  },
+  {
+    "id": "762789",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "965905",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este poema de 1612 retoma la historia mitológica de Polifemo y Galatea narrada por Ovidio. Su lenguaje celebra la libertad expresiva de las palabras.",
+    "confidence": "high"
+  },
+  {
+    "id": "913626",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "589135",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En un aeropuerto asediado por una tormenta de nieve, el personal intenta mantener en funcionamiento las instalaciones. Las crisis de pasajeros y trabajadores se entrecruzan durante una noche decisiva.",
+    "confidence": "high"
+  },
+  {
+    "id": "868076",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Ava Lee",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Cada caso presenta una investigación de Ava Lee."
+    },
+    "synopsis": "La investigadora forense contable Ava Lee sigue el rastro de cinco millones de dólares desaparecidos. Su búsqueda la lleva de Hong Kong a diversos destinos, donde se enfrenta a un poderoso adversario.",
+    "confidence": "high"
+  },
+  {
+    "id": "1254507",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257201",
+    "category": "infantil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido ilustrado por el antiguo Egipto presenta sus pirámides, momias y grandes faraones. El libro también invita a conocer ciudades del Nilo como Menfis y Tebas.",
+    "confidence": "high"
+  },
+  {
+    "id": "243153",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "589235",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": {
+      "name": "Sven Hassel",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": "Novelas bélicas protagonizadas por soldados de una unidad alemana."
+    },
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "589230",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "269059",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una selección de fotografías deportivas recoge momentos captados por Action Images durante 21 años. Incluye imágenes favoritas del equipo y otras hasta entonces inéditas.",
+    "confidence": "high"
+  },
+  {
+    "id": "936313",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Un antiguo agente de inteligencia estadounidense publica anónimamente un libro de criminología. Un asesinato en Nueva York y otros sucesos internacionales ponen en marcha una investigación.",
+    "confidence": "high"
+  },
+  {
+    "id": "717960",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "273852",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "291571",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "295972",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "298798",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "672500",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238695",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "833285",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "539919",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "589080",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "romantica",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "Durante la Primera Guerra Mundial, un conductor de ambulancias estadounidense conoce a una enfermera británica. Ambos buscan un lugar para su amor en medio del conflicto.",
+    "confidence": "high"
+  },
+  {
+    "id": "589165",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "romantica",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "En plena Guerra Civil española, el dinamitero estadounidense Robert Jordan recibe una misión tras las líneas enemigas. Allí comparte la vida y los peligros de un grupo de guerrilleros.",
+    "confidence": "high"
+  },
+  {
+    "id": "1013040",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Tras descubrir la infidelidad de Richard y divorciarse, Vanessa queda profundamente afectada. Nellie, maestra de infantil, ocupa ahora un lugar central en la vida de él.",
+    "confidence": "high"
+  },
+  {
+    "id": "658403",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "291950",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 17,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar",
+        "El cangrejo de las pinzas de oro",
+        "La estrella misteriosa",
+        "El secreto del Unicornio",
+        "El tesoro de Rackham el Rojo",
+        "Las 7 bolas de cristal",
+        "El templo del Sol",
+        "Tintín en el país del oro negro",
+        "Objetivo: la Luna"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291947",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 18,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar",
+        "El cangrejo de las pinzas de oro",
+        "La estrella misteriosa",
+        "El secreto del Unicornio",
+        "El tesoro de Rackham el Rojo",
+        "Las 7 bolas de cristal",
+        "El templo del Sol",
+        "Tintín en el país del oro negro",
+        "Objetivo: la Luna",
+        "Aterrizaje en la Luna"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291959",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 19,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar",
+        "El cangrejo de las pinzas de oro",
+        "La estrella misteriosa",
+        "El secreto del Unicornio",
+        "El tesoro de Rackham el Rojo",
+        "Las 7 bolas de cristal",
+        "El templo del Sol",
+        "Tintín en el país del oro negro",
+        "Objetivo: la Luna",
+        "Aterrizaje en la Luna",
+        "El asunto Tornasol"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291968",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 10,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar",
+        "El cangrejo de las pinzas de oro"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291969",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 3,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291971",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 21,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar",
+        "El cangrejo de las pinzas de oro",
+        "La estrella misteriosa",
+        "El secreto del Unicornio",
+        "El tesoro de Rackham el Rojo",
+        "Las 7 bolas de cristal",
+        "El templo del Sol",
+        "Tintín en el país del oro negro",
+        "Objetivo: la Luna",
+        "Aterrizaje en la Luna",
+        "El asunto Tornasol",
+        "Stock de coque",
+        "Tintín en el Tíbet"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291976",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 12,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar",
+        "El cangrejo de las pinzas de oro",
+        "La estrella misteriosa",
+        "El secreto del Unicornio"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291980",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 13,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar",
+        "El cangrejo de las pinzas de oro",
+        "La estrella misteriosa",
+        "El secreto del Unicornio",
+        "El tesoro de Rackham el Rojo"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291949",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 6,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291960",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 23,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar",
+        "El cangrejo de las pinzas de oro",
+        "La estrella misteriosa",
+        "El secreto del Unicornio",
+        "El tesoro de Rackham el Rojo",
+        "Las 7 bolas de cristal",
+        "El templo del Sol",
+        "Tintín en el país del oro negro",
+        "Objetivo: la Luna",
+        "Aterrizaje en la Luna",
+        "El asunto Tornasol",
+        "Stock de coque",
+        "Tintín en el Tíbet",
+        "Las joyas de la Castafiore",
+        "Vuelo 714 para Sidney"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291961",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 9,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291970",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 15,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar",
+        "El cangrejo de las pinzas de oro",
+        "La estrella misteriosa",
+        "El secreto del Unicornio",
+        "El tesoro de Rackham el Rojo",
+        "Las 7 bolas de cristal",
+        "El templo del Sol"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291973",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291977",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 11,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar",
+        "El cangrejo de las pinzas de oro",
+        "La estrella misteriosa"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291946",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 8,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291948",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 20,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar",
+        "El cangrejo de las pinzas de oro",
+        "La estrella misteriosa",
+        "El secreto del Unicornio",
+        "El tesoro de Rackham el Rojo",
+        "Las 7 bolas de cristal",
+        "El templo del Sol",
+        "Tintín en el país del oro negro",
+        "Objetivo: la Luna",
+        "Aterrizaje en la Luna",
+        "El asunto Tornasol",
+        "Stock de coque"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291962",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 2,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291972",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 22,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar",
+        "El cangrejo de las pinzas de oro",
+        "La estrella misteriosa",
+        "El secreto del Unicornio",
+        "El tesoro de Rackham el Rojo",
+        "Las 7 bolas de cristal",
+        "El templo del Sol",
+        "Tintín en el país del oro negro",
+        "Objetivo: la Luna",
+        "Aterrizaje en la Luna",
+        "El asunto Tornasol",
+        "Stock de coque",
+        "Tintín en el Tíbet",
+        "Las joyas de la Castafiore"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291974",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 14,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar",
+        "El cangrejo de las pinzas de oro",
+        "La estrella misteriosa",
+        "El secreto del Unicornio",
+        "El tesoro de Rackham el Rojo",
+        "Las 7 bolas de cristal"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291978",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 5,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291979",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 4,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291964",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 7,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "291975",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Las aventuras de Tintín",
+      "pos": 16,
+      "total": 24,
+      "before": [
+        "Tintín en el país de los soviets",
+        "Tintín en el Congo",
+        "Tintín en América",
+        "Los cigarros del faraón",
+        "El loto azul",
+        "La oreja rota",
+        "La isla negra",
+        "El cetro de Ottokar",
+        "El cangrejo de las pinzas de oro",
+        "La estrella misteriosa",
+        "El secreto del Unicornio",
+        "El tesoro de Rackham el Rojo",
+        "Las 7 bolas de cristal",
+        "El templo del Sol",
+        "Tintín en el país del oro negro"
+      ],
+      "note": "El último álbum, Tintín y el Arte-Alfa, quedó inacabado."
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "548651",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "275950",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "770595",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762136",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "238768",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "858637",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "589197",
+    "category": "novela",
+    "subgenres": [
+      "relatos"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "986386",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Tom Ripley",
+      "pos": 3,
+      "total": 5,
+      "before": [
+        "El talento de Mr. Ripley",
+        "La máscara de Ripley"
+      ],
+      "note": "También publicado como El juego de Ripley."
+    },
+    "synopsis": "Tom Ripley reaparece en una intriga criminal centrada en los motivos y reacciones de sus personajes. El relato explora la psicología que se esconde tras sus actos.",
+    "confidence": "high"
+  },
+  {
+    "id": "986387",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Tom Ripley",
+      "pos": 4,
+      "total": 5,
+      "before": [
+        "El talento de Mr. Ripley",
+        "La máscara de Ripley",
+        "El juego de Ripley"
+      ],
+      "note": null
+    },
+    "synopsis": "Tom Ripley vuelve en una nueva aventura. Su relación con un joven al que intenta proteger revela una faceta inesperadamente afectuosa del personaje.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257227",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Quince autores reflexionan sobre el vínculo que los une a sus perros. Alice Hoffman reúne estos ensayos sobre el amor y la transformación que pueden traer los compañeros caninos.",
+    "confidence": "high"
+  },
+  {
+    "id": "869865",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257209",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": "Lowen Ashleigh, una escritora al borde de la ruina, recibe una propuesta capaz de cambiar su vida. Jeremy Crawford la contrata para terminar los libros de su esposa Verity, una autora de éxito.",
+    "confidence": "high"
+  },
+  {
+    "id": "954679",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "953862",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1254506",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Hu Anyan relata su vida enlazando trabajos precarios en las grandes ciudades de China. Entre sus experiencias figuran el reparto en Pekín y un turno de noche en una empresa de logística.",
+    "confidence": "high"
+  },
+  {
+    "id": "283450",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "763503",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "En la Francia del siglo XIX, Jean Valjean intenta rehacer su vida tras salir de prisión. Su destino se entrelaza con el de otros personajes marcados por la pobreza y la injusticia.",
+    "confidence": "high"
+  },
+  {
+    "id": "238707",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "762711",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "736281",
+    "category": "bienestar",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238712",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "policiaca",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Dos hermanas regentan prostíbulos en una provincia mexicana. Una investigación sobre sus actividades destapa un mundo de violencia, corrupción y complicidades.",
+    "confidence": "high"
+  },
+  {
+    "id": "238729",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "historica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "Un general revolucionario relata su versión de una turbulenta etapa de la historia mexicana. Su testimonio está lleno de rivalidades políticas y humor satírico.",
+    "confidence": "high"
+  },
+  {
+    "id": "238713",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "544661",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "En los Andes ecuatorianos, una comunidad indígena sufre el despojo de sus tierras y la explotación de los terratenientes. La novela retrata las tensiones sociales en torno al huasipungo.",
+    "confidence": "high"
+  },
+  {
+    "id": "238694",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238693",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "En los Andes ecuatorianos, una comunidad indígena sufre el despojo de sus tierras y la explotación de los terratenientes. La novela retrata las tensiones sociales en torno al huasipungo.",
+    "confidence": "high"
+  },
+  {
+    "id": "271310",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "774756",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "En los Andes ecuatorianos, una comunidad indígena sufre el despojo de sus tierras y la explotación de los terratenientes. La novela retrata las tensiones sociales en torno al huasipungo.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257176",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En Cambridge, en 1942, los hermanos Tessa y Theo comparten un vínculo muy estrecho. La guerra los separa en una historia de amor, pérdida y sacrificio.",
+    "confidence": "high"
+  },
+  {
+    "id": "672695",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Este primer poemario presenta una mirada angustiada sobre el mundo. La edición bilingüe acompaña el texto original de su traducción y conserva una escritura fragmentaria.",
+    "confidence": "high"
+  },
+  {
+    "id": "238746",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "778053",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Washington Irving reúne relatos y leyendas inspirados en la Alhambra de Granada. Sus historias evocan el palacio y su pasado mediante la tradición y la imaginación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257185",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Brigada Felina",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "La duquesa Zafira Garra Real descubre que han robado un rubí legendario de su familia. La aventura, protagonizada por felinos, está narrada en formato cómic para primeros lectores.",
+    "confidence": "high"
+  },
+  {
+    "id": "809725",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "ciencia-ficcion"
+    ],
+    "saga": null,
+    "synopsis": "Kathy recuerda su infancia en un internado inglés junto a sus amigos Ruth y Tommy. Al crecer, los tres se enfrentan a las preguntas que rodean sus vidas y su futuro.",
+    "confidence": "high"
+  },
+  {
+    "id": "936310",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Stevens, un mayordomo inglés, emprende un viaje y recuerda los años que pasó al servicio de lord Darlington. Sus reflexiones lo llevan a examinar su idea del deber y sus relaciones personales.",
+    "confidence": "high"
+  },
+  {
+    "id": "975370",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "En una antigua Britania envuelta en una extraña niebla de olvido, una pareja de ancianos emprende un viaje. En el camino, ambos buscan respuestas sobre su pasado y el paradero de su hijo.",
+    "confidence": "high"
+  },
+  {
+    "id": "271100",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "931282",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "244728",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1207546",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "929312",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Cincuenta sombras contada por Christian",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Recuenta la primera novela de Cincuenta sombras desde la perspectiva de Christian."
+    },
+    "synopsis": "Christian Grey cuenta desde su perspectiva la historia de su relación con Anastasia Steele. La novela revisita los acontecimientos conocidos de la trilogía original.",
+    "confidence": "high"
+  },
+  {
+    "id": "996865",
+    "category": "novela",
+    "subgenres": [
+      "romantica"
+    ],
+    "saga": {
+      "name": "Cincuenta sombras contada por Christian",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Grey"
+      ],
+      "note": "Recuenta Cincuenta sombras más oscuras desde la perspectiva de Christian."
+    },
+    "synopsis": "Christian Grey no consigue olvidar a Anastasia y desea recuperarla. Con ayuda de su terapeuta, se enfrenta también a los dolores de su infancia.",
+    "confidence": "high"
+  },
+  {
+    "id": "983615",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "policiaca"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "983618",
+    "category": "novela",
+    "subgenres": [
+      "policiaca"
+    ],
+    "saga": {
+      "name": "Adam Dalgliesh",
+      "pos": 1,
+      "total": 14,
+      "before": [],
+      "note": "Cada caso se resuelve en su novela, mientras evoluciona la vida del detective."
+    },
+    "synopsis": "En una casa de campo inglesa, el asesinato de una joven criada pone bajo sospecha a sus habitantes. El detective Adam Dalgliesh investiga el caso.",
+    "confidence": "high"
+  },
+  {
+    "id": "532945",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1215205",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "239292",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271270",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "271253",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "301022",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una colección de 201 poemas muy breves explora temas personales con humor y mordacidad. La edición presenta los textos en español y francés.",
+    "confidence": "high"
+  },
+  {
+    "id": "983560",
+    "category": "novela",
+    "subgenres": [
+      "fantasia"
+    ],
+    "saga": {
+      "name": "La reina del Tearling",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": "Primera entrega de la trilogía principal."
+    },
+    "synopsis": "Kelsea debe reclamar el trono del reino de Tearling tras una infancia apartada de la corte. Al asumir el poder, se enfrenta a traiciones y amenazas tanto internas como externas.",
+    "confidence": "high"
+  },
+  {
+    "id": "775460",
+    "category": "practica",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1215224",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Daisy Sterling-Chan tiene once años y le apasionan el slime y las ciencias. Admira a la científica del slime señorita Joon, desaparecida misteriosamente.",
+    "confidence": "high"
+  },
+  {
+    "id": "793069",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1254524",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Esta obra teatral de James Joyce explora las tensiones de una pareja y sus amistades tras su regreso a Irlanda. El deseo, los celos y la libertad atraviesan sus conversaciones.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207519",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Dieciséis relatos componen esta colección que dio a conocer a Miranda July. Sus historias presentan personajes y situaciones de la vida cotidiana desde una mirada singular.",
+    "confidence": "high"
+  },
+  {
+    "id": "273707",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "238731",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1257218",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Esta edición reúne La metamorfosis y otros relatos de Franz Kafka. En el relato principal, Gregor Samsa despierta convertido en un insecto y debe afrontar su nueva vida familiar.",
+    "confidence": "high"
+  },
+  {
+    "id": "762876",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Josef K. es detenido sin que le expliquen de qué se le acusa. Mientras intenta defenderse, se enfrenta a un sistema judicial opaco y desconcertante.",
+    "confidence": "high"
+  },
+  {
+    "id": "762124",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Gregorio Samsa despierta convertido en un insecto y debe afrontar su nueva vida familiar. La edición incluye también otros relatos de Kafka.",
+    "confidence": "high"
+  },
+  {
+    "id": "589196",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Gregorio Samsa despierta una mañana transformado en un insecto. Su nueva condición altera profundamente sus relaciones familiares.",
+    "confidence": "high"
+  },
+  {
+    "id": "762120",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1215235",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "El carro de Pickle ya no funciona. Pickle busca uno nuevo que sea adecuado para él.",
+    "confidence": "high"
+  },
+  {
+    "id": "989467",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Oscuros",
+      "pos": 6,
+      "total": 6,
+      "before": [
+        "Oscuros",
+        "El poder de las sombras",
+        "La trampa del amor",
+        "La eternidad y un día",
+        "La primera maldición"
+      ],
+      "note": "Novela complementaria protagonizada por Cam."
+    },
+    "synopsis": "Después de que Daniel y Lucinda rompan la maldición que afectaba a su amor, la serie cambia de protagonistas. Esta entrega explora el destino de un personaje secundario.",
+    "confidence": "high"
+  },
+  {
+    "id": "884309",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Oscuros",
+      "pos": 4,
+      "total": 6,
+      "before": [
+        "Oscuros",
+        "El poder de las sombras",
+        "La trampa del amor"
+      ],
+      "note": "Colección complementaria publicada antes de La primera maldición."
+    },
+    "synopsis": "Esta entrega complementaria de Oscuros reúne historias de San Valentín protagonizadas por varios personajes de la serie. Entre ellos están Daniel y Lucinda, Miles y Shelby, y Arriane y Tess.",
+    "confidence": "high"
+  },
+  {
+    "id": "868074",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "942303",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "967899",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Illuminae",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Kady Grant y Ezra Mason acaban de romper cuando una flota de BeiTech ataca su planeta, Kerenza. Los jóvenes deben afrontar las consecuencias de la invasión en esta historia de ciencia ficción.",
+    "confidence": "high"
+  },
+  {
+    "id": "1207549",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "903631",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "539951",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "549662",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Tras sufrir un accidente, el escritor Paul Sheldon despierta al cuidado de Annie Wilkes, una admiradora de sus novelas. Pronto descubre que depende por completo de ella.",
+    "confidence": "high"
+  },
+  {
+    "id": "862142",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "thriller",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "Un hombre viaja al pasado con un propósito. Quiere evitar el asesinato del presidente John F. Kennedy.",
+    "confidence": "high"
+  },
+  {
+    "id": "884641",
+    "category": "novela",
+    "subgenres": [
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Carrie es una joven con extraordinarios poderes que sufre el rechazo de quienes la rodean. La historia combina la narración de su vida con fragmentos de apariencia documental.",
+    "confidence": "high"
+  },
+  {
+    "id": "1254526",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "terror",
+      "aventura"
+    ],
+    "saga": {
+      "name": "El talismán",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "El joven Jack Sawyer emprende un viaje para encontrar un talismán capaz de salvar a su madre. Su búsqueda lo lleva entre Estados Unidos y un mundo paralelo conocido como los Territorios.",
+    "confidence": "high"
+  },
+  {
+    "id": "1257214",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "terror",
+      "aventura"
+    ],
+    "saga": {
+      "name": "El talismán",
+      "pos": 3,
+      "total": null,
+      "before": [
+        "El talismán",
+        "Casa negra"
+      ],
+      "note": null
+    },
+    "synopsis": "Jack Sawyer vuelve a protagonizar una historia vinculada a los Territorios. De niño cruzó ese mundo y Estados Unidos para intentar salvar a su madre; más tarde regresó en Casa negra.",
+    "confidence": "high"
+  },
+  {
+    "id": "863673",
+    "category": "novela",
+    "subgenres": [
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Carrie es una joven con extraordinarios poderes que sufre el rechazo de quienes la rodean. La historia combina la narración de su vida con fragmentos de apariencia documental.",
+    "confidence": "high"
+  },
+  {
+    "id": "1254529",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "terror",
+      "policiaca"
+    ],
+    "saga": {
+      "name": "El talismán",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "El talismán"
+      ],
+      "note": null
+    },
+    "synopsis": "Jack Sawyer, antiguo policía, vive en una pequeña ciudad donde una serie de asesinatos conmociona a la comunidad. La investigación lo enfrenta de nuevo a los Territorios.",
+    "confidence": "high"
+  },
+  {
+    "id": "561287",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "El volumen reúne cuatro novelas cortas de tramas inquietantes. Cada una presenta una historia insólita distinta.",
+    "confidence": "high"
+  },
+  {
+    "id": "541105",
+    "category": "novela",
+    "subgenres": [
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  }
+]

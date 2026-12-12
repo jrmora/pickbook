@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "1007375",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1007368",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1007369",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1007371",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1007376",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1007373",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1095560",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En 1880, la directora del orfanato La Pequeña Tulipa encuentra a cinco niños abandonados de una manera que incumple sus estrictas normas. Los cinco crecen juntos en un lugar que no parece hecho para ellos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1123118",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1177324",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Tres hermanos crecen en una familia marcada por la precariedad y por la intensidad de los vínculos entre sus padres. El más joven narra una infancia llena de afecto, violencia y descubrimientos.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1184436",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un joven de origen puertorriqueño conoce a Juan en un hospital psiquiátrico. Años después, vuelve a encontrarlo en el Palacio, un complejo residencial en medio del desierto.",
+    "confidence": "medium"
+  },
+  {
+    "id": "283430",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023483",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Kate, una estudiante que sueña con entrar en Yale, se acerca a Olivia, una compañera adinerada. Entre ellas se desarrolla una amistad marcada por las mentiras y la manipulación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1074575",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En los años veinte, un tribunal bolchevique condena al conde Alexander Rostov a vivir bajo arresto en un lujoso hotel de Moscú. Desde allí observa las transformaciones de Rusia y entabla relaciones inesperadas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1187007",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1181722",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En el Nueva York de finales de los años treinta, la joven mecanógrafa Katey busca abrirse camino más allá de sus orígenes modestos. Una noche de fin de año sale con su compañera de piso Eve, en el umbral de una nueva etapa.",
+    "confidence": "high"
+  },
+  {
+    "id": "1089966",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1101492",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1095537",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1157973",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En 1976, el pianista brasileño Francisco Tenório desaparece después de un concierto en Buenos Aires. Años más tarde, el periodista Jeff intenta averiguar qué sucedió.",
+    "confidence": "high"
+  },
+  {
+    "id": "1050207",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095582",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "terror",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1187031",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1190896",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1115984",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023444",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1095543",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Tres años después de haber visto por última vez a su hija Izzy en la carretera, Gabe continúa buscándola sin descanso. Su búsqueda lo mantiene ligado a la autopista y a otras vidas marcadas por la huida.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1181758",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": {
+      "name": "Artefactos de Ouranos",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Diez mujeres compiten por convertirse en la Reina Sol. Para conseguirlo deberán sobrevivir a cuatro pruebas mortales.",
+    "confidence": "high"
+  },
+  {
+    "id": "1083980",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1174017",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1095559",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "fantasia",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Aiden Bishop dispone de unas pocas horas para descubrir quién asesinará a Evelyn Hardcastle. Hasta que lo consiga, está condenado a revivir el mismo día una y otra vez.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103146",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "historica",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "En 1634, el Saardam zarpa de las Indias neerlandesas rumbo a Ámsterdam con el gobernador de Batavia y su familia a bordo. En la bodega viaja como prisionero el célebre detective Samuel Pipps.",
+    "confidence": "high"
+  },
+  {
+    "id": "1095578",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Teresa Battaglia",
+      "pos": 2,
+      "total": null,
+      "before": [
+        "Flores sobre el infierno"
+      ],
+      "note": "Cada investigación es independiente, pero la vida de la comisaria evoluciona."
+    },
+    "synopsis": "La comisaria Teresa Battaglia descubre que un cuadro titulado La ninfa dormida encierra un secreto inquietante: fue pintado con sangre. La investigación la conduce a un crimen cometido décadas atrás.",
+    "confidence": "high"
+  },
+  {
+    "id": "1166330",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Veintisiete años después de que Teresa Battaglia lo detuviera, el asesino en serie Giacomo Mainardi pide hablar con ella. Le cuenta que alguien ha intentado matarlo en su celda.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1055153",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Alison Wood es una abogada penalista cuya vida de pareja atraviesa dificultades. Al mismo tiempo, mantiene una relación con Patrick, un colega manipulador.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1140515",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "En el verano de 1959, los Garrett dejan Baltimore para pasar unas vacaciones junto a un lago. La convivencia revela los deseos y tensiones de cada miembro de la familia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1054216",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1169982",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": {
+      "name": "Brooklyn",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "Brooklyn"
+      ],
+      "note": null
+    },
+    "synopsis": "Eilis lleva una vida tranquila con Tony en Long Island hasta que descubre que su marido ha sido infiel y espera un hijo con otra mujer. Ante la noticia, decide viajar a Irlanda.",
+    "confidence": "high"
+  },
+  {
+    "id": "1190907",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "En Japón, dos miembros de un club de fenómenos paranormales investigan la muerte de una joven durante el parto. Unos dibujos extraños publicados en un blog les hacen sospechar que hay más detrás de lo ocurrido.",
+    "confidence": "medium"
+  },
+  {
+    "id": "192900",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "Esta selección reúne once cuentos de Miguel de Unamuno escritos entre 1890 y 1920. La edición presenta los textos en español y francés.",
+    "confidence": "high"
+  },
+  {
+    "id": "1163002",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Stella Nera",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1163008",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Stella Nera",
+      "pos": 2,
+      "total": 3,
+      "before": [
+        "Ladrona de guante negro"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1177339",
+    "category": "novela",
+    "subgenres": [
+      "romantica",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Stella Nera",
+      "pos": 3,
+      "total": 3,
+      "before": [
+        "Ladrona de guante negro",
+        "Ladrona de guante rojo"
+      ],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1181747",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1206464",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Una presentación de la vida y la obra del pintor francés Jean-Honoré Fragonard. El libro acerca al lector a su trayectoria artística.",
+    "confidence": "high"
+  },
+  {
+    "id": "1057358",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1181695",
+    "category": "novela",
+    "subgenres": [
+      "fantasia",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1013129",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023433",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1190874",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023457",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1197604",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050212",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1166325",
+    "category": "novela",
+    "subgenres": [
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1002302",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "La novela explora la dictadura de Rafael Leónidas Trujillo en la República Dominicana. A través de distintas perspectivas, retrata el poder y sus consecuencias en la sociedad dominicana.",
+    "confidence": "high"
+  },
+  {
+    "id": "1002303",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": "En Lima, un joven se enamora de su tía política Julia mientras trabaja en una emisora de radio. Su historia se entrelaza con el universo melodramático de los radioteatros.",
+    "confidence": "high"
+  },
+  {
+    "id": "1002304",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En un ambiente militar sudamericano, el teniente Gamboa intenta restablecer la verdad y la justicia. Su empeño choca con las dinámicas de poder de la institución.",
+    "confidence": "high"
+  },
+  {
+    "id": "1054941",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En un ambiente militar sudamericano, el teniente Gamboa intenta restablecer la verdad y la justicia. Su empeño choca con las dinámicas de poder de la institución.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103102",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "El guardia civil Lituma y su compañero investigan la desaparición de varios hombres en una remota comunidad de los Andes peruanos. La violencia y las creencias locales rodean la pesquisa.",
+    "confidence": "high"
+  },
+  {
+    "id": "547258",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "El guardia civil Lituma y su compañero investigan la desaparición de varios hombres en una remota comunidad de los Andes peruanos. La violencia y las creencias locales rodean la pesquisa.",
+    "confidence": "high"
+  },
+  {
+    "id": "1211611",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "El crítico musical Toño Azpilcueta descubre a un guitarrista, Lalo Molfino, cuya música transforma su vida. Conmovido, emprende la escritura de un ensayo inspirado por ese encuentro.",
+    "confidence": "high"
+  },
+  {
+    "id": "1067900",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un poemario de enfoque surrealista y barroco que se aleja de lo cotidiano más concreto. Sus textos exploran tanto los comportamientos habituales como sentimientos contrapuestos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1162998",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1012073",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "James, un hombre carismático y de éxito, es acusado de un crimen terrible. Su esposa Sophie cree en su inocencia y lucha contra el escándalo que amenaza su reputación.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1095558",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Liz está convencida de que su amiga Jess cuida bien de sus hijos. Pero empieza a dudar cuando Jess lleva a su hija de diez meses a las urgencias pediátricas donde trabaja.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1194663",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1144652",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1148641",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En Fuente Ovejuna, los abusos de un poderoso comendador enfrentan al pueblo con la autoridad. La obra combina conflictos de poder y rivalidades amorosas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023446",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1074592",
+    "category": "novela",
+    "subgenres": [
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023438",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "humor"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1146776",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Caty la cuidadora de gatos",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Katie, de doce años, cree que le espera un verano aburrido en Nueva York mientras sus amigas están de campamento. Su búsqueda de una ocupación la lleva a cuidar gatos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023493",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "thriller",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1038716",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "Tres viajeros ingleses emprenden una expedición en globo para explorar África. Durante el trayecto se enfrentan a los peligros y desafíos del viaje.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044362",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "aventura",
+      "clasicos"
+    ],
+    "saga": {
+      "name": "De la Tierra a la Luna",
+      "pos": 2,
+      "total": 2,
+      "before": [
+        "De la Tierra a la Luna"
+      ],
+      "note": null
+    },
+    "synopsis": "Tras el lanzamiento de un proyectil rumbo a la Luna, sus viajeros afrontan las incertidumbres de la travesía espacial. La aventura continúa el viaje iniciado en De la Tierra a la Luna.",
+    "confidence": "high"
+  },
+  {
+    "id": "1024535",
+    "category": "novela",
+    "subgenres": [
+      "aventura",
+      "ciencia-ficcion",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "El profesor Lidenbrock, su sobrino Axel y un guía emprenden un viaje al interior de la Tierra. Allí encuentran un mundo lleno de peligros y maravillas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1023492",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023518",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1034696",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Un antiguo abogado decide probar suerte con la escritura y empieza un diario sobre la literatura. Entre sus proyectos figura reescribir la novela de su vecino, un escritor llamado Sánchez.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1034697",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1103094",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Simón vive precariamente cerca de Cadaqués y se gana la vida suministrando citas a su único cliente. Este es su hermano Rainer, un escritor que ha alcanzado el éxito en Nueva York.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1057330",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Tras el éxito de su última novela, un escritor continúa explorando su pasado. Sus recuerdos familiares surgen a partir de detalles de la vida cotidiana.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1076776",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Tras la muerte de sus padres, un escritor se sumerge en los recuerdos de su familia. Su indagación recorre también el pasado reciente de España.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1170016",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1076780",
+    "category": "ciencia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1023573",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084044",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1163042",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1158022",
+    "category": "ensayo",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1023429",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "romantica"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1091453",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Billy Pilgrim vive distintas etapas de su existencia de forma simultánea, saltando a través del tiempo. Entre sus recuerdos se encuentra el bombardeo de Dresde durante la Segunda Guerra Mundial.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044370",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Nueve relatos presentan vidas sacudidas por la violencia y la culpa. Entre sus protagonistas hay un veterano de la guerra de Corea que afronta su pasado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184425",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1050165",
+    "category": "biografia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1166303",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1163046",
+    "category": "novela",
+    "subgenres": [
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1084172",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1023522",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": "Celie, una mujer afroamericana del sur de Estados Unidos, relata su vida a través de cartas. Sus vínculos con otras mujeres le ofrecen caminos para encontrar su propia voz.",
+    "confidence": "high"
+  },
+  {
+    "id": "1016226",
+    "category": "poesia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1184483",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1184480",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1020518",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1057314",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1023451",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Los mellizos Templeton",
+      "pos": 1,
+      "total": null,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "Abigail y John Templeton, dos mellizos de doce años, han heredado de su padre inventor una gran ingeniosidad. Su capacidad para resolver problemas se pondrá a prueba en una nueva aventura.",
+    "confidence": "high"
+  },
+  {
+    "id": "1084174",
+    "category": "comic",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Charlie y Margo Maloo investigan la desaparición de una familia de duendes. También intentan comprender los problemas de un grupo de vampiros adolescentes.",
+    "confidence": "high"
+  },
+  {
+    "id": "935896",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Tras una peligrosa tormenta en Marte, la tripulación de Mark Watney evacúa el planeta y lo deja atrás. Solo y con recursos limitados, el astronauta deberá recurrir a su ingenio para sobrevivir.",
+    "confidence": "high"
+  },
+  {
+    "id": "1095572",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "aventura"
+    ],
+    "saga": null,
+    "synopsis": "Ryland Grace despierta sin recuerdos como único superviviente de una expedición espacial. En el espacio debe resolver un complejo misterio científico del que depende el futuro de la humanidad.",
+    "confidence": "high"
+  },
+  {
+    "id": "1119029",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "clasicos"
+    ],
+    "saga": null,
+    "synopsis": "Un científico descubre cómo hacerse invisible y llega a una pequeña localidad inglesa. Su experimento desencadena una inquietante serie de acontecimientos.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103081",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Shana ve a su hermana Nessie salir precipitadamente de casa en un pueblo de Pensilvania. Cuando intenta detenerla, descubre que no responde y parece ausente.",
+    "confidence": "high"
+  },
+  {
+    "id": "1140465",
+    "category": "novela",
+    "subgenres": [
+      "terror",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1014434",
+    "category": "historia",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "Un recorrido ilustrado por las distintas regiones de México. El libro presenta sus paisajes, biodiversidad, arquitectura y diversidad cultural.",
+    "confidence": "medium"
+  },
+  {
+    "id": "1099157",
+    "category": "comic",
+    "subgenres": [],
+    "saga": {
+      "name": "Zona de derrame",
+      "pos": 1,
+      "total": 2,
+      "before": [],
+      "note": null
+    },
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1187024",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Uglies",
+      "pos": 1,
+      "total": 4,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En una sociedad donde la belleza se consigue mediante una operación, Tally espera cumplir los dieciséis años. Su mejor amigo Peris ya se ha trasladado a Nueva Ciudad Bonita después de someterse a la transformación.",
+    "confidence": "high"
+  },
+  {
+    "id": "1187023",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Uglies",
+      "pos": 2,
+      "total": 4,
+      "before": [
+        "Uglies"
+      ],
+      "note": null
+    },
+    "synopsis": "Tally se ha convertido en Pretty y disfruta de su nueva vida en Nueva Ciudad Bonita. Entre fiestas y nuevas amistades, intenta unirse a un grupo conocido por desafiar las reglas.",
+    "confidence": "high"
+  },
+  {
+    "id": "1187022",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": {
+      "name": "Uglies",
+      "pos": 3,
+      "total": 4,
+      "before": [
+        "Uglies",
+        "Pretties"
+      ],
+      "note": null
+    },
+    "synopsis": "Tally y su amiga Shay han sido transformadas en Specials, personas dotadas de fuerza y velocidad excepcionales. Ahora forman parte de un grupo de agentes conocidos como los Scarificadores.",
+    "confidence": "high"
+  },
+  {
+    "id": "1083957",
+    "category": "novela",
+    "subgenres": [
+      "social",
+      "historica"
+    ],
+    "saga": null,
+    "synopsis": "En la ciudad petrolera de Odessa, Gloria Ramírez, de catorce años, escapa de una agresión criminal. Ante la pasividad de la justicia, una vecina llamada Mary Rose acude en su ayuda.",
+    "confidence": "high"
+  },
+  {
+    "id": "1115999",
+    "category": "novela",
+    "subgenres": [
+      "thriller",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Una tragedia ocurrida treinta años atrás sigue afectando a los habitantes de Cape Haven, California. Duchess, de trece años, intenta cuidar de su madre, cuya vida es inestable.",
+    "confidence": "high"
+  },
+  {
+    "id": "1058770",
+    "category": "juvenil",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": "En Camelot, donde la magia está prohibida, Merlín busca la manera de seguir protegiendo al rey Arturo. Mientras tanto, Ginebra llega al reino para casarse con él, envuelta en misterio.",
+    "confidence": "high"
+  },
+  {
+    "id": "1130866",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "literaria",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "Cora, una joven esclavizada en una plantación de Georgia, huye antes de la guerra de Secesión junto a Caesar. Su camino hacia la libertad los lleva primero a Carolina del Sur.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103116",
+    "category": "novela",
+    "subgenres": [
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1119036",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1186994",
+    "category": "novela",
+    "subgenres": [
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1039759",
+    "category": "novela",
+    "subgenres": [
+      "relatos",
+      "clasicos",
+      "fantasia"
+    ],
+    "saga": null,
+    "synopsis": "Una familia estadounidense se instala en una mansión inglesa habitada por un fantasma. La edición reúne esta historia con otros relatos de Oscar Wilde.",
+    "confidence": "high"
+  },
+  {
+    "id": "1044367",
+    "category": "novela",
+    "subgenres": [
+      "clasicos",
+      "fantasia",
+      "terror"
+    ],
+    "saga": null,
+    "synopsis": "Dorian Gray queda fascinado por su propio retrato y por la idea de conservar eternamente la juventud. A medida que cambia su vida, la imagen adquiere un inquietante significado.",
+    "confidence": "high"
+  },
+  {
+    "id": "1184440",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "medium"
+  },
+  {
+    "id": "1061709",
+    "category": "novela",
+    "subgenres": [
+      "ciencia-ficcion",
+      "literaria"
+    ],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1128266",
+    "category": "arte",
+    "subgenres": [],
+    "saga": null,
+    "synopsis": null,
+    "confidence": "high"
+  },
+  {
+    "id": "1023400",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En Memphis, en 1939, Rill Foss y sus cuatro hermanos son separados de su familia y enviados a un orfanato. Décadas después, una historia familiar comienza a despertar preguntas en Carolina del Sur.",
+    "confidence": "high"
+  },
+  {
+    "id": "1103085",
+    "category": "novela",
+    "subgenres": [
+      "historica",
+      "social"
+    ],
+    "saga": null,
+    "synopsis": "En la Luisiana de 1875, Hannie, una mujer anteriormente esclavizada, emprende un viaje con Lavinia y Juneau Jane. También espera encontrar a los miembros de su propia familia.",
+    "confidence": "high"
+  },
+  {
+    "id": "1006833",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": null,
+    "synopsis": "Denny Malone dirige una unidad de élite de la policía de Nueva York que combate el crimen por todos los medios. Tras robar dinero con su equipo, se enfrenta a la presión del FBI.",
+    "confidence": "high"
+  },
+  {
+    "id": "1197628",
+    "category": "novela",
+    "subgenres": [
+      "policiaca",
+      "thriller"
+    ],
+    "saga": {
+      "name": "Ciudad en llamas",
+      "pos": 1,
+      "total": 3,
+      "before": [],
+      "note": null
+    },
+    "synopsis": "En Rhode Island, en 1986, Danny Ryan trabaja como estibador y ocasionalmente para el crimen organizado irlandés. Las tensiones entre clanes hasta entonces aliados amenazan el equilibrio de su mundo.",
+    "confidence": "high"
+  }
+]
