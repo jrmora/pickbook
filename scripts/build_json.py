@@ -1,6 +1,7 @@
 """Export the static JSON consumed by the Angular app (web/public/data)."""
 import json
 import re
+import unicodedata
 import sqlite3
 from collections import Counter
 from datetime import date
@@ -12,6 +13,7 @@ OUT = ROOT / "web" / "public" / "data"
 
 CATEGORIES = [
     ("novela", "Novela y relatos", "🌙"),
+    ("infantil", "Infantil", "🧸"),
     ("juvenil", "Juvenil", "🎒"),
     ("comic", "Cómic y novela gráfica", "💬"),
     ("poesia", "Poesía y teatro", "🪶"),
@@ -24,7 +26,6 @@ CATEGORIES = [
     ("arte", "Arte y música", "🎨"),
     ("religion", "Religión y espiritualidad", "🕊️"),
     ("idiomas", "Idiomas", "🗣️"),
-    ("infantil", "Infantil", "🧸"),
     ("referencia", "Referencia", "📖"),
 ]
 SUBGENRES = {
@@ -43,7 +44,64 @@ SUBGENRES = {
         ("humor", "Humor"),
         ("social", "Drama familiar y social"),
     ],
+    "infantil": [
+        ("bebes", "Bebés y primeros conceptos"),
+        ("album", "Álbumes ilustrados"),
+        ("primeras-novelas", "Primeras novelas"),
+        ("cuentos", "Cuentos, fábulas y leyendas"),
+        ("rimas", "Rimas, poesía y canciones"),
+        ("humor", "Humor"),
+        ("aventura", "Aventura y fantasía"),
+        ("misterio", "Misterio y miedo"),
+        ("animales", "Historias de animales"),
+        ("emociones", "Emociones, familia y amistad"),
+        ("dormir", "Hora de dormir"),
+        ("fiestas", "Navidad y fiestas"),
+        ("pantalla", "Personajes de cine y TV"),
+        ("juegos", "Juegos y actividades"),
+        ("idiomas", "Idiomas y bilingües"),
+        ("conocimientos", "Para aprender"),
+        ("biografias", "Biografías"),
+    ],
 }
+# Children's books are mostly not AI-classified: derive sub-categories from catalogue genres/subjects.
+KIDS_RULES = [
+    ("bebes", r"carton|board book|tactile|textured|rabats|lift-the-flap|livres animés|toy and movable", r"^(couleurs|chiffres|formes|alphabet|contraires|nombres)\b"),
+    ("album", r"^albums|picture book|libros ilustrados|láminas|ouvrages illustrés", None),
+    ("primeras-novelas", r"roman|novel|nouvelles|journal intime|readers|dont vous êtes le héros|lecturas", None),
+    ("cuentos", r"conte|fable|légende|mythe|merveilleux", r"^(contes|fables|légendes|mythologie)"),
+    ("rimas", r"rimé|rhyme|comptine|poési|poesía|chanson", r"poésie|chants et musique|comptines"),
+    ("humor", r"humor", r"^humour"),
+    ("aventura", r"aventure|adventure|fantastique|fantasy|science-fiction|merveilleux", r"^(magie|dragons|pirates|sorcières|chevaliers|fées|licornes|extraterrestres)\b"),
+    ("misterio", r"polici|enquête|detective|mystery|horreur|horror|espionnage|spy|paranormal|vampire|monster", r"^(enquêtes|fantômes|mystère)"),
+    ("animales", r"animaux|animal fiction", r"^(animaux|chiens|chats|ours|oiseaux|souris|cochons|lapins|jeunes animaux|dinosaures|loups|éléphants|poules|vaches|grenouilles|lions|singes|renards|chevaux|insectes)\b.*fiction"),
+    ("emociones", None, r"^(émotions|peur|colère|tristesse|amitié|famille|frères et soeurs|parents et enfants|grands-parents|grands-mères|grands-pères|estime de soi|deuil|jalousie|amour|entraide|différence|intimidation)\b"),
+    ("dormir", None, r"^(heure du coucher|sommeil|rêves|nuit)\b"),
+    ("fiestas", r"noël|christmas|halloween|pâques|navidad", r"^(noël|halloween|pâques|fêtes|anniversaires)\b"),
+    ("pantalla", r"adaptations de films|novélisation", r"\((films|émission de télévision|série télévisée|personnage fictif de dessins animés)\)"),
+    ("juegos", r"jeux|livres-jeux|devinettes|libros juego|énigmes", r"^(jeux|activités|bricolage|devinettes)"),
+    ("idiomas", r"bilingu|bilingüe|tête-bêche", r"^(espagnol|anglais|français) \(langue\)|^vocabulaire"),
+    ("conocimientos", r"documents d'information|informational|questions et réponses|encyclopédie|dictionnaire|introductory", None),
+    ("biografias", r"biograph", None),
+]
+
+
+def kids_subgenres(b):
+    genres = [g.lower() for g in json.loads(b["genres"] or "[]")]
+    subjects = [x.lower() for x in json.loads(b["subjects"] or "[]")]
+    found = []
+    for sid, g_re, s_re in KIDS_RULES:
+        if (g_re and any(re.search(g_re, g) for g in genres)) or (s_re and any(re.search(s_re, x) for x in subjects)):
+            found.append(sid)
+    dewey = b["dewey"]
+    if dewey is not None and not (390 <= dewey < 400 or dewey >= 800) and "conocimientos" not in found:
+        found.append("conocimientos")
+    if dewey is not None and 920 <= dewey < 930 and "biografias" not in found:
+        found.append("biografias")
+    fiction = dewey is None or 390 <= dewey < 400 or dewey >= 800
+    if fiction and not {"bebes", "album", "primeras-novelas", "rimas"} & set(found) and b["pages"]:
+        found.append("album" if b["pages"] <= 48 else "primeras-novelas")
+    return found
 STOP = {
     "es": " el la los las que una por para con del como pero sus este esta ",
     "fr": " le la les une des du est pour avec dans sur qui son ses aux ",
@@ -60,6 +118,64 @@ def lang_of(text):
 def clean_synopsis(text):
     text = re.sub(r"\s*--\s*(Provided by publisher|Fournie par l'éditeur|Source:.*|Tiré de.*)\.?$", "", text.strip(), flags=re.I)
     return text.strip(' "“”')
+
+
+def norm(text):
+    text = unicodedata.normalize("NFKD", (text or "").lower()).encode("ascii", "ignore").decode()
+    return re.sub(r"\W", "", text)
+
+
+GENERIC_SUBTITLES = {"novela", "novelas", "cuentos", "relatos", "poesia", "unanovela"}
+
+
+def same_work(a, b):
+    sa, sb = (norm(x["_subtitle_raw"]) for x in (a, b))
+    sa, sb = ("" if s in GENERIC_SUBTITLES else s for s in (sa, sb))
+    return not sa or not sb or sa.startswith(sb) or sb.startswith(sa)
+
+
+def edition_rank(b):
+    return ("series" in b, "synopsis" in b, "cover" in b, len(b["libraries"]), b["year"] or 0)
+
+
+def merge_editions(books):
+    """The catalogue has one record per edition; show one card per work (same author, title and subtitle)."""
+    groups = {}
+    for b in books:
+        key = (norm(b["title"]), b["authorId"]) if b["authorId"] else (b["id"],)
+        clusters = groups.setdefault(key, [])
+        for cluster in clusters:
+            if all(same_work(b, m) for m in cluster):
+                cluster.append(b)
+                break
+        else:
+            clusters.append([b])
+    merged = []
+    for clusters in groups.values():
+        for cluster in clusters:
+            cluster.sort(key=edition_rank, reverse=True)
+            main = cluster[0]
+            if len(cluster) > 1:
+                for other in cluster[1:]:
+                    for field in ("cover", "synopsis", "synopsisLang", "originalTitle", "subtitle", "pages"):
+                        if not main.get(field) and other.get(field):
+                            main[field] = other[field]
+                ratings = [m["rating"] for m in cluster if "rating" in m]
+                if ratings:
+                    main["rating"] = max(ratings, key=lambda r: r["count"])
+                main["editions"] = [
+                    {k: v for k, v in (("id", m["id"]), ("year", m["year"]), ("publisher", m["publisher"]), ("isbn", m["isbn"]),
+                                       ("libraries", m["libraries"]), ("catalogUrl", m["catalogUrl"])) if v}
+                    for m in sorted(cluster, key=lambda m: -(m["year"] or 0))
+                ]
+                main["subgenres"] = list(dict.fromkeys(s for m in cluster if m["category"] == main["category"] for s in m["subgenres"]))
+                main["libraries"] = sorted({l for m in cluster for l in m["libraries"]})
+                main["copies"] = sum(m["copies"] or 0 for m in cluster)
+            for m in cluster:
+                m.pop("_subtitle_raw", None)
+            merged.append(main)
+    print(f"editions merged: {len(books)} records -> {len(merged)} books")
+    return merged
 
 
 def main():
@@ -87,15 +203,17 @@ def main():
             "authorId": b["author_key"],
             "authorName": b["author_display"],
             "year": b["year"],
-            "publisher": b["publisher"],
+            "publisher": re.sub(r"\s*\[[^\]]*$", "", b["publisher"] or "").strip(" ,:;") or None,
             "pages": b["pages"],
             "isbn": b["isbn"],
             "category": category,
-            "subgenres": json.loads(a["subgenres"]) if a and a["subgenres"] and category == "novela" else [],
+            "subgenres": json.loads(a["subgenres"]) if a and a["subgenres"] and category == "novela"
+            else kids_subgenres(b) if category == "infantil" else [],
             "audience": b["audience"],
             "libraries": json.loads(b["libraries"]),
             "copies": b["copies"],
             "catalogUrl": b["url"],
+            "_subtitle_raw": b["subtitle"],
         }
         if o and o["cover_id"]:
             book["cover"] = f"https://covers.openlibrary.org/b/id/{o['cover_id']}-M.jpg"
@@ -110,6 +228,17 @@ def main():
             book["series"] = {"name": a["saga_name"], "position": a["saga_pos"], "total": a["saga_total"], "note": a["note"]}
             book["_before"] = json.loads(a["read_after"] or "[]")
         books.append(book)
+
+    books = merge_editions(books)
+
+    # Bayesian average: shrink each rating toward the global mean so few votes weigh less.
+    rated = [b["rating"] for b in books if "rating" in b]
+    if rated:
+        prior_mean = sum(r["average"] * r["count"] for r in rated) / sum(r["count"] for r in rated)
+        prior_votes = sorted(r["count"] for r in rated)[len(rated) // 2]
+        for r in rated:
+            v = r["count"]
+            r["score"] = round((v * r["average"] + prior_votes * prior_mean) / (v + prior_votes), 3)
 
     by_saga = {}
     for book in books:

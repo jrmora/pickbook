@@ -3,6 +3,7 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 import { Browse } from './browse';
+import { CatalogService } from './catalog.service';
 import { Book } from './models';
 import { PrefsService } from './prefs.service';
 
@@ -59,5 +60,23 @@ describe('Browse', () => {
     await fixture.whenStable();
     expect(browse.results().map((b) => b.id)).toEqual(['2']);
     expect(JSON.parse(localStorage.getItem('pickbook-read')!)).toEqual(['2']);
+  });
+
+  it('resolves merged edition IDs and moves their « leído » mark to the merged book', () => {
+    localStorage.setItem('pickbook-read', JSON.stringify(['old']));
+    TestBed.configureTestingModule({ providers: [provideHttpClient(), provideHttpClientTesting()] });
+    const http = TestBed.inject(HttpTestingController);
+    const catalog = TestBed.inject(CatalogService);
+    const editions = [
+      { id: 'main', libraries: ['A'], catalogUrl: '' },
+      { id: 'old', libraries: ['B'], catalogUrl: '' },
+    ];
+    http.expectOne('data/books.json').flush([book('main', { libraries: ['A', 'B'], editions })]);
+    http.expectOne('data/authors.json').flush([]);
+    http.expectOne('data/meta.json').flush({ generatedAt: '', categories: [], libraries: [] });
+
+    expect(catalog.bookById().get('old')?.id).toBe('main');
+    expect(TestBed.inject(PrefsService).isRead('main')).toBe(true);
+    expect(JSON.parse(localStorage.getItem('pickbook-read')!)).toEqual(['main']);
   });
 });

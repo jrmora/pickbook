@@ -1,12 +1,14 @@
 import { Component, computed, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { BackLink } from './back-link';
 import { BookCard } from './book-card';
 import { CatalogService } from './catalog.service';
 
 @Component({
   selector: 'app-author-detail',
-  imports: [RouterLink, BookCard],
+  imports: [BackLink, RouterLink, BookCard],
   template: `
+    <app-back-link />
     @if (author(); as a) {
       <article class="author-page">
         <header class="author-head">

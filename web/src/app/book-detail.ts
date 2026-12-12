@@ -1,12 +1,14 @@
 import { Component, computed, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { BackLink } from './back-link';
 import { CatalogService } from './catalog.service';
 import { PrefsService } from './prefs.service';
 
 @Component({
   selector: 'app-book-detail',
-  imports: [RouterLink],
+  imports: [BackLink, RouterLink],
   template: `
+    <app-back-link />
     @if (book(); as b) {
       <article class="detail">
         <div class="detail-cover">
@@ -95,19 +97,36 @@ import { PrefsService } from './prefs.service';
 
           <section>
             <h2>Dónde está</h2>
-            <ul class="libs-list">
-              @for (l of b.libraries; track l) {
-                <li>
-                  <a [routerLink]="['/']" [queryParams]="{ lib: l }">{{ l }}</a>
-                </li>
+            @if (b.editions; as editions) {
+              <p class="muted">{{ editions.length }} ediciones en las bibliotecas:</p>
+              @for (e of editions; track e.id) {
+                <div class="edition">
+                  <p class="edition-head">
+                    {{ e.year ?? 's. f.' }}{{ e.publisher ? ' · ' + e.publisher : '' }}{{ e.isbn ? ' · ISBN ' + e.isbn : '' }}
+                  </p>
+                  <ul class="libs-list">
+                    @for (l of e.libraries; track l) {
+                      <li><a [routerLink]="['/']" [queryParams]="{ lib: l }">{{ l }}</a></li>
+                    }
+                  </ul>
+                  <a class="button" [href]="e.catalogUrl" target="_blank" rel="noopener">Ver esta edición en el catálogo ↗</a>
+                </div>
               }
-            </ul>
-            <a class="button" [href]="b.catalogUrl" target="_blank" rel="noopener">
-              Ver disponibilidad y reservar en el catálogo ↗
-            </a>
+            } @else {
+              <ul class="libs-list">
+                @for (l of b.libraries; track l) {
+                  <li>
+                    <a [routerLink]="['/']" [queryParams]="{ lib: l }">{{ l }}</a>
+                  </li>
+                }
+              </ul>
+              <a class="button" [href]="b.catalogUrl" target="_blank" rel="noopener">
+                Ver disponibilidad y reservar en el catálogo ↗
+              </a>
+            }
           </section>
 
-          @if (b.publisher || b.isbn || b.contributors) {
+          @if (!b.editions && (b.publisher || b.isbn || b.contributors)) {
             <p class="muted small">
               {{ b.publisher }}{{ b.isbn ? ' · ISBN ' + b.isbn : '' }}{{ b.contributors ? ' · ' + b.contributors : '' }}
             </p>

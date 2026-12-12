@@ -8,6 +8,8 @@ import { Book } from './models';
 import { PrefsService } from './prefs.service';
 
 const PAGE = 48;
+// Remembers how many cards were shown per filter so going back restores the scroll position.
+const shownByQuery = new Map<string, number>();
 
 const norm = (s: string) =>
   s
@@ -66,9 +68,9 @@ const norm = (s: string) =>
           <option value="only">Solo leídos</option>
         </select>
         <select [value]="params().sort" (change)="setParam('sort', $any($event.target).value)" aria-label="Orden">
-          <option value="">Más recientes</option>
+          <option value="">Mejor valorados</option>
+          <option value="recent">Más recientes</option>
           <option value="title">Título A-Z</option>
-          <option value="rating">Mejor valorados</option>
           <option value="old">Más antiguos</option>
         </select>
         <button class="surprise" (click)="surprise()" [disabled]="!results().length">🎲 Sorpréndeme</button>
@@ -89,7 +91,7 @@ const norm = (s: string) =>
         }
       </div>
       @if (visible().length < results().length) {
-        <button class="more" (click)="limit.set(limit() + PAGE)">Ver más</button>
+        <button class="more" (click)="showMore()">Ver más</button>
       }
     }
   `,
@@ -100,7 +102,7 @@ export class Browse {
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   protected readonly PAGE = PAGE;
-  protected readonly limit = signal(PAGE);
+  protected readonly limit = signal(shownByQuery.get(location.search) ?? PAGE);
 
   protected readonly params = toSignal(
     this.route.queryParamMap.pipe(
@@ -139,16 +141,23 @@ export class Browse {
       }
       return true;
     });
+    const recent = (a: Book, b: Book) => (b.year ?? 0) - (a.year ?? 0);
+    const score = (b: Book) => b.rating?.score ?? b.rating?.average ?? 0;
     const by: Record<string, (a: Book, b: Book) => number> = {
       title: (a, b) => a.title.localeCompare(b.title, 'es'),
-      rating: (a, b) => (b.rating?.average ?? 0) - (a.rating?.average ?? 0),
+      recent,
       old: (a, b) => (a.year ?? 9999) - (b.year ?? 9999),
-      '': (a, b) => (b.year ?? 0) - (a.year ?? 0),
+      '': (a, b) => score(b) - score(a) || recent(a, b),
     };
     return list.sort(by[sort] ?? by['']);
   });
 
   protected readonly visible = computed(() => this.results().slice(0, this.limit()));
+
+  showMore() {
+    this.limit.update((n) => n + PAGE);
+    shownByQuery.set(location.search, this.limit());
+  }
 
   setCategory(cat: string | null) {
     this.navigate({ cat, sub: null });

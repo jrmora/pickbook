@@ -9,6 +9,15 @@ export interface SeriesInfo {
   note?: string;
 }
 
+export interface Edition {
+  id: string;
+  year?: number;
+  publisher?: string;
+  isbn?: string;
+  libraries: string[];
+  catalogUrl: string;
+}
+
 export interface Book {
   id: string;
   title: string;
@@ -30,8 +39,10 @@ export interface Book {
   libraries: string[];
   copies: number;
   series?: SeriesInfo;
-  rating?: { average: number; count: number };
+  rating?: { average: number; count: number; score?: number };
   catalogUrl: string;
+  /** Present only when the catalogue holds several editions of this work. */
+  editions?: Edition[];
 }
 
 export interface OtherBook {

@@ -2,10 +2,12 @@ import { HttpClient } from '@angular/common/http';
 import { computed, inject, Injectable, signal } from '@angular/core';
 import { forkJoin } from 'rxjs';
 import { Author, Book, Meta } from './models';
+import { PrefsService } from './prefs.service';
 
 @Injectable({ providedIn: 'root' })
 export class CatalogService {
   private readonly http = inject(HttpClient);
+  private readonly prefs = inject(PrefsService);
 
   readonly books = signal<Book[]>([]);
   readonly authors = signal<Author[]>([]);
@@ -13,7 +15,15 @@ export class CatalogService {
   readonly loaded = signal(false);
   readonly error = signal<string | null>(null);
 
-  readonly bookById = computed(() => new Map(this.books().map((b) => [b.id, b])));
+  /** Includes the IDs of merged editions so old links keep working. */
+  readonly bookById = computed(() => {
+    const map = new Map<string, Book>();
+    for (const b of this.books()) {
+      for (const e of b.editions ?? []) map.set(e.id, b);
+      map.set(b.id, b);
+    }
+    return map;
+  });
   readonly authorById = computed(() => new Map(this.authors().map((a) => [a.id, a])));
   readonly booksByAuthor = computed(() => {
     const map = new Map<string, Book[]>();
@@ -39,6 +49,7 @@ export class CatalogService {
     }).subscribe({
       next: ({ books, authors, meta }) => {
         this.books.set(books);
+        this.prefs.remapRead(this.bookById());
         this.authors.set(authors);
         this.meta.set(meta);
         this.loaded.set(true);

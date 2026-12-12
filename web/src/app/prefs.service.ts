@@ -45,6 +45,15 @@ export class PrefsService {
     this.save(READ_KEY, JSON.stringify([...next]), 'No se pudo guardar « leído » en este navegador.');
   }
 
+  /** Moves « leído » marks saved under an edition ID to the ID of the merged book. */
+  remapRead(byId: ReadonlyMap<string, { id: string }>) {
+    const current = this.read();
+    const next = new Set([...current].map((id) => byId.get(id)?.id ?? id));
+    if (next.size === current.size && [...next].every((id) => current.has(id))) return;
+    this.read.set(next);
+    this.save(READ_KEY, JSON.stringify([...next]), 'No se pudo guardar « leído » en este navegador.');
+  }
+
   private initialTheme(): Theme {
     const saved = load(THEME_KEY);
     if (saved === 'dark' || saved === 'light') return saved;
